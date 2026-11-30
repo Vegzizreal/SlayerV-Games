@@ -18,6 +18,301 @@ html,body{margin:0;padding:0;background:#0a0a0c;}
 body{padding:0;margin:0;height:100dvh;overflow:hidden;-webkit-tap-highlight-color:transparent;}
 html{height:100dvh;overflow:hidden;}
 </style>
+<script>
+
+
+(function () {
+  'use strict';
+  var MY_VER = 274;
+  var BASE = 'https://vegzizreal.github.io/SlayerV-Games/trap-tycoon/';
+  var MARKER = 'TT-UPDATER-V1';
+  var DB_NAME = 'tt-updater', STORE = 'kv';
+  var inApp = false;
+  try { inApp = (window.location && window.location.hostname === 'localhost'); } catch (e) { inApp = false; }
+  if (!inApp) return;
+
+   
+  function dbOpen() {
+    return new Promise(function (resolve, reject) {
+      var req;
+      try { req = window.indexedDB.open(DB_NAME, 1); } catch (e) { reject(e); return; }
+      req.onupgradeneeded = function () { try { req.result.createObjectStore(STORE); } catch (e) {} };
+      req.onsuccess = function () { resolve(req.result); };
+      req.onerror = function () { reject(req.error); };
+    });
+  }
+  function dbGet(key) {
+    return dbOpen().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var rq = db.transaction(STORE, 'readonly').objectStore(STORE).get(key);
+        rq.onsuccess = function () { resolve(rq.result || null); };
+        rq.onerror = function () { reject(rq.error); };
+      });
+    });
+  }
+  function dbPut(key, val) {
+    return dbOpen().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction(STORE, 'readwrite');
+        tx.objectStore(STORE).put(val, key);
+        tx.oncomplete = function () { resolve(); };
+        tx.onerror = function () { reject(tx.error); };
+      });
+    });
+  }
+  function dbDel(key) {
+    return dbOpen().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction(STORE, 'readwrite');
+        tx.objectStore(STORE).delete(key);
+        tx.oncomplete = function () { resolve(); };
+        tx.onerror = function () { reject(tx.error); };
+      });
+    });
+  }
+  var state = null;
+  function loadState() {
+    return dbGet('state').then(function (s) {
+      state = (s && typeof s === 'object') ? s : {};
+      state.strikes = state.strikes || {};
+      return state;
+    }).catch(function () { state = { strikes: {} }; return state; });
+  }
+  function updState(patch) {
+    return loadState().then(function (s) {
+      for (var k in patch) {
+        if (patch[k] === null) delete s[k]; else s[k] = patch[k];
+      }
+      state = s;
+      return dbPut('state', s).then(function () { return s; });
+    }).catch(function () { return state; });
+  }
+
+   
+  var statusText = 'Up to date';
+  function pendingVer() {
+    if (!state) return 0;
+    return (state.storedVer > MY_VER && state.storedVer !== state.badVer) ? state.storedVer : 0;
+  }
+  function setStatus(t) { statusText = t; refreshSettingsRow(); }
+
+   
+  var amStoredCopy = false;
+  function boot() {
+    return loadState().then(function (s) {
+      var bundled = s.bundledVer || 0;
+      if (s.storedVer && MY_VER === s.storedVer && MY_VER > bundled) {
+        amStoredCopy = true;
+        healthWatchdog();
+        return s;
+      }
+       
+      var patch = {};
+      if (bundled !== MY_VER) patch.bundledVer = MY_VER;
+      if (s.storedVer && s.storedVer <= MY_VER) {
+        
+
+        patch.storedVer = 0; patch.attemptVer = 0;
+        if (s.storedVer) dbDel('copy:' + s.storedVer).catch(function () {});
+        if (s.badVer && s.badVer <= MY_VER) patch.badVer = 0;
+      }
+      if (Object.keys(patch).length) return updState(patch);
+      return s;
+    }).catch(function () {});
+  }
+
+   
+  function healthWatchdog() {
+    var done = false;
+    function check() {
+      if (done) return;
+      var ok = false;
+      try {
+        ok = (typeof window.GAME_VER === 'string' && window.GAME_VER === 'v' + MY_VER &&
+              typeof window.ttSave === 'function' && !!document.querySelector('.pg'));
+      } catch (e) { ok = false; }
+      if (ok) {
+        done = true;
+        loadState().then(function (s) {
+          var strikes = s.strikes || {};
+          delete strikes[MY_VER];
+          return updState({ goodVer: MY_VER, attemptVer: 0, strikes: strikes });
+        }).catch(function () {});
+      }
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(check, 1500); });
+    else setTimeout(check, 1500);
+    setTimeout(function () {
+      if (!done) {
+        check();
+        if (!done) { try { window.location.reload(); } catch (e) {} }
+      }
+    }, 12000);
+  }
+
+   
+  var swDead = false;
+  try {
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    }
+  } catch (e) {}
+  setTimeout(function () {
+    try {
+      if (!('serviceWorker' in navigator)) { swDead = true; return; }
+      if (navigator.serviceWorker.controller) {
+        if (state && state.noCtlBoots) updState({ noCtlBoots: 0 }).catch(function () {});
+        return;
+      }
+      loadState().then(function (s) {
+        var n = (s.noCtlBoots || 0) + 1;
+        if (n >= 2) swDead = true;
+        return updState({ noCtlBoots: n });
+      }).catch(function () {});
+    } catch (e) {}
+  }, 5000);
+
+   
+  var checking = false;
+  function fetchText(url) {
+    return window.fetch(url, { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('http ' + r.status);
+      return r.text();
+    });
+  }
+  function sha256Hex(text) {
+    try {
+      return window.crypto.subtle.digest('SHA-256', new window.TextEncoder().encode(text)).then(function (buf) {
+        var b = new Uint8Array(buf), h = '';
+        for (var i = 0; i < b.length; i++) h += ('0' + b[i].toString(16)).slice(-2);
+        return h;
+      }).catch(function () { return ''; });
+    } catch (e) { return Promise.resolve(''); }
+  }
+  function showUpdatePrompt(ver) {
+    try {
+      if (typeof window.banner === 'function') window.banner('Game update v' + ver + ' downloaded — tap the notice at the top to restart and apply it.', 9000);
+    } catch (e) {}
+    try {
+      if (document.getElementById('tt-upd-prompt')) return;
+      var el = document.createElement('div');
+      el.id = 'tt-upd-prompt';
+      el.setAttribute('style', 'position:fixed;z-index:991;left:50%;top:calc(env(safe-area-inset-top,0px) + 64px);transform:translateX(-50%);max-width:88vw;padding:12px 18px;border-radius:12px;background:rgba(20,24,34,.97);border:1px solid rgba(124,252,0,.65);color:#fff;font-size:15px;font-weight:600;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.55);cursor:pointer');
+      el.textContent = '⬇ Update v' + ver + ' is ready — tap to restart and apply';
+      el.addEventListener('click', function () { try { window.location.reload(); } catch (e) {} });
+      document.body.appendChild(el);
+    } catch (e) {}
+  }
+  function checkNow(manual) {
+    if (checking) return Promise.resolve(statusText);
+    if (swDead) {
+      setStatus('In-app updates are not available in this app build — game updates arrive with new app installs for now.');
+      return Promise.resolve(statusText);
+    }
+    checking = true;
+    if (manual) setStatus('Checking for updates…');
+    return fetchText(BASE + 'game.ver').then(function (txt) {
+      var remote = parseInt(String(txt).replace(/[^0-9]/g, ''), 10);
+      if (isNaN(remote) || !remote) throw new Error('bad version reply');
+      return loadState().then(function (s) {
+        if (remote <= MY_VER) {
+          checking = false;
+          if (pendingVer()) { setStatus('Update v' + pendingVer() + ' ready — restart to apply'); showUpdatePrompt(pendingVer()); }
+          else setStatus('Up to date (v' + MY_VER + ')');
+          return statusText;
+        }
+        if (remote === s.badVer) {
+          checking = false;
+          setStatus('Update v' + remote + ' could not run on this device — the next release will replace it.');
+          return statusText;
+        }
+        if (s.storedVer === remote) {
+          checking = false;
+          setStatus('Update v' + remote + ' ready — restart to apply');
+          showUpdatePrompt(remote);
+          return statusText;
+        }
+        setStatus('Downloading update v' + remote + '…');
+        return fetchText(BASE + 'index.html').then(function (html) {
+          var sane = typeof html === 'string' && html.length > 1000000 &&
+            html.indexOf('GAME_VER="v' + remote + '"') >= 0 &&
+            html.indexOf(MARKER) >= 0 &&
+            /<\/html>\s*$/.test(html);
+          if (!sane) {
+            checking = false;
+            setStatus("That update didn't check out — staying on v" + MY_VER);
+            return statusText;
+          }
+          return sha256Hex(html).then(function (hex) {
+            return dbPut('copy:' + remote, { ver: remote, html: html, sha256: hex, ts: Date.now() }).then(function () {
+              return updState({ storedVer: remote }).then(function () {
+                checking = false;
+                setStatus('Update v' + remote + ' ready — restart to apply');
+                showUpdatePrompt(remote);
+                return statusText;
+              });
+            });
+          });
+        });
+      });
+    }).catch(function () {
+      checking = false;
+      if (manual) setStatus("Couldn't check — no connection, or the update page didn't answer");
+      return statusText;
+    });
+  }
+
+   
+  function refreshSettingsRow() {
+    var st = document.getElementById('tt-upd-status');
+    var btn = document.getElementById('tt-upd-btn');
+    if (st) st.textContent = statusText;
+    if (btn) btn.textContent = pendingVer() ? 'Restart to apply' : 'Check for updates';
+  }
+  function injectSettingsRow() {
+    try {
+      var pane = document.querySelector('.pane-settings');
+      if (!pane || pane.hidden || document.getElementById('tt-upd-sec')) return;
+      var sec = document.createElement('div');
+      sec.id = 'tt-upd-sec';
+      sec.innerHTML =
+        '<div class="shopsec">GAME UPDATES</div>' +
+        '<div class="set-row" style="cursor:default"><span>Installed version</span><span style="text-align:right"><b>v' + MY_VER + '</b></span></div>' +
+        '<div class="set-row" style="cursor:default"><span id="tt-upd-status">' + statusText + '</span>' +
+        '<button type="button" class="chip" id="tt-upd-btn">' + (pendingVer() ? 'Restart to apply' : 'Check for updates') + '</button></div>' +
+        '<div class="sdesc" style="margin:8px 2px 0">Updates download from the game\'s own page and apply when the app restarts. Your save is never touched.</div>';
+      pane.appendChild(sec);
+      document.getElementById('tt-upd-btn').addEventListener('click', function () {
+        if (pendingVer()) { try { window.location.reload(); } catch (e) {} }
+        else checkNow(true);
+      });
+    } catch (e) {}
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    try {
+      var mo = new window.MutationObserver(function () { injectSettingsRow(); });
+      mo.observe(document.body, { childList: true, subtree: true });
+    } catch (e) {}
+    injectSettingsRow();
+    setInterval(injectSettingsRow, 2000);
+  });
+
+  window.__ttUpd = {
+    ver: MY_VER,
+    status: function () { return statusText; },
+    pendingVer: pendingVer,
+    isStoredCopy: function () { return amStoredCopy; },
+    check: function () { return checkNow(true); },
+    state: function () { return loadState(); }
+  };
+
+  boot().then(function () {
+    if (pendingVer()) setStatus('Update v' + pendingVer() + ' ready — restart to apply');
+    else setStatus('Up to date (v' + MY_VER + ')');
+    setTimeout(function () { checkNow(false); }, 4000);
+  });
+})();
+</script>
 <style>
 
 :root{background:#0a0a0c}
@@ -3181,7 +3476,7 @@ var WORKERS={
  squeak:{name:"Squeak",icon:"😰",price:25,dur:90,pyield:0.45,blurb:"🌱 45% → 70% · learns every 5 cooks",quote:"okay so that one finished!! i think it went good?? lmk!!"}
 };
 var SPEED_OPTS=[30,45,60,75,90,105,120];
-var GAME_VER="v273";
+var GAME_VER="v274";
 var GAME_MIN_SHELL=108;
 var ROACH_IMG="data:image/webp;base64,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";
 var CHANGELOG=[
@@ -13453,7 +13748,7 @@ function ttLogEnsureEls(){
   ttLogFeed('0.0s debug log \u2014 session start; previous session tail: ' + ttLogPrev.length + ' line(s) kept');
 })();
 window.__ttLogText = ttLogText;
-ttTrace('glue alive', 'v273 tracer on (Settings > Debug log)');
+ttTrace('glue alive', 'v274 tracer on (Settings > Debug log)');
 
 
 ttTrace('doc source', 'TTCity=' + (typeof TTCITY_DOC === 'string' ? 'string ' + TTCITY_DOC.length + 'B' : String(TTCity_DOC)));
