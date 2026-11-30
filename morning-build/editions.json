@@ -1,6 +1,505 @@
 {
  "editions": [
   {
+   "date": "2026-11-30",
+   "dateline": "Monday, November 30, 2026",
+   "stories": [
+    {
+     "body": [
+      "Begunkov built All The Leaves, a first PICO-8 game made during November 2026, around what Jesse Schell calls an Essential Experience: the nostalgic work of raking fallen leaves into order. That feeling never changed. Everything else did, across five iterations — piles first held any number of leaves, then exactly two so they blocked real space, then a truck had to collect the piles, then rocks dropped in water became new roads for that truck, and stepping into a pile split it back into two leaves.",
+      "The Sokoban fit worked because Sokoban is about bringing order to chaos and feels like work, and raking is work. The tight constraints helped rather than hurt: PICO-8 only, one developer, almost no in-game text, and a self-playing tutorial on the title screen because pulling a leaf from two tiles away is simple but not intuitive. When rotation made movement repetitive, Begunkov changed the interaction so the player steps backwards on a pull instead of rebuilding the whole game."
+     ],
+     "headline": "A Solo Developer Finishes a PICO-8 Puzzle Game by Locking the Feeling and Letting Every Mechanic Change",
+     "kicker": "ALL THE LEAVES",
+     "source_name": "itch.io",
+     "source_url": "https://begunkov.itch.io/all-the-leaves/devlog/1819224/all-the-leaves-dev-diary",
+     "takeaway": "Builder lesson: separate idea from formula. Lock the essential experience you will not change until the game is done, and treat mechanics, victory conditions and controls as disposable — that separation is what let a one-month project actually finish instead of drifting."
+    },
+    {
+     "body": [
+      "Tencent announced Hy3D 3.6 on November 30, 2026, its latest native 3D generative model, now available via API on Tencent Cloud TokenHub and inside Tencent Design Miora, LAP — Tencent Games' professional asset generation platform — and WorkRally. The model learns geometry, textures and materials directly from 3D assets, using a variational autoencoder to hold geometry and textures in one compact format and a diffusion transformer to generate them to match a reference image.",
+      "The specific improvements are production problems, not demo problems: cleaner flat, curved and hard surfaces, clearer component boundaries and armor and equipment layers so an artist can tell what to keep, adjust or rebuild, finer facial and clothing detail, and PBR texture maps for skin, fabric, metal, wood and leather that can be refined and tested in a game engine. Tencent says hundreds of professional artists rated it ahead of comparable models on geometry, texture quality and usability in blind evaluations, and that the Hy3D family has passed 6.53 million community downloads."
+     ],
+     "headline": "Tencent Ships Hy3D 3.6 and Says 3D Generation Is Shifting From Assets That Look Good to Assets That Work in Production",
+     "kicker": "HY3D 3.6",
+     "source_name": "Tencent",
+     "source_url": "https://www.tencent.com/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation/",
+     "takeaway": "Builder lesson: judge a generated asset by what happens next — topology, part separation, UVs and PBR materials, in Tencent's own words — not by the first render. A model whose parts are clearly separated is a starting point; a pretty blob is a dead end."
+    },
+    {
+     "body": [
+      "Gravity announced on November 30, 2026 that it will develop and publish Ragnarok Monster Marble, a casual strategy board game built on the Ragnarok IP, through Rosewood Studio, a studio under LumiWave responsible for development and service operations. The twist on the traditional board game is AI Players: an AI assistant linked to a player's account that assists with strategy while collection and character progression stay in the game.",
+      "The mechanic is deliberately permission-gated. Through conversational commands the AI can analyze match records, adjust decks and fight automated battles, but when a user sets a goal, the AI first analyzes it and offers recommendations — it executes only the actions the user reviews and approves, then reports the results. Gravity says the system operates within the official game rules and the permissions granted, and that account linking and action execution will be introduced gradually, starting with information and rules guidance only."
+     ],
+     "headline": "Gravity Licenses Ragnarok to Rosewood Studio for a Board Game Where an AI Player Acts Only After the Player Approves",
+     "kicker": "RAGNAROK MONSTER MARBLE",
+     "source_name": "PR Newswire APAC",
+     "source_url": "https://en.prnasia.com/story/archive/5106819_AE06819_0",
+     "takeaway": "Builder lesson: automation in a competitive game earns trust by proposing before acting. Recommend, get approval, execute, report — and ship the read-only version first. That sequence turns an AI helper from a cheating risk into a co-pilot players control."
+    },
+    {
+     "body": [
+      "Massively Overpowered reported on November 30, 2026 that the fan developers of Star Wars Galaxies: Legends shared another look at their graphical and lighting update, following a first peek at the end of October, along with first word of timing: all of the visual upgrades will land in December when the sandbox kicks off its seasonal Life Day celebration. The team also shared a before-and-after look at Theed to show the change directly.",
+      "What the coverage highlights is not a single effect but a working habit. The technical peek praised developers who would circle back and improve on work that arguably already looked completed, rather than declaring it done. The post quoted by Massively Overpowered closes: the result is not simply a graphical overhaul, but a project built by people who genuinely care about the galaxy they have helped steward for years."
+     ],
+     "headline": "Star Wars Galaxies Legends Fan Developers Keep Improving Work That Already Looked Finished, and Set the Overhaul for Life Day",
+     "kicker": "STAR WARS GALAXIES: LEGENDS",
+     "source_name": "Massively Overpowered",
+     "source_url": "https://massivelyop.com/2026/11/30/star-wars-galaxies-legends-shares-another-look-at-graphical-upgrades-ahead-of-their-december-arrival/",
+     "takeaway": "Builder lesson: on a long-lived world, preservation and improvement are the same job — show before-and-after proof of a beloved place like Theed, keep polishing finished-looking work, and tie the release to a moment the community already gathers for."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "dateline": "Sunday, November 29, 2026",
+   "stories": [
+    {
+     "body": [
+      "In an Open Alpha v4 devlog posted November 29, 2026, developer Interprex admits two earlier attempts to fix a lack of player agency — Damaged Structures, then Prize Buildings — were new systems bolted on instead of a fix to the core fight. The real problem was older: archers were too powerful because battles opened with a long walk, during which they took free shots or won fights alone, a flaw Interprex compares unfavourably with FTL, which is engaging from the first second because both ships are on screen and decisions start instantly.",
+      "The fix changed constants set in the game's first iteration and never questioned since: maps are now 28 paces top to bottom instead of 36, everyone moves 35% faster, and waves sprint in until they are 30 paces away. Archers then felt balanced without touching damage, Armor or Penetration. The update also adds a Valor metaprogression track, where each won run raises difficulty, and locks the new Jushu gunner class behind a gunpowder quest."
+     ],
+     "headline": "Saikon Blade Word Fixes Its Overpowered Archers by Shortening the Battlefield, Not Nerfing Damage",
+     "kicker": "SAIKON BLADE WORD",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1817541/open-alpha-v4-pacing-metaprogression-phone-optimization.amp",
+     "takeaway": "Builder lesson: before adding a system or nerfing numbers, audit the inherited constants — distance and speed decided this balance problem. A shorter field removed the archers' free-shot window and restored counterplay."
+    },
+    {
+     "body": [
+      "In a devlog dated November 29, 2026, Contract Earth 2420 — releasing under new studio Rogue Mandate Interactive — makes co-op its main focus by splitting the ship into real roles: the Captain runs Command, the Corporate terminal and Diplomacy, Security runs cover-ups, Science runs the Bio Lab, pets and prayers, and the Engineer runs repairs, the Weather Rig and Infrastructure. In co-op, a console page that is not your job is locked, in the developer's words, because roles need to matter; in single player you simply swap to whoever owns the job.",
+      "The split is deliberately not absolute. Setting up an attack belongs to its role, but every pod has its own launch button on the bridge that anyone can press, and the Engineer can halve a repair by clearing one of two short mini-game puzzles, with only one attempt. The same update, drawn from the game's first invited playtest, also replaces the bridge's wall of numbers with big picture screens — a ring for ship completion, a tile per system, a card per crew member — and moves the detailed numbers to a Tab menu."
+     ],
+     "headline": "Contract Earth 2420 Gives Each Co-op Crew Member a Locked Job, but Lets Anyone Press Launch",
+     "kicker": "CONTRACT EARTH 2420",
+     "source_name": "itch.io",
+     "source_url": "https://krunkford.itch.io/contract-earth/devlog/1818819/contract-earth-2420-after-turkey-day-devlog",
+     "takeaway": "Builder lesson: co-op teamwork comes from exclusive responsibility plus a shared final act. Lock the consoles so specialists are needed, but let anyone launch, so the team still converges for the moment that counts."
+    },
+    {
+     "body": [
+      "In patch notes posted November 29, 2026, developer Dannythenyan rebuilds three cars for Rust&Recoil. Overdrive's twin guns become two M2 .50 cals dealing 35 damage a round at 6.25 shots a second, replacing 13 damage at 16.7 shots a second — described in the notes as about the same damage a second. The change is therefore about cadence and impact, not power, and the rounds now leave from the ends of the barrels and swing up to 22 degrees to follow aim.",
+      "The same car gains a building chase-cannon lock: each smart-locking shell that lands is drawn toward the nearest enemy behind it and pulls the next shells harder, from 10% up to 25%, until after six hits the cannons fire at that car by themselves until it is destroyed, out of range or translucent. Overdrive also backs up at 80% of top speed so its tail slab can be used to ram, but mends nothing while reversing — a clear trade built into its reworked Grit & Muscle passive."
+     ],
+     "headline": "Rust&Recoil Rebuilds Overdrive's Guns at the Same Damage Per Second, With a Heavier Feel",
+     "kicker": "RUST&RECOIL",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1817283/polish-and-updates.amp",
+     "takeaway": "Builder lesson: you can change how a weapon feels without changing its balance sheet — keep damage per second constant, change the shot cadence and origin, and pair every new strength, like the fast reverse, with a named cost."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "dateline": "Saturday, November 28, 2026",
+   "stories": [
+    {
+     "body": [
+      "P-Studio chief director Kazuhisa Wada told IGN, in an interview reported by Polygon on November 28, that Persona can no longer be built the old way. Earlier entries were led by smaller teams of experienced developers, but Wada noted that development now takes longer and happens on a much larger scale, so Persona 6 needs a younger generation of Atlus developers much more involved in its direction.",
+      "The specific decision is structural, not cosmetic: Wada wants everybody at the company to share a basic vision for Persona's future, with everyone getting a say, feedback and conversation built into the process. His generation, he said, should pass the identity of the series to the next one, and then let that generation give it their own spin and their own flavor. Polygon notes Persona 4 Revival arrives first, making Persona 6 the first real showcase of this approach."
+     ],
+     "headline": "Persona Director Kazuhisa Wada Wants Younger Developers to Help Shape Persona 6",
+     "kicker": "PERSONA 6",
+     "source_name": "Polygon",
+     "source_url": "https://www.polygon.com/persona-6-next-generation-of-devs/",
+     "takeaway": "Builder lesson: succession is a design technique. When a series outgrows its original small team, codify the identity worth keeping, then deliberately hand younger developers real directional voice — not just tasks — so the next game evolves instead of repeating."
+    },
+    {
+     "body": [
+      "Team Cherry, the Australian studio behind Hollow Knight and Hollow Knight: Silksong, used its November 27 Cherry Time showcase to launch Team Cherry Presents, reported November 28. The label's first three PC games are Blokkan: Secret of the Walking City, a detective puzzle adventure by Rohan Fraser set on a giant walking city of robots; Radio Rain, a rainy 2D platform adventure from Studio Stobie; and The Botanist and the Translator, a relaxed alien-plant mystery by Makoto Koji.",
+      "The mechanism that makes the label different is in co-founder Ari Gibson's blog post: support runs through Huy Le, Team Cherry's new fourth member, who acts as technical director and ongoing support for all the Presents games — building foundations, custom creation tools and puzzle mechanics, and fixing problems as they come up. Le did the same kind of work on Silksong itself, including ports, autosaves, achievements and HD rumble. No funding or revenue terms were disclosed."
+     ],
+     "headline": "Team Cherry Launches Publishing Label Built Around One Technical Director, Not a Marketing Department",
+     "kicker": "TEAM CHERRY PRESENTS",
+     "source_name": "TOP Indie Finder",
+     "source_url": "https://topindiegamesfinder.com/news/2026-11-28-team-cherry-presents-publishing-label-three-indies",
+     "takeaway": "Builder lesson: a small publisher can sell engineering instead of advertising. One shipped technical director who builds tools, foundations and ports for partner teams can be worth more to puzzle and platform developers than a large marketing department — though one person supporting three games is a thin layer to watch."
+    },
+    {
+     "body": [
+      "In its official November 28 notice, Jagex said it detected unauthorised access to some of its systems for RuneScape and Old School RuneScape. The information potentially accessed included email addresses, hashed passwords and authenticator token information. Its initial investigation indicated no game information, payment details or other sensitive data had been exposed.",
+      "The response decisions were blunt and immediate: shortly after detection, Jagex took login servers offline as a precaution, reset all authentication tokens so the next verification code goes to the email on the Jagex account, launched a full investigation and strengthened security controls before restoring access. Players were told to change reused passwords, reinstate their preferred multi-factor authentication, and stay alert for phishing, since email addresses were exposed. Jagex also said it was exploring a Make Good for the time lost."
+     ],
+     "headline": "Jagex Took RuneScape Logins Offline and Reset Every Authenticator Token After Detecting a Breach on November 28",
+     "kicker": "RUNESCAPE",
+     "source_name": "RuneScape / Jagex",
+     "source_url": "https://secure.runescape.com/m=news/november-28th-downtime?oldschool=1",
+     "takeaway": "Builder lesson: for a live game, containment beats uptime. Taking logins offline and resetting every token inconveniences everyone for a day, but it closes the stolen-token path at once — and naming exactly what was and was not exposed, in plain language, is what keeps that hard call trusted."
+    },
+    {
+     "body": [
+      "Solo developer Olivia Gonsher told Dev & Play Media on November 28 that The Tally was designed backwards from one constraint: a whole life must fit into one sitting. At about 90 minutes, she said, you can live a full life on a weeknight, get THE RECEIPT, and immediately want to try again as a better or much worse person. Content was filtered by one question — is this something a real person does on an ordinary day? — so the game is jobs, rent, dog walking, photos and skating in Corvid City, with death scheduled around day nine or ten.",
+      "The judging mechanic is the second deliberate choice. Gonsher's rule was that the game never tells you what it thinks: no meter, no popup, no narrator. Instead the final receipt itemizes specific things — held doors, kindnesses, shortcuts, lies — each with a number next to it, including the two gigs that pay about triple, stealing packages and cold-calling old people for TOTALLY REAL CHARITY. She also described fixing an immortality bug where sleeping past a scheduled death meant it never came, in an update she called '1.0.2: death is punctual again.'"
+     ],
+     "headline": "The Tally Fits a Whole Life Into 90 Minutes and Judges It With an Itemized Receipt, Not a Morality Meter",
+     "kicker": "THE TALLY",
+     "source_name": "Dev & Play Media",
+     "source_url": "https://devplaymedia.com/2026/11/28/rent-regrets-and-the-receipt-olivia-gonsher-on-the-tally/",
+     "takeaway": "Builder lesson: withhold the verdict to make it land. A hidden, specific ledger beats a visible good/evil meter — players remember choices they made freely, and an itemized receipt they can read line by line feels fair instead of preachy, which is what drives the immediate replay."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "dateline": "Friday, November 27, 2026",
+   "stories": [
+    {
+     "body": [
+      "LiTRAIL, the Korean studio developing Gate of Gates for WEBZEN, used its G-STAR 2026 interview to explain a hard cut: the deck-building and roguelike 'Operation Analysis' system shown last year is gone. Project director Kim Min-kyu said streamlining progression raised the barrier to understanding the rules, so difficulty overshadowed the fun before players reached it. The team switched to a more traditional progression system and rebuilt the game around decipherable 'gimmicks'.",
+      "The clearest example is the fog stage: enemies cannot be attacked unless the battlefield is lit, so the player must work out how to secure lighting while still holding a tower-defense line. Kim also said all basic equipment needed to solve those mechanics is provided, and gacha 'memorial cards' are sold on attachment to favourite characters, not as a requirement to clear. Planning head Park Chang-hyuk called the result a puzzle game about finding the correct solution without competing against other players."
+     ],
+     "headline": "Gate of Gates Drops Its Roguelike System So Players Learn the Puzzle, Not the Progression",
+     "kicker": "GATE OF GATES",
+     "source_name": "Game*Spark",
+     "source_url": "https://en.gamespark.jp/article/2026/11/27/2743.html",
+     "takeaway": "Builder lesson: if a progression system teaches faster than the core mechanic, cut the progression system. Gate of Gates now gates stages on a readable rule — light the fog or you cannot hit — and sells attachment, not the ability to solve it."
+    },
+    {
+     "body": [
+      "Western Light Studio is a one-person studio in Paris, and solo developer Guillaume Roche told TricknFix how Neon Dystopia, a co-op extraction roguelike, handles groups from one player to 64. Level generation adapts to the party: rooms get a little bigger, there are more floors, and enemies get tougher. A solo player therefore gets a descent at the right scale, not an empty version of a level designed for a crowd.",
+      "Roche tests that scaling with a script that launches 50 fake players into the same game and generates a detailed report of performance problems for him to fix. His procedural megastructures are built in five stages — room layout by rules and probabilities, corridors, tiles, decorations and lighting, then room contents such as enemies, chests, shops and puzzles — with keeping generation under control named as the biggest difficulty."
+     ],
+     "headline": "Neon Dystopia Scales Co-op to 64 Players by Resizing the Dungeon, Not Just the Enemy Count",
+     "kicker": "NEON DYSTOPIA",
+     "source_name": "TricknFix",
+     "source_url": "https://tricknfix.com/articles/neon-dystopia-interview-western-light-studio/",
+     "takeaway": "Builder lesson: co-op that scales has to scale space and structure, not only health bars. Neon Dystopia resizes rooms and floors with player count, and stress-tests it with 50 simulated players before real ones find the break."
+    },
+    {
+     "body": [
+      "Fatshark announced on November 26 that Vermintide 2's Mod Tools are a public release of its internal Stingray developer tools, available to all owners through Steam. The old SDK and Vermintide Modding Framework mostly allowed code-only mods, so new assets were extremely difficult or impossible. The new tools let modders edit and create custom levels, models, textures, particles and animations.",
+      "Fatshark was direct about why the surrounding system also had to change. Mod sanctioning for the Official Realm had become unsustainable — the team could not keep up with applications or with mods whose authors stopped updating them — and the Modded Realm's lack of any loot or experience was a dealbreaker for most players. An early-December update therefore gives the Modded Realm its own local, offline progression that does not carry into the Official Realm, while dedicated Versus servers close and Versus moves to community-hosted games."
+     ],
+     "headline": "Fatshark Hands Players Its Internal Stingray Tools and Gives the Modded Realm Its Own Progression",
+     "kicker": "WARHAMMER: VERMINTIDE 2",
+     "source_name": "Fatshark",
+     "source_url": "https://www.fatshark.se/news/warhammer-vermintide2-mod-tools-out-now",
+     "takeaway": "Builder lesson: releasing tools is not enough if the place to use them punishes players. Fatshark paired the real editor with a separate progression track, solving the review bottleneck and the no-rewards problem at the same time."
+    },
+    {
+     "body": [
+      "Mexican studio Navegante told OFF FRAME on November 27 that Greak II: Alliance of the Storms will be entirely handcrafted, with producer Anahit Fernandez and creative director Rodrigo Fernandez rejecting generative AI for the project. The same art team from Greak: Memories of Azur stayed for the sequel, continuing with traditional animation and hand-painted backgrounds to preserve the series' visual identity.",
+      "The team tied that choice to a specific technique, not only a principle: frame-by-frame animation is what lets them give characters real, distinct personalities. In a crowded release schedule, Navegante is betting that a consistent hand-drawn style carried across both games — and the artists who made it — is the sequel's recognisable signature."
+     ],
+     "headline": "Navegante Keeps Greak II Entirely Hand-Drawn, Using Frame-by-Frame Animation to Give Characters Personality",
+     "kicker": "GREAK II: ALLIANCE OF THE STORMS",
+     "source_name": "OFF FRAME",
+     "source_url": "https://offframe.com/en/a-commitment-to-total-craftsmanship-in-video-games-navegante-studios-and-greak-ii-alliance-of-the-storms/",
+     "takeaway": "Builder lesson: a craft constraint only works as identity if it is also a technique. Navegante kept the original art team and frame-by-frame animation because that process is how character personality is produced, not just how the game looks."
+    },
+    {
+     "body": [
+      "On November 27 the solo developer behind Fangjie: Shattered Altars, a Three.js and WebGPU RPG with more than 6,000 commits over nine months, shared a world and combat showcase with four specific voxel VFX changes. Ice was redesigned as recognisable crowns, crystal clusters and snowflake patterns instead of loose blocks, so the element reads by silhouette before anything moves.",
+      "The other three changes follow the same rule. Removing overshoot took the springy, bouncy motion out of skill and boss effects. Smoke changed from transparent cubes to opaque blocks with face shading, preserving the block form instead of breaking it. The tornado was rebuilt from rotating rings of blocks, leaving gaps between them to form the spiral, so movement comes from geometry rather than a texture."
+     ],
+     "headline": "Fangjie Fixes Voxel Combat Effects by Building Silhouette and Motion Into the Blocks Themselves",
+     "kicker": "FANGJIE: SHATTERED ALTARS",
+     "source_name": "GameSlash",
+     "source_url": "https://gameslash.app/en/item/fangjie-voxel-vfx-claude-threejs-nov2026",
+     "takeaway": "Builder lesson for stylised VFX: describe a silhouette, control the easing, choose shading that preserves the base form, and build movement into geometry. Fangjie's effects read better because each one stopped fighting the voxel language of the world."
+    },
+    {
+     "body": [
+      "Solo developer Altriz announced Tiny Gods 1.0.9 on November 27. Its new battle simulator mirrors the game's formation screen: troops and heroes can be moved directly between the nine cells of a 3x3 grid, rather than committing to a real battle just to see how a formation performs. A hero editor exposes level, form, starting health, statistics, skill ranks and equipment, and the simulator uses those exact values in the test fight.",
+      "The same thinking runs through how the Godot fantasy 4X was balanced. Altriz described using headless test suites and AI-versus-AI matches to find stalls and balance problems, rather than assuming a fast-built game was already balanced. The update also changed retreat behaviour and fixed a multiplayer recovery issue."
+     ],
+     "headline": "Tiny Gods Adds a Battle Simulator That Mirrors Its Real Formation Screen, So Builds Can Be Tested Before They Cost an Army",
+     "kicker": "TINY GODS",
+     "source_name": "GameSlash",
+     "source_url": "https://gameslash.app/en/item/tiny-gods-109-battle-simulator-claude-godot-nov2026",
+     "takeaway": "Builder lesson: expose the same combat parameters in a simulator as in the live game. Tiny Gods lets players rehearse a formation at no cost, and lets its developer run automated matches against the same numbers — one tool serving both sides."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "dateline": "Thursday, November 26, 2026",
+   "stories": [
+    {
+     "body": [
+      "In VGC's spoiler interview published November 26, producer and Rockstar North co-studio head Rob Nelson explained how Grand Theft Auto VI decided what stayed interactive. A fully functioning Disney World parody was dropped because, in Nelson's words, there was no narrative reason to spend that time and no strong story reason to send Jason and Lucia there. The same test cut hyper-violent weapons like the chainsaw and katana — chainsaws sit in the world as decoration you cannot pick up — and left tennis, volleyball, darts and golf only partly playable, while the team went, as Nelson put it, as hard as it could on interiors that had to be filled until they felt natural.",
+      "The mission design follows the same principle in reverse: where freedom serves the story, Rockstar paid for it. Nelson said removing obnoxious fail states was a central tenet, and Chapter 1's closing mission was rebuilt from a scripted sneak-and-look-back sequence into a plain wanted level — your first objective is simply to lose the cops, however you choose. He admitted that openness is harder and can go sideways in innumerable ways, but called the extra work worth it when it lands."
+     ],
+     "headline": "Rockstar cut GTA VI's theme park, chainsaw and full golf for one reason: no story reason to be there",
+     "kicker": "GRAND THEFT AUTO VI",
+     "source_name": "VGC",
+     "source_url": "https://www.videogameschronicle.com/features/the-gta-6-spoiler-interview/",
+     "takeaway": "Builder lesson: run every feature through Nelson's test — is there a narrative reason to spend this time? Cut decoration that fails it, and spend the saved budget on player freedom where it counts, even when open missions cost more to build than scripted ones."
+    },
+    {
+     "body": [
+      "Slotbound, the debut game from Min Kim of Optima Arch, launched November 13 and sold over 200,000 copies in six days for $1,332,409 in gross revenue, dev.ua reported November 26. The mechanic is a clean genre collision Kim spotted after playing CloverPit: spin a 3x3 slot machine to summon units, then absorb or upgrade them in class to build an army against waves of enemies. He built it alone in about a year in the LÖVE engine with Lua, starting October 17, 2025, with no publisher, no outside investment and no prior game development experience.",
+      "Kim told Inven Global that virtually all the code was written by AI — first Copilot, then two Codex accounts alternated around usage limits. The craft is in how he controlled it: when fixing one bug kept creating another, or the AI reported work done that was not working, he wrote automated tests, built a tool to inspect screenshots pixel by pixel, and kept a rules file so the models would not repeat the same glitches. Generated visuals were reviewed and refined by hand before shipping, as the game's Steam AI disclosure states."
+     ],
+     "headline": "First-time solo developer Min Kim grossed $1.33 million in a week — and tamed AI coding with tests, not trust",
+     "kicker": "SLOTBOUND",
+     "source_name": "dev.ua",
+     "source_url": "https://dev.ua/en/news/sloty-na-vaibkodi-krutiatsia-hroshi-v-steam-mutiatsia-1795681587",
+     "takeaway": "Builder lesson: AI can write the code, but the developer's job becomes verification — automated tests, pixel-level screenshot checks and a written rules file are what turned a first-timer's vibe-coded project into a 91%-positive Steam hit that survived 10 updates in 10 days."
+    },
+    {
+     "body": [
+      "French studio Kusa Games launched Split Brain Samsara on Steam on Thursday, November 26. Two online players control the same character: one handles movement and interacts with the physical world, while the other sees different things entirely and interacts with the spiritual realm. Neither player has the full picture of the station they are trying to escape, so puzzles are solved by analysing the clues only one of them can see and describing them out loud — the store page states plainly that the game must be played online and requires both players to communicate.",
+      "That split is the whole design. Every environment is hand-crafted rather than generated, across two layered worlds of mysteries, memory fragments and riddles, so each puzzle can be authored around a specific information gap: what one player sees, the other must be told. It is a spiritual sequel to the studio's first game, Split Brain, pushing the same shared-body mechanic further, and it opened at $7.99 with a 10% launch discount and Very Positive early reviews."
+     ],
+     "headline": "Split Brain Samsara puts two players in one body — one sees the physical world, the other sees the spirit realm",
+     "kicker": "SPLIT BRAIN SAMSARA",
+     "source_name": "Steam",
+     "source_url": "https://store.steampowered.com/app/4370210/Split_Brain_Samsara/?snr=1_4_4__145_2",
+     "takeaway": "Builder lesson: co-op empathy does not need a revive button — split perception itself forces teamwork. Give each player half the truth and one shared body, and communication stops being a feature and becomes the controller."
+    },
+    {
+     "body": [
+      "Duskward's dark-fantasy strategy game When the Lights Go Out shipped its biggest demo update yet on November 26, built almost entirely, the developer says, from player comments, mails and one very long video. The headline rule change is physical: arrows no longer fly through palisades, gates and stone walls. A ground-level archer cannot hit a ground-level target on the other side — for the player's troops or the orcs — while soldiers on towers, stone gates and walls shoot over and can be shot at. Rangers hidden behind the palisade became useless overnight, and the patch notes say so directly: put them on the towers and on the walls.",
+      "The same update adds the most-requested feature, saving at any moment — mid-tutorial, at night, during an assault — with every soldier, enemy order, horde plan and garrison stored, plus named slots and an F5 quick save alongside the existing dusk autosave. Later-night hordes on Normal and Hard now split across two or three sides at once, with the steward warning how many at dusk, and resource readouts were rebuilt from last-minute change to a trustworthy expected balance per minute, with a click-through breakdown of where every number comes from."
+     ],
+     "headline": "When the Lights Go Out 0.2.5 makes walls stop arrows — and re-teaches the whole defence around height",
+     "kicker": "WHEN THE LIGHTS GO OUT",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1808586/demo-025-save-anywhere-hordes-from-several-sides-walls-that-stop-arrows.amp",
+     "takeaway": "Builder lesson: one honest physics rule — walls block arrows — is worth more than a new unit, because it makes height, placement and sightlines matter for both sides equally. Pair a rule that breaks old habits with the save-anywhere safety net that lets players experiment with the new one."
+    },
+    {
+     "body": [
+      "Grace Hh's Puffer Sliding postmortem, posted November 26, traces a Godot physics puzzler through five discarded ideas — a size-changing puffer that turned bouncy when big and heavy when small, a jumping game, a downhill roller, and a draw-your-own-line game the developer killed because players could just draw one long line to the goal. What shipped removes direct control entirely: players place a limited number of wooden planks and bounce pads at chosen angles, press Play, and watch the fish slide, roll and bounce to the goal across four levels that each teach one idea, from a simple ramp to finding the correct angle over a wall.",
+      "The central failure was physics itself. Raising the bounce value never gave the puffer enough energy to reach a high platform in Level 3, no matter how many values were tuned, so the bounce pad was rebuilt as a launcher that grants extra velocity — the postmortem's stated lesson is that realistic physics does not always make a game more fun. Supporting craft fills the rest: resets keep placed items so experimentation is cheap, level-building scripts resize a platform's image and collision together, and a duplicated-platform bug from shared collision shapes was fixed by creating a new shape on resize."
+     ],
+     "headline": "Puffer Sliding postmortem: the bounce pad only worked when its developer stopped making it realistic",
+     "kicker": "PUFFER SLIDING",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1807535/puffer-sliding-postmortem.amp",
+     "takeaway": "Builder lesson: when a simulated system cannot reach the design target, replace the simulation with a direct grant — a launcher that gives velocity beats endlessly tuning bounce. Test one physics value at a time, and make resets free so players iterate like developers."
+    },
+    {
+     "body": [
+      "At the Game Republic Awards in Wakefield on November 26, the public-voted Best Game Made in the North award went to Rhell: Warped Worlds & Troubled Times, the debut adventure from solo creator Alice Jarratt of SlugGlove, ahead of fourteen other nominees including Grand Theft Auto VI and Wardogs, Coloured Static Press reported. Jarratt, an animator with no programming background who learned C#, spent three years on the game and drew more than 10,000 animation frames. The same day, Nejcraft announced a partnership with SlugGlove and publisher Yogscast Games to bring Rhell to Switch, PS4, PS5 and Xbox consoles.",
+      "The design underneath is a systems lesson. The spellbook grows from four runes to forty, arranged up to five at a time for a developer-advertised 102,400,000 combinations — a second self can become a puddle holding a switch down, a stone given life becomes transport. In Unity's developer interview, Jarratt explained the build trick that makes that tractable: instead of authoring separate spell interactions per object, everything inherits from a common object foundation and the rune system assembles properties at runtime, so a modest set of rules supports the variety. She even used a randomising rune in testing to surface troublesome interactions."
+     ],
+     "headline": "Rhell beat GTA VI in a public vote on November 26 — with a spellbook built from one shared object system",
+     "kicker": "RHELL: WARPED WORLDS & TROUBLED TIMES",
+     "source_name": "Coloured Static Press",
+     "source_url": "https://colouredstaticpress.com/rhell-little-indie-that-beat-gta-vi-game-republic-awards/",
+     "takeaway": "Builder lesson: do not author combinations — author one shared object foundation and let a small rule set assemble properties at runtime. A modest system that produces player-invented solutions beats a bigger world with prescribed answers, and a randomiser is a cheap chaos tester for it."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "dateline": "Wednesday, November 25, 2026",
+   "stories": [
+    {
+     "body": [
+      "Mia Kim's Godot 4 game Fruit Delivery, posted as a postmortem on November 25, 2026, makes one system carry the whole game: eight pieces of fruit ride in a small cart, and every bump, hill and stop moves them. Kim modelled the fruit, cart and road at real-world scale so Godot's default gravity and mass behaved sensibly, gave each fruit its own mass — the watermelon heaviest, the strawberry lightest — and built all five levels from a data table of bump, pothole, seesaw and crate positions, so rebalancing meant changing numbers instead of rebuilding scenes.",
+      "The failures are the lesson. Harsh full-force acceleration and braking threw the fruit out instantly, so engine force now ramps over time and braking is gentler — the fix became the core skill. The banana tunnelled through the cart floor until the physics tick rate rose from 60 to 120 per second. And the seesaw would not tip at all, because VehicleBody3D wheels are raycasts that never push on the ground; Kim replaced it with a scripted AnimatableBody3D that tilts by which side of the pivot the cart is on."
+     ],
+     "headline": "Fruit Delivery Postmortem Shows Physics Has to Be Designed, Not Just Switched On",
+     "kicker": "FRUIT DELIVERY",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1805112/fruit-delivery-postmortem.amp",
+     "takeaway": "Builder lesson: know how your engine actually implements a feature before designing around it — fake the parts players only need to read clearly, like the seesaw, and spend real physics on the parts they care about, like the fruit."
+    },
+    {
+     "body": [
+      "Bedrick Studios published Jeff Bedrick's account on November 25, 2026: EverScape, a relaxing browser game where players place randomly generated hexagonal terrain tiles, rotate them to match neighbouring edges and score points for clean connections, was built in 12 days by an experienced game artist with virtually no programming experience. Bedrick directed the design, visual style and user experience while AI tools handled implementation, using one system to help phrase clear instructions for the other.",
+      "The design choices stayed human throughout. Bedrick deliberately removed enemies, deadlines and complicated resource management to keep the game low-pressure, then added the feature he felt the inspiration, Land Builder, was missing: a Ground View that lets players step inside their finished landscape at ground level and explore it in first person. He tested every iteration on desktop, laptop and Android phone before the public release on November 24."
+     ],
+     "headline": "Artist With No Coding Background Ships a 3D Landscape Game in 12 Days by Directing, Not Programming",
+     "kicker": "EVERSCAPE",
+     "source_name": "Bedrick Studios",
+     "source_url": "https://www.bedrickstudios.com/post/everscape",
+     "takeaway": "Builder lesson: the transferable skill was creative direction — describing a feature, supplying reference images, judging the result and feeding back revisions. AI sped up the code; taste, scope discipline and playtesting still decided the game."
+    },
+    {
+     "body": [
+      "Athelan Battlegrounds launched free-to-play on Steam on November 25, 2026, built by two people at Montreal's Athelan Games. The design is a deliberate rejection of the auto-battler drift: there is no randomised shop phase and no passive unit merging. Players build a squad of champions, place them on a customisable board — with a board editor that saves multiple formations — and win or lose on cooldowns, positioning, tempo and attack sequencing, so every decision is deliberate and attributable.",
+      "The small team also designed around the two problems that kill indie PvP games. Simultaneous PC and Google Play launch widens the matchmaking pool, AI opponents of varying difficulty keep the game playable when queues are thin, and a puzzle mode reuses the champion roster for solo play. Monetisation is cosmetic-only, with the studio stating that money buys exactly zero competitive advantage. The November 25 date itself was a calculation: GTA VI launched November 19 on consoles only, leaving Steam's new-release shelf unusually empty."
+     ],
+     "headline": "Two-Person Studio Athelan Games Removes Randomness From Tactics PvP and Ships Six Days After GTA VI",
+     "kicker": "ATHELAN BATTLEGROUNDS",
+     "source_name": "Kynari",
+     "source_url": "https://www.kynari.io/athelan-battlegrounds-steam-launch-november-25-2026-gta-vi/",
+     "takeaway": "Builder lesson: for a tiny team, retention systems are design systems — remove luck so skill stays legible, then build AI and cross-platform pools into the game itself so a small community can still find a match."
+    },
+    {
+     "body": [
+      "One Sitting Studio's devlog, published November 26 and covering November 25–26, describes how Olivier Rivard designed Dolphin Descent by being interviewed in rounds of four questions, each with concrete options to react against. He kept Vampire Survivors' power snowball, build choices and between-run unlocks, rejected every suggested mechanic in round two, and wrote the game himself in round three: a dolphin diving deeper for points, with guns mounted on its body — each mount deciding where that gun fires — and sea creatures that join as a pod.",
+      "Playtesting then produced the game's best mechanic. To stop players lingering, a Kraken arm rises after a time limit in one basin — extended to four minutes on Rivard's call — but his key feedback was that the player must understand the arm is coming because they are not going down. That one sentence produced a slowly opening eye at the screen edge, a countdown, two warnings naming the basin, and a results-screen line explaining why you were caught, all written into the project rules so none of it can be removed without replacement."
+     ],
+     "headline": "Dolphin Descent Was Designed by Interview: Twenty Questions, Rejected Options and One Sentence That Built Its Timer",
+     "kicker": "DOLPHIN DESCENT",
+     "source_name": "One Sitting Studio",
+     "source_url": "https://onesitting.studio/devlog/how-dolphin-descent-was-built/",
+     "takeaway": "Builder lesson: options are not the design — they are something for a designer to push against. And a punishment mechanic only works when its cause is telegraphed in several ways at once; write that rule down so a later pass cannot strip it out."
+    },
+    {
+     "body": [
+      "Arctic Drive entered Early Access on Steam and Xbox Series X|S on November 25, 2026, from Pebbles Games of Denmark and PlayTogether Studio of Montreal, both studios built around co-op play. For one to four players, the entire survival loop hangs on a single shared object: the car is the base, the shelter, the storage and the escape route. Crews drive into a procedurally generated Arctic, search points of interest for parts and supplies, bolt salvaged parts onto the vehicle, scrap worn gear into crafting materials at workbenches, and trade up to better vehicles as they push north.",
+      "Because the car is shared, every system creates teamwork without a class system: snowstorms change whether the group can push on at all, roads narrow and widen with the terrain, and one breakdown strands everybody. The launch followed more than 100,000 demo players and nearly 200,000 wishlists, and the developers plan under a year of Early Access, gathering feedback through Steam forums and Discord while a Scenario mode following a character named Brian gives goal-driven runs a purpose alongside the open Sandbox mode."
+     ],
+     "headline": "Arctic Drive Makes One Fragile Car the Whole Co-op Game: Base, Storage and Only Way Out",
+     "kicker": "ARCTIC DRIVE",
+     "source_name": "ModDB",
+     "source_url": "https://www.moddb.com/games/arctic-drive/news/arctic-drive-now-out-on-steam-and-xbox-series-xs-in-early-access",
+     "takeaway": "Builder lesson: a single shared, fragile resource can do the work of a whole co-op ruleset — when the whole team depends on one car, dividing labour, protecting it and deciding when to move become natural, unscripted teamwork."
+    },
+    {
+     "body": [
+      "Bellring Games' November 25 update for Mistfall Hunter, live at 2:00 AM CT with no downtime, is a small patch where every balance change carries a developer note explaining the data behind it. The Shadowstrix dagger build could stack cooldown reduction from the Soul Brand with the Seamless, Curse and on-hit talents to produce an infinite stun. Instead of nerfing the class broadly, the patch cuts the Nimble talent's cooldown reduction from 12 to 9 seconds — hitting the stacking build directly — while shortening Shadow Strike's base cooldown from 20 to 18 seconds so ordinary players actually get the skill more often.",
+      "The same logic runs through the other two classes. Fire Bolt damage rose 5 percent because a bug fix to the Valor affix had left Fire Sorcerers underperforming while Lightning builds dominated matches, and the Mercenary's Titan Hammer Strike stun was restored from 1.5 to 2 seconds after live-server data showed the stun hammer build — nerfed earlier on internal trio-mode testing — was still relatively weak in real play."
+     ],
+     "headline": "Mistfall Hunter's November 25 Patch Attacks the Stack, Not the Skill, to Break an Infinite-Stun Build",
+     "kicker": "MISTFALL HUNTER",
+     "source_name": "GamerFuzion",
+     "source_url": "https://www.gamerfuzion.com/mistfall-hunter-november-25-update-patch-notes-fire-bolt-buff-stun-hammer-ancestral-liberation/",
+     "takeaway": "Builder lesson: balance the interaction, not the character — cut the talent that enables the degenerate stack, buff the base skill for everyone else, and let live data overrule internal testing when the two disagree."
+    },
+    {
+     "body": [
+      "XLGAMES' November 25 maintenance for ArcheAge Chronicles followed through on a promise Design Team Lead Jay Lee made on November 20: shop sell prices had been cut on purpose, and the replacement income would be a designed route, not a rollback. The patch adds 12 Loot Trade Goods and 6 Tempering Stone Trade Goods — leftover hunting loot and low-tier stones are crafted into bundles and crates and delivered for Gold — while the six old Tempering Stone Chest goods can no longer be crafted, though existing ones still sell for their original rewards so nothing in players' bags is wasted.",
+      "The rest of the economy tuning points the same way. Gold and EXP from regular monsters rose by grade — about 5x for weak and normal enemies, 4x for strong, only 1.5x for elites, with party and raid bosses unchanged — so the relief lands on everyday open-world hunting rather than endgame farming. Crafting also got cheaper, with standard leather dropping from 15 raw pelts to 6, and new Meeting Stones at dungeon and region entrances automate party matching and teleport the group straight in."
+     ],
+     "headline": "ArcheAge Chronicles Answers Its Gold Squeeze With a Trade Route Instead of Reversing Its Price Cut",
+     "kicker": "ARCHEAGE CHRONICLES",
+     "source_name": "GamerFuzion",
+     "source_url": "https://www.gamerfuzion.com/archeage-chronicles-patch-notes-november-25-npc-gold-exp-trade-goods-meeting-stones/",
+     "takeaway": "Builder lesson: when you deliberately tighten one money faucet, ship the replacement faucet in the same conversation — a crafted trade-goods route turns vendor trash into a delivery loop, and grade-scaled rewards let you aim the relief at casual play instead of inflating the whole economy."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "dateline": "Tuesday, November 24, 2026",
+   "stories": [
+    {
+     "body": [
+      "Game Developer senior editor Bryant Francis argues on November 24 that two of the year's biggest hits, Rockstar's Grand Theft Auto VI and Blizzard's World of Warcraft: Forever, win players with deliberately mundane moments: waiting the full 72 seconds for the Deeprun Tram, sitting by a campfire for skill bonuses, painting walls, building flat-pack furniture and spending 60 seconds turning 100 linen cloth into bandages. The technique is friction editing. GTA VI's wall-painting drops the paint tarp; its furniture building drops fiddly dexterity checks. WoW: Forever swaps real-life tedium for pleasant feedback, the sizzle of smelting, the clank of blacksmithing and the sound that accompanies each bandage.",
+      "It works because the chores are optional-feeling, clearly tested for how much friction players will tolerate, and set in worlds large enough that waiting itself creates awe and social time with friends. Francis warns against copying the surface: studios that chased GTA-sized or MMO-sized success without the staffing and best practices crashed on it before. The veteran developer he quotes sums up the real lesson: life itself is inherently interesting, and a game does not always need a big hero saving the world."
+     ],
+     "headline": "GTA VI and WoW: Forever Make Waiting, Painting Walls and Making Bandages the Fun Part",
+     "kicker": "WORLD OF WARCRAFT: FOREVER",
+     "source_name": "Game Developer",
+     "source_url": "https://www.gamedeveloper.com/design/grand-theft-auto-vi-and-world-of-warcraft-forever-show-that-mundanity-is-having-a-moment",
+     "takeaway": "Builder lesson: do not copy a hit's chores, copy its friction budget. Keep the satisfying core of a real task, delete the annoying steps around it, add warm audio and visual feedback, and test exactly how much waiting your players will enjoy."
+    },
+    {
+     "body": [
+      "In a November 24 devlog, Emerald Beast Game Studios explains the BotBrain system behind Barn Brawl, its farming-and-fighting party game built around tilling, planting, harvesting and throwing crops in the shipping bin. Rejecting the usual NavMesh plus behavior-tree bot, which the developer calls predictable and easy to trick, the studio copied the NES Multitap: eight controllers routed into one pipe. Built on Photon Fusion with lag compensation, that single input pipe now carries everyone. Human controls are routed and sent over the network, and bots do exactly the same thing, so the host receives and handles all input identically and host migration stays simple.",
+      "Because bots press buttons through the same controls a player uses, they can fail like players. A bot weighs a loose crop against a ripe one across the field by value versus travel time, dashes to beat a rival to the same goal, attempts a last-second toss at the shipping bin, and after swinging at a crop checks whether the harvest actually happened before trying another angle. Personalities sit on top: the Farmer works the field, the Brawler picks fights, and the Thief prefers crops someone else already harvested."
+     ],
+     "headline": "Barn Brawl Routes Its Bots Through the Same Network Pipe as Its Human Players",
+     "kicker": "BARN BRAWL",
+     "source_name": "Emerald Beast Game Studios Blog",
+     "source_url": "https://blog.emeraldbeast.com/barn-brawl-devlog-2026-11-24",
+     "takeaway": "Builder lesson: make bots use the real input path, not a privileged back door. One shared pipe for humans and AI removes cheating-bot shortcuts, makes bot skill a tuning problem instead of a fairness problem, and lets personality come from goals and odds rather than superhuman senses."
+    },
+    {
+     "body": [
+      "On November 24, Grinding Gear Games posted the full set of its ExileCon 2026 developer panels for Path of Exile, turning a live conference program into a permanent public craft archive. The centerpiece for designers is Two Decades of Path of Exile Boss Design, presented by game director Mark Roberts. Around it sit the other disciplines a boss actually touches: The Engine of Path of Exile from lead engine programmer Alexander Sannikov, Making Wareclast Epic from audio and narrative director Kane Bennett, and Charming the Snake from senior rigging artist Kalind Hutchinson.",
+      "The set also includes Developing the Duelist and Shadow from game designers Kevin Readen and James Woodmansey, a Path of Exile 2 Q&A with game directors Jonathan Rogers and Mark Roberts, and a founders roundtable. Publishing the panels together, rather than as scattered clips, preserves the cross-discipline picture: a boss is simultaneously a design problem, an engine problem, a rigging problem and an audio and narrative problem, and the talks are shelved side by side in that same shape."
+     ],
+     "headline": "Grinding Gear Publishes Seven ExileCon Developer Panels, Headlined by Two Decades of Boss Design",
+     "kicker": "PATH OF EXILE",
+     "source_name": "GGG Tracker (InfinityBuilds PoE2)",
+     "source_url": "https://poe2.infinitybuilds.gg/en/tracker/4019737",
+     "takeaway": "Builder lesson: record and publish your process talks as a set, not as marketing clips. A boss, a class or any headline feature is built by several crafts at once, and keeping their talks together is what lets another team, or your own future hires, learn how the pieces fit."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "dateline": "Monday, November 23, 2026",
+   "stories": [
+    {
+     "body": [
+      "Epic Games will not support Blueprints or the Actor Gameplay Framework in Unreal Engine 6, Game Developer reported on November 23. In June, Epic had said both would coexist with the new system in early access so UE5 projects could upgrade gradually. Now the plan is Verse and Scene Graph only — a proprietary code language and a hierarchical system that lean heavily on AI for creation.",
+      "Epic says recent advances in AI should massively help convert UE5 projects to UE6, if not make conversion fully automatic, letting it deliver a Verse-first architecture, a new data model, modularity and AI operability on time. The cost is real: Clair Obscur: Expedition 33 was, by Sandfall's account, 95 percent built with Blueprints, and former Valve writer Chet Faliszek said his team will stay on UE5 because Blueprints let different disciplines take charge of their own work, while a prompt-based model removes that from their hands."
+     ],
+     "headline": "Epic Drops Blueprints From Unreal Engine 6, Bets AI Will Convert Old Projects",
+     "kicker": "UNREAL ENGINE 6",
+     "source_name": "Game Developer",
+     "source_url": "https://www.gamedeveloper.com/programming/unreal-engine-6-to-remove-blueprints-and-actor-gameplay-framework-from-the-beginning",
+     "takeaway": "Builder lesson: a visual-scripting layer is not just convenience — it is who on the team gets to build. Removing it changes the division of labour, not just the toolchain, so plan the migration as a staffing decision, not only a code conversion."
+    },
+    {
+     "body": [
+      "Daniel Isheden, a developer at Fenris Creations, has released CORTAO — Circular Occluder Ray-Traced Ambient Occlusion — as an open-source repository, Game Developer reported on November 23. CORTAO is a physically based, real-time screen-space ambient occlusion technique, the shading that grounds objects where surfaces meet. Fenris adopted Isheden's personal project for EVE Frontier and publicly shared its own implementation, streamlined for the studio's proprietary engine, after more than two years of work.",
+      "Isheden began the technique to fix common visual problems in scenes with high depth complexity, especially detailed vegetation. CORTAO computes ambient occlusion to a higher level of accuracy and, because it converges faster, needs less GPU time — which expands support for lower-end hardware. Its larger occlusion radius and accuracy suited EVE Frontier's vast, changing, player-generated space scenes, and Isheden says it can serve stylised, non-realistic visuals as well as realism."
+     ],
+     "headline": "Fenris Creations Open-Sources the Ambient Occlusion Technique Behind EVE Frontier",
+     "kicker": "EVE FRONTIER",
+     "source_name": "Game Developer",
+     "source_url": "https://www.gamedeveloper.com/programming/devs-can-now-utilize-high-end-ambient-occlusion-technique-seen-in-eve-frontier",
+     "takeaway": "Builder lesson: represent nearby surfaces as simple circular occluders and converge faster, and you buy accuracy and cheaper hardware support at once. Sharing the production version, not just a paper, is what lets other teams actually reuse it."
+    },
+    {
+     "body": [
+      "Outer Reach Productions' post-mortem for No Hander, posted November 23, starts with a single question: is letting go of a bike in mid-air and grabbing it back before you land actually fun? The first build was one file — a blocky rider, a red bike, a slope and a ramp — built before any menus or art. The core felt good early, so every later feature had something solid to hang on; if the flips had not been fun, the developer would have learned it on day one instead of month two, across more than 75 builds in about eight weeks.",
+      "Two decisions carried the project. Every mountain is generated from a short code, like MTN-S7K3D, and the same code always gives the same trail — endless levels, an easy way to share a run, and a way to re-ride the exact mountain where a bug appeared until it was fixed. And once the ride felt right, the developer recorded test rides and made them a rule: after any change, those rides had to come out exactly the same, so weeks of additions could not quietly turn the bike into something else. The honest failures are named too: eleven cozy camp games ate weeks, phones broke things that looked perfect on a monitor, and the trailer, left to the end, took 19 cuts."
+     ],
+     "headline": "No Hander Post-Mortem: Prototype the One Trick First, Then Lock the Feel With Recorded Rides",
+     "kicker": "NO HANDER",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1801810/post-mortem-no-hander-from-a-test-to-10.amp",
+     "takeaway": "Builder lesson: test the one mechanic alone first, make levels reproducible from a short seed code so bugs can be re-run exactly, and record golden test rides that every later change must still match — feel is protected by a rule, not by memory."
+    },
+    {
+     "body": [
+      "Studio Faro announced Mirror, a meditative co-op puzzle platformer for Steam and Nintendo Switch, on November 23. It tells the story of two lost souls, Red and Blue, described as two sides of the same coin. A single-player mode exists, but Studio Faro encourages players to find a friend and experience it together, ensuring both players always have a path forward.",
+      "The core mechanic is literal mirroring: both players' actions are mirrored, so if one player jumps, so does the other, even though their courses may look entirely different. Early puzzles teach players to calibrate their jumps and fill each other's positions; later stages add a shimmering oasis and an eclipse, and the final stages focus on becoming one — what one jumps on, the other must not need. It is the four-person Studio Faro team's first game together, projected for the fourth quarter of 2027."
+     ],
+     "headline": "Studio Faro's Mirror Makes Two Players Jump as One, So Each Must Always Leave the Other a Path",
+     "kicker": "MIRROR",
+     "source_name": "mxdwn Games",
+     "source_url": "https://games.mxdwn.com/news/studio-faros-cozy-platformer-game-mirror-announced-for-steam-and-nintendo-switch/amp/",
+     "takeaway": "Builder lesson: one shared input driving two different layouts turns empathy into a mechanic — you cannot solve your own side without picturing your partner's. The design rule that follows is strict: every puzzle must guarantee both players a way forward at the same time."
+    },
+    {
+     "body": [
+      "On November 23, the solo developer of Cookiesaner shared a six-month retrospective on the Godot 4 bullet-heaven game, in which the dog Cookie grows as she eats, gains attack power, moves more slowly, and eventually rolls through enemies in God Mode. The project uses Claude Code for programming while the creator makes the design decisions — and after earlier fixes repeatedly broke other parts of the game, almost 2,000 automated tests now run with every change.",
+      "The working method is specific: run several Claude Code sessions concurrently, give each session one job, reserve another session for planning and checking the work, and favour small, tested changes over asking an agent to implement an entire feature in one go. The art lesson matches the code lesson — separately generated walking frames did not stay consistent, so the developer abandoned them and rigged a single drawing instead, which worked better."
+     ],
+     "headline": "Cookiesaner Developer Runs Nearly 2,000 Godot Tests After Fixes Kept Breaking Other Systems",
+     "kicker": "COOKIESANER",
+     "source_name": "GameSlash",
+     "source_url": "https://gameslash.app/en/item/cookiesaner-claude-godot-regression-tests-nov2026",
+     "takeaway": "Builder lesson: with an AI coder, the safety net is the test suite, not the prompt. Split work into small changes, assign one job per session with a separate checking session, and lock in regression tests for the behaviour you want to preserve before you merge."
+    },
+    {
+     "body": [
+      "In a Wand Report interview published November 23, Dr Andy Starkey — AI researcher, cyberpunk novelist and developer of Omnipresent 2, in which you play a rogue AI escaping containment — set out what he calls responsible AI development. The software side of his game is heavily AI-assisted, but the writing is largely his, and he argues the distinction matters: if you prompt an AI to build a game for you, that is the AI's version of your game.",
+      "His method is control, not delegation. You have to be forensic about handholding the tool, one element at a time — how each element should come across and what message it should convey — and be careful about how loose you allow the models to go. He validates the feature, not each line of code: is the feature exactly what was described, does it affect anything else, is it buggy? And he insists the AI be shepherded into writing automated tests alongside the code, because left alone it will not do that."
+     ],
+     "headline": "Omnipresent 2 Creator Says Using AI Well Means Forensic Handholding, One Element at a Time",
+     "kicker": "OMNIPRESENT 2",
+     "source_name": "The Wand Report",
+     "source_url": "https://report.wand.com/interviews/omnipresent-2-creator-on-using-ai-responsibly",
+     "takeaway": "Builder lesson: experience is the steering wheel. Starkey uses ten years of expertise to push AI proposals in the right direction and judges output at feature level through playtesting and tests — letting the tool do grunt work while the human keeps creativity and verification."
+    },
+    {
+     "body": [
+      "The November 23 devlog for Contract Earth 2420, covering November 6 to 23, rebuilds the casino as a place instead of a menu: you walk up to a table, press E, the camera glides to the dealer, and the game floats above the table as a hologram with scanlines and a flicker that flares on wins and dims on losses. Every game shows its steps across the top, a WHAT WINS ladder that lights up your hand, what each chip pays, and one plain line explaining every result. The poker dealer is now a robot who greets you, gloats when the house wins, and gets rattled if you win three in a row.",
+      "The same instinct — make the player wait and read the world — runs through the ship changes. Confirming an attack no longer hits instantly: the pod leaves with a 30-second countdown, the first report says only where it landed, and damage streams in five minutes later, because having it all happen at once killed the anticipation. A performance pass took the busiest street from 14.6 million triangles to about 5 million, turned global illumination off for good because it was blowing out hand-authored lighting, and lifted the heaviest view from 60 to 70 frames per second on a mid-range card."
+     ],
+     "headline": "Contract Earth 2420 Devlog: Attacks Land Late on Purpose, and the Casino Leaves the Menus Behind",
+     "kicker": "CONTRACT EARTH 2420",
+     "source_name": "itch.io",
+     "source_url": "https://krunkford.itch.io/contract-earth/devlog/1800685/contract-earth-2420-turkey-day-devlog-early",
+     "takeaway": "Builder lesson: delay is a design tool — staging an attack's report builds anticipation that instant results destroy. And performance came from cutting triangles and protecting hand-authored lighting, not from adding a fancier lighting system on top."
+    },
+    {
+     "body": [
+      "Ubisoft has founded Motherbrain, a dedicated subsidiary focused on AI-driven game experiences, 80 Level reported on November 23, following the announcement in Ubisoft's recent earnings report. Motherbrain is the team behind Teammates, an experimental generative-AI first-person shooter featuring AI-enhanced NPCs whose responses and actions are generated in real time, along with an AI voice assistant named Jaspar.",
+      "Ubisoft stated Motherbrain's current focus plainly: new player experiences, smart NPCs with memory, and AI game masters that manage large-scale systemic worlds. The subsidiary aims to serve creators globally, not only Ubisoft's own studios. CEO Yves Guillemot said the aim is to empower creators and open up possibilities for richer, more immersive and engaging player experiences — while Ubisoft acknowledged, in its original Teammates release, that the team is aware of the criticisms around AI in games."
+     ],
+     "headline": "Ubisoft Establishes Motherbrain, a Subsidiary Built Around AI Teammates With Memory",
+     "kicker": "TEAMMATES",
+     "source_name": "80 Level",
+     "source_url": "https://80.lv/articles/ubisoft-established-a-new-studio-focusing-on-ai-driven-games",
+     "takeaway": "Builder lesson: Ubisoft is treating companion AI as a platform, not a one-game feature — memory, real-time generated responses and an AI game master for systemic worlds are being built once, as a subsidiary, to be reused across creators. The open question is whether it works beyond a prototype."
+    }
+   ]
+  },
+  {
    "date": "2026-11-22",
    "dateline": "Sunday, November 22, 2026",
    "stories": [
@@ -2832,4 +3331,4 @@
   }
  ]
 }
-sig:MEUCIQC4g3nBgiAsqfGkyDjw2egkTPtuT/yTrHohJ6MhRxL9zAIgJyleXUHGUDFB3uOjnUN9YBqx1KY5esxbkS8SprZgVAc=
+sig:MEUCIQCKlcbRXp90bpsjFa5AoTngpBtaVO87JfOKVGmF1sq8MAIgTSGXwQP0aWyLFbMJkAP/ysOLkbxRVbAUztNKgF1+6uU=
