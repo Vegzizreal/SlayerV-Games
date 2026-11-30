@@ -27,6 +27,7 @@ button:disabled{background:#3a3750;color:#9a97a8}
 <main>
   <h1>Watch — Bluetooth update <span class="ver" id="verTitle"></span></h1>
   <p>Tap Update here first — this page connects to the unit and holds its update channel open. Then, on the unit: wheel → UPDATE → OPEN UPDATE WINDOW. The transfer runs on the connection already open, and the unit never drops it to make room — your phone's media or pointer connection to the unit is left as it is. First time only: match the 6-digit code on the unit and accept.</p>
+  <p class="warn">On a PC: connect through this page only. Do not pair the watch in Windows Bluetooth settings — Windows treats it as a mouse, and that pairing will fight this page and drain the watch.</p>
 
   <button id="updateBtn">Update</button>
   <div class="bar"><div id="fill"></div></div>

@@ -17,11 +17,11 @@
         },
         {
           "offset": 131072,
-          "path": "charm_pet_w-1.26.bin"
+          "path": "charm_pet_w-1.27.bin"
         }
       ]
     }
   ],
   "name": "Watch W",
-  "version": "1.26"
+  "version": "1.27"
 }
