@@ -1,6 +1,6 @@
 {
-  "file": "charm_pet_w-1.27-app.bin",
+  "file": "charm_pet_w-1.28-app.bin",
   "patches": {},
-  "sha256": "d0fbc16ed8a1ece33552c30ace8aed8a7beabd1a6961a3c7c6f17a4b5382f996",
-  "version": "1.27"
+  "sha256": "5d9b7c58c95fd89cae3d5077b80307fc9326bb6fa16b1977b7a7e9924802f88d",
+  "version": "1.28"
 }
