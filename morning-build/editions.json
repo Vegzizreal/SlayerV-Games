@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "date": "2026-12-01",
+   "dateline": "Tuesday, December 1, 2026",
+   "stories": [
+    {
+     "kicker": "ROGUE WHEELS",
+     "headline": "Rogue Wheels Makes Every Drop of Fuel a Decision Between Winning the Fight and Reaching the Next Town",
+     "body": [
+      "Blue Pear Studios' two-person team, Andrius and Erika, built Rogue Wheels around one shared resource: the fuel you spend on card actions in a fight is the same fuel you need to travel to your next destination. Fuel Supply is the tank; each round the engine draws Immediate Fuel from it to power actions, and any unused fuel returns to the supply — so overspending to win now visibly leaves less for the journey ahead. The closest inspiration, they say, was Darkest Dungeon's torch: a resource that makes you think about the whole journey, not just the current battle.",
+      "The demo taught the harder lesson. One day after launch the team made the game easier, tripled the tooltips and added tutorial explanations, because mechanics that had become second nature over four years of development were not intuitive to first-run players. Identity came from visible consequences too: relics you collect now appear on your car, an idea borrowed from The Binding of Isaac, so the car's appearance tells the story of your run. Early Access is planned for Q2 2027."
+     ],
+     "takeaway": "Builder lesson: one resource serving two time horizons creates tension in every spend — win the fight or keep the journey alive. Make the transfer visible (tank to engine and back) so players can read the trade-off before they commit, and never trust that a system obvious to its makers is obvious to a new player.",
+     "source_name": "Coloured Static Press",
+     "source_url": "https://colouredstaticpress.com/rogue-wheels-blue-pear-studios-behind-the-signal-interview/"
+    },
+    {
+     "kicker": "CINEMENTAL",
+     "headline": "Cinemental Ditches Random Drops and Hard Walls for Deterministic Noise and Friction That Never Softlocks",
+     "body": [
+      "Developer Chiwaruchk's first devlog for Cinemental, a Godot 4 idle game about recovering lost films from cosmic noise, explains why the old system failed at scale: weighted-random scans frustrated players hunting specific rare films, an Entropy Wall froze extraction completely if you had spent your Echo Matter elsewhere, and no reward arrived until 100% completion. The replacement is deterministic: Sweep Probes lower a 5-year sector's noise in fixed steps (100% to 80% to 60%), films emerge at fixed clarity thresholds by rarity, and the UI shows exactly how many sweeps remain.",
+      "The wall became a slowdown instead of a stop. Crossing an unstabilized stratum now applies Impedance Friction — extraction speed drops to 25% but Echo Matter yield stays at 100% — and stabilizing restores full speed with a 5% surge. Rewards are paid per stratum crossed, not only at the end, and offline progress is solved analytically so it matches the tick-by-tick simulation whether you are away 10 minutes or 7 days."
+     ],
+     "takeaway": "Builder lesson: replace a stop with a slowdown, and hidden RNG with visible progress. A penalty that keeps yield flowing preserves agency; a hard wall plus spent currency is a softlock wearing a costume. Show the player the exact distance to the next threshold.",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1818710/devlog-1-ditching-rng-softlocks-designing-deterministic-film-recovery-in-cinemental.amp"
+    },
+    {
+     "kicker": "SLOPVIVOR",
+     "headline": "Slopvivor Ships at 264 KB With Zero Asset Files — Every Sprite, Sound and Song Is Generated in Code",
+     "body": [
+      "SLOPVIVOR, a bullet-heaven roguelite about surviving 20 minutes of AI slop, contains no image, audio or font files at all — the whole game is about 264 KB. Its simulation is Zig compiled to WASM: freestanding, no allocator, fixed 60 Hz and fully deterministic, with entities in flat arrays and a spatial hash grid handling up to 5,000 enemies. Every sprite is an ASCII grid or procedural drawing in TypeScript, auto-outlined and lit, then packed into an atlas when the game boots; even the 5x7 pixel font is code.",
+      "The audio is a second Zig program, a synth running inside an AudioWorklet with band-limited oscillators, filters and a ping-pong delay — about 60 synthesized sound effects plus a generative music sequencer whose layers follow fight intensity. Determinism is the payoff feature: a seed link replays the exact same run for a friend, and a headless bot runs the identical sim the browser runs, so AI agents could play hundreds of runs to tune the difficulty curve, XP and drops."
+     ],
+     "takeaway": "Builder lesson: a hard constraint (no asset files) forced a deterministic core, and determinism then paid rent three times — shareable seed replays, automated balance testing, and a Daily Run leaderboard that can be trusted. Pick constraints that buy features, not just bragging rights.",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1819308/264-kb-zero-asset-files-how-slopvivor-draws-plays-and-sings-everything-in-code.amp"
+    },
+    {
+     "kicker": "MEMORIES STAY",
+     "headline": "Memories Stay Puts Its New Indoor Map Into Automatic Checks, Suspects the Check First, and Fixes the Engine Instead of Granting an Exception",
+     "body": [
+      "Yeoulgame's December 1 devlog for Memories Stay puts Kyle's house into the same automatic checks as the village: manual checks rewritten as rule sentences — you can walk from the bed to the front door (410 cm), you can reach every examinable object, furniture must not overlap, and a furniture image must not spill outside its blocking box. The first run passed 19 of 21. One failure turned out to be the check's own mistake (it measured without the character's cell-center offset); the other, a bed image spilling 35 cm left, survived two attempts to excuse it as an exception.",
+      "So the developer fixed the engine instead, adding a field that stores a furniture image's position separately from its blocking box — 21 of 21. The same discipline fixed a corner snag: instead of checking 8 points around the body, collision now uses the shortest distance between the body circle (27 cm) and the box, and a measure-only pass over 3,708 tests took push-ins from 6 to 0 after the fix. Development then paused for the week, deliberately left in a passing state."
+     ],
+     "takeaway": "Builder lesson: turn manual QA into rule sentences with numbers, suspect the check before the game, and treat exceptions as a last resort — when the exception's conditions fail, fix the engine. Measure first, fix one place, re-measure to zero, and stop in a passing state.",
+     "source_name": "itch.io",
+     "source_url": "https://yeoulgame.itch.io/memories-stay/devlog/1821374/dec-1-firming-up-the-indoor-map-with-automatic-checks-and-a-week-off"
+    },
+    {
+     "kicker": "ALL ADRIFT",
+     "headline": "ALL ADRIFT Lets Players Operate on the Text That Defines the World — Write 'Fire, Be Wet' and Fire Becomes Wet",
+     "body": [
+      "Vittgen, a Seoul-based studio of Korean and Japanese creators, released a surprise demo on December 1 for ALL ADRIFT, a 'space surgery RPG' built around a manifesto that defines the world. Players enter that text itself — cutting out passages, adding new text and piecing them together. Write 'Fire, be wet' and fire becomes wet. The surgery targets scale from a single person's inner workings to a species, a forest's food chain, a civilization's ideology and a planet's innate properties; cut into a planet's past and the present is turned upside down.",
+      "Protagonist Cyan Lightchaser, an imperial intelligence officer nicknamed the Cosmic Surgeon, is herself a living manifesto, and her new order is to compile a Bible for the Empire from moments in history and mythology — the passages players select will become the rules that govern the universe. Writer, director and producer Baek Sang-hyun framed the demo release as a deliberate anchor-dropping in an era when, in his words, a single sentence can print out a world. The full game is scheduled for PC in 2027."
+     ],
+     "takeaway": "Builder lesson: make the fiction's core object the actual system object. Here text is not flavor written over the simulation — the document IS the world's ruleset, so editing, story and gameplay are one act. When a game's central metaphor can be operated on directly, every interaction teaches the theme.",
+     "source_name": "Game*Spark",
+     "source_url": "https://en.gamespark.jp/article/2026/12/01/2864.html"
+    },
+    {
+     "kicker": "RAYMAN LEGENDS RETOLD",
+     "headline": "Rayman Legends Retold Spends Its Delay on Menus, the World Map, End-of-Level Screens, Balance and Visual Clarity",
+     "body": [
+      "Realisation Director Marco Renso told Loot Level Chill that the biggest challenge on Rayman Legends Retold, out December 3, was reimagining Legends with its own identity while still feeling right to longtime fans and welcoming newcomers — including bringing a little more order to a rich, varied lore that every fan pictures differently. Voice actors shape the result directly: their own interpretations of a character give animators new ideas and nuance, Renso said, rather than animation simply being built to a fixed performance.",
+      "Asked where the delay's extra time went, Renso pointed between the levels, not at more levels: navigation through the menus and world map, the end-of-level screens, continued gameplay balance work, visual clarity in some areas, and performance optimization on consoles. His biggest takeaway was how expressive 3D animation can be and how much every frame matters in a platformer — especially a Rayman game, a brand he says is always trying to surprise the player."
+     ],
+     "takeaway": "Builder lesson: delay time is a budget — spend it on the surfaces players touch constantly (menus, maps, results screens, clarity, performance) and on frame-level animation feel, not only on new content. A remake earns its identity in polish and ordering, not in volume.",
+     "source_name": "Loot Level Chill",
+     "source_url": "https://lootlevelchill.com/features/rayman-legends-retold-marco-renso-interview-delays-challenges-and-the-future/"
+    },
+    {
+     "kicker": "PRECISION BOUNDARIES",
+     "headline": "Precision Boundaries Replaces a Pile of Keybindings With One Pause-Menu Interface and Lets Farmers Plan Fields Before They Spend",
+     "body": [
+      "CyberTrace Studios' Precision Boundaries mod for Farming Simulator 25 began as a simple fix — a visible boundary so survival-map players stop opening the map to guess where their land ends. As features grew, the controls did too, until the keybinding count became, in the developer's words, a little ridiculous. The upcoming update moves everything into a dedicated interface inside the game's pause menu, in four sections — General Settings, Properties, Field Planner and Saved Layouts — leaving just three configurable keybindings, designed to feel like part of Farming Simulator rather than a tool sitting on top of it.",
+      "The Field Planner is the bigger design step: players design a field first — dimensions, position, rotation and safety buffer — preview it against the property's actual shape instead of a generic rectangle, and use the outline as a guide while plowing. Fields are no longer forced rectangles either: predefined shapes (triangle, trapezoid, L and T shapes) plus custom polygons of up to 64 corner points. The developer is explicit that the mod should never auto-build the farm — planning is the tool, the work stays gameplay."
+     ],
+     "takeaway": "Builder lesson: when a tool's controls outgrow the game, fold them into the game's own menus and cut inputs to a handful. And planning layers create real value without removing play: preview against the true shape, commit resources only after the plan fits.",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1821807/developer-talk-1-beyond-property-boundaries.amp"
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "dateline": "Monday, November 30, 2026",
    "stories": [
@@ -3331,4 +3414,5 @@
   }
  ]
 }
-sig:MEUCIQCKlcbRXp90bpsjFa5AoTngpBtaVO87JfOKVGmF1sq8MAIgTSGXwQP0aWyLFbMJkAP/ysOLkbxRVbAUztNKgF1+6uU=
+
+sig:MEQCICo8XtQTN2zJDwYc5x4IJspqhe3rmvl/lGCzg+pAn03DAiB5BqkTzY4Dpz5N1S2BC/b6bWvEtBU9fUUXEIK3WSh8Bg==
