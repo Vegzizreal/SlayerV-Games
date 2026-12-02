@@ -1,6 +1,76 @@
 {
  "editions": [
   {
+   "date": "2026-12-02",
+   "dateline": "Wednesday, December 2, 2026",
+   "stories": [
+    {
+     "kicker": "SLAY THE SPIRE 2",
+     "headline": "Slay the Spire 2's Co-op Was Prototyped as a Board Game — and It Teaches New Players by Letting Them Watch a Veteran Skip a Card Reward",
+     "body": [
+      "Mega Crit co-founder Casey Yano told a CiGADC 2026 fireside chat in Shanghai, reported by GameTeahouse on December 2, that the sequel's first priority is not more content but re-examining the systems already there. Boss relics were rethought early, and because the original was built in Java — with the memory and performance limits that came with it — the underlying architecture is being rebuilt before new content piles onto it.",
+      "Co-op, the sequel's major new feature, was prototyped as a board game, drawing on the original's co-op mod and on Across the Obelisk. Yano's sharpest point is that co-op is also the tutorial: strategies like skipping a post-battle card reward are hard to explain but easy to learn when a newcomer watches a veteran do it and can ask why on the spot. A narrative puzzle system — rearranging scrambled story fragments — was built, tested and scrapped; only the fragments stayed. Early Access will be read through behaviour, not surveys: how often players actually choose multiplayer, and which characters they use, with anonymized, opt-out data."
+     ],
+     "takeaway": "Builder lesson: prototype multiplayer on paper before networking it, and design co-op so expertise is visible and askable — a partner's puzzling decision, seen live, teaches faster than any tutorial text. And re-audit inherited systems before adding content: a sequel's first job is fixing the foundations the first game outgrew.",
+     "source_name": "GameTeahouse",
+     "source_url": "https://youxichaguan.com/en/archives/225101",
+     "image_url": "https://i.ytimg.com/vi/zP31ZRGOKMk/hqdefault.jpg",
+     "image_credit": "Gameplay — czar_armadillo with GrimXee via YouTube",
+     "image_link": "https://www.youtube.com/watch?v=zP31ZRGOKMk"
+    },
+    {
+     "kicker": "HELA",
+     "headline": "Hela's Co-op Puzzles Work Solo Because Your Mouse Can Leave a Copy Behind",
+     "body": [
+      "Windup Games' Hela: of Mice & Magic launched December 1 with puzzles that can ask two mice to hold different ends of a rope — even when only one person is playing. The answer is Shades: magical copies that keep doing whatever your mouse was doing when you made them. Leave a Shade holding a lasso taut on a paint can and walk away; leave one as an anchor and rappel from it. The same rule turns a two-body puzzle into a sequence of placements for a solo player, while real partners can adjust both ends at once — and Shades stay available in co-op, so a group can still park one on a job.",
+      "The session structure bends the same way: two players split-screen per device, four players online in total, mixed freely, with cross-play across the full story. Progression bends too — remedies brewed back at the witch's cottage change how mice move and interact, so a place you crossed on the first visit can hold an obstacle only a later remedy answers, giving the return trip a purpose."
+     ],
+     "takeaway": "Builder lesson: design the stand-in first and multiplayer inherits it. One rule — a copy keeps doing your last job — covers solo, co-op and mixed sessions, instead of a co-op game with a bot bolted on afterwards. A Shade can hold a line where you left it; only a friend notices where the other end should go.",
+     "source_name": "GeekRadar",
+     "source_url": "https://geekradar.co/article/hela-co-op-puzzles-shades-solo-split-screen",
+     "image_url": "https://i.ytimg.com/vi/j2eoexzZS7A/hqdefault.jpg",
+     "image_credit": "Dev video — Windup Games via YouTube",
+     "image_link": "https://www.youtube.com/watch?v=j2eoexzZS7A"
+    },
+    {
+     "kicker": "DEAD COPIES",
+     "headline": "DEAD COPIES Makes the Body From Your Failed Attempt the Tool for Your Next One",
+     "body": [
+      "Solo developer Jeremiah Costello (DustyEffsky) told Coloured Static Press that DEAD COPIES grew from one physical rule: when an employee dies, a replacement takes over and the body stays in the room, so the company — and the next employee — can still find a use for it. Rooms are therefore designed as problems that change across attempts: built around one core idea but no fixed route, with weight, position, timing and machinery readable enough that a solution feels worked out, and unanticipated solutions welcomed when they emerge from consistent rules.",
+      "The scoring separates experimenting from optimising. A headcount target is a performance assessment, not a hard limit, and four staffing levels run from GRACE PERIOD's unlimited copies to the far less forgiving PERFORMANCE IMPROVEMENT PLAN, so players choose their own pressure. The visuals are built procedurally in code (Unity, C#), keeping the distance short between changing a rule and seeing it in a playable room. A free 13-operation demo lands December 17, 2026; the full game is planned for March 9, 2027."
+     ],
+     "takeaway": "Builder lesson: failure that changes the state beats failure that resets it — a dead attempt that leaves a tool behind teaches the room while it equips the retry. And split difficulty into a target to beat and a limit that ends the run, so the price of experimenting is a worse score, never a locked door.",
+     "source_name": "Coloured Static Press",
+     "source_url": "https://colouredstaticpress.com/dead-copies-jeremiah-costello-dustyeffsky-behind-the-signal-interview/",
+     "image_url": "https://i.ytimg.com/vi/PJ9Qi8aWrXg/hqdefault.jpg",
+     "image_credit": "Announcement trailer — DustyEffsky via YouTube",
+     "image_link": "https://www.youtube.com/watch?v=PJ9Qi8aWrXg"
+    },
+    {
+     "kicker": "INARI",
+     "headline": "INARI's Easy Mode Turns Your Health Bar Into an Enemy You Have to Kill",
+     "body": [
+      "1HP STUDIO director Yeoil's December 1 Steam announcement — the final update before INARI's playtest, reported by Inven Global — replaces the Kickstarter demo's segmented HP in Easy (Story Mode) with Soul Recovery. Taking damage transfers a fragment of Izuna's soul into a nearby enemy; kill that enemy to reclaim it, and take another hit before you do and you die. Hard difficulty skips the negotiation entirely: one hit kills.",
+      "Soul Flames do two jobs at once: they are checkpoints, and touching one activates a gauge that fills from resources dropped by defeated enemies — while it lasts, Izuna moves faster, but it only stays up while you keep killing. The Explosive Shuriken adds area damage at a higher stamina cost, and teleportation remains the centre of combat, with finer aim sensitivity, a left-stick aim option and Steam Deck support added for the playtest."
+     ],
+     "takeaway": "Builder lesson: make the recovery action the same verb as the core loop. INARI is a game about blinking forward into enemies, so getting your health back means attacking a marked target, not retreating — damage creates an aggressive objective with a deadline instead of a pause in the action.",
+     "source_name": "Inven Global",
+     "source_url": "https://www.invenglobal.com/articles/29362/korean-indie-inari-unveils-new-combat-features-for-playtest"
+    },
+    {
+     "kicker": "THE ETERNAL CASTLE",
+     "headline": "The Eternal Castle Designs Every Area Around One Question — and With Four Colours, Adds Almost Nothing Else",
+     "body": [
+      "Creative director Leonard Menchiari told Xbox Wire, as The Eternal Castle [REMASTERED] arrives on Xbox with the Lost Tales DLC and local two-player co-op, that every area answers one question: who did people turn to once nobody came to help them? In the ruins it is a man who calls himself a god; in the lab, a scientist experimenting on everyone to bring back his dead wife; in the city, a dictator hoarding a glider, and the AI itself. The event that cut Earth off from its colonies is never shown and never explained — only its consequences are playable.",
+      "The restraint is forced by the palette: with four colours on screen, every detail added reads as intentional, so the team adds very few — a body outside a locked door, a note on a terminal, a diary page. The same commitment runs through the feel: controls are heavy on purpose so every action commits, death sends you back into a dream, layouts change between saves, and deeper layers of truth wait behind deathless and harder runs — including a glider the game never tells you to look for."
+     ],
+     "takeaway": "Builder lesson: give each area a single question and a strict detail budget. When almost nothing can be shown, whatever survives the budget is read as meaning — scarcity is what makes environmental storytelling legible instead of decorative.",
+     "source_name": "Xbox Wire",
+     "source_url": "https://news.xbox.com/en-us/2026/12/01/inside-the-eternal-castles-strange-and-surreal-post-ai-world/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "dateline": "Tuesday, December 1, 2026",
    "stories": [
@@ -3414,5 +3484,4 @@
   }
  ]
 }
-
-sig:MEQCICo8XtQTN2zJDwYc5x4IJspqhe3rmvl/lGCzg+pAn03DAiB5BqkTzY4Dpz5N1S2BC/b6bWvEtBU9fUUXEIK3WSh8Bg==
+sig:MEYCIQC8qL21Ofxl9Ird6UXEVWFEuHEuzAykBUjwa9ZTwpHgbwIhAOMqPXss0xNNZkcg/WL/QZW8hgvTVGKEdoqvmkgOaNpU
