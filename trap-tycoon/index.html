@@ -23,7 +23,7 @@ html{height:100dvh;overflow:hidden;}
 
 (function () {
   'use strict';
-  var MY_VER = 285;
+  var MY_VER = 286;
   var BASE = 'https://vegzizreal.github.io/SlayerV-Games/trap-tycoon/';
   var MARKER = 'TT-UPDATER-V1';
   var DB_NAME = 'tt-updater', STORE = 'kv';
@@ -394,8 +394,6 @@ body.tt-miniphone .pg .shopsec{margin:14px 0 8px}
 body.tt-miniphone .pg .wp-apply,body.tt-miniphone .pg .wp-reset{min-height:44px}
 body.tt-miniphone .pg .android-backbtn{min-width:44px;min-height:44px;padding:10px 12px}
 body.tt-miniphone .pg .msg-back{min-width:44px;min-height:44px}
-body.tt-miniphone .pg .msg-input{min-height:44px}
-body.tt-miniphone .pg .msg-send{min-height:44px}
 body.tt-miniphone .pg .msg-sweepbtn{min-height:44px;padding:5px 14px}
 </style>
 </head>
@@ -1683,11 +1681,6 @@ body.electron-phone #ewin-controls{display:flex}
 .msg-reply.msg-reply-no:active{background:rgba(220,38,38,.35)}
 .msg-reply{background:rgba(26,115,232,.14);border:1px solid rgba(138,180,248,.55);color:#8ab4f8;border-radius:14px;padding:3px 10px;font-size:11px;font-weight:600;cursor:pointer;line-height:1.3;min-height:44px;display:inline-flex;align-items:center;box-sizing:border-box}
 .msg-reply:active{background:rgba(26,115,232,.32)}
-.msg-composer{display:flex;gap:8px;padding:8px 12px calc(10px + env(safe-area-inset-bottom,0px))}
-.msg-input{flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:10px 16px;color:#fff;font-size:14px;outline:none}
-.msg-input::placeholder{color:rgba(255,255,255,.4)}
-.msg-send{background:#1a73e8;border:none;color:#fff;border-radius:20px;padding:10px 20px;font-size:14px;font-weight:600;cursor:pointer}
-.msg-send:active{background:#1557b0}
 .pg[data-theme="light"] .msg-reply{background:rgba(26,115,232,.08);border-color:rgba(26,115,232,.5);color:#1a73e8}
 .pg[data-theme="light"] .msg-inputbar{background:#f2efe8;border-top-color:rgba(0,0,0,.08)}
 
@@ -3519,7 +3512,7 @@ var WORKERS={
  squeak:{name:"Squeak",icon:"😰",price:25,dur:90,pyield:0.45,blurb:"🌱 45% → 70% · learns every 5 cooks",quote:"okay so that one finished!! i think it went good?? lmk!!"}
 };
 var SPEED_OPTS=[30,45,60,75,90,105,120];
-var GAME_VER="v285";
+var GAME_VER="v286";
 var GAME_MIN_SHELL=108;
 var ROACH_IMG="data:image/webp;base64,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";
 var CHANGELOG=[
@@ -6143,7 +6136,7 @@ function render(){
   h+='</div>';
   return h;
  }
- function convoTailHTML(c){
+ function convoTailHTML(c,tailOpts){
   var h='';
   
 
@@ -6176,6 +6169,9 @@ function render(){
    
    
   var _mreps=msgRepliesFor(c);
+  
+
+  if(tailOpts&&tailOpts.noChat)_mreps=_mreps.filter(function(rp){return !!rp.act;});
   if(_mreps.length){
     
    var _accepts=_mreps.filter(function(rp){return rp.act!=="order-dismiss";});
@@ -6210,8 +6206,6 @@ function render(){
    h+='</div>';
    h+='</div>';
   }
-   
-  h+='<div class="msg-inputbar"><div class="msg-composer"><input type="text" class="msg-input" data-contact="'+escHtml(c.name)+'" placeholder="Type a message..." autocomplete="off"><button type="button" class="msg-send" data-act="msg-send" data-contact="'+escHtml(c.name)+'">Send</button></div></div>';
   return h;
  }
  function dealRoachConvo(){
@@ -6229,7 +6223,7 @@ function render(){
   var _merged=(S.roachMsgs||[]).map(function(n){return {from:"them",text:n.m,t:n.t};});
   if(_rc&&_rc.msgs)_merged=_merged.concat(_rc.msgs);
   h+=convoMsgsHTML(_rc||{name:"Roach"},_merged);
-  if(_rc)h+=convoTailHTML(_rc);
+  if(_rc)h+=convoTailHTML(_rc,{noChat:true});
   h+='</div>';
   return h;
  }
@@ -8875,31 +8869,6 @@ function msgReplyState(c){
  if(c.order)return "order";
  if((c.lastFulfilledAt||0)>(c.lastOrderAt||0))return "done";
  return "idle";
-}
- 
-function fuzzyMatchReply(input,replies){
- var norm=input.toLowerCase().trim().replace(/[^a-z0-9 ]/g,"");
- if(!norm)return null;
- var best=null,bestScore=0;
- replies.forEach(function(rp){
-  var rt=rp.text.toLowerCase().replace(/[^a-z0-9 ]/g,"");
-  var score=0;
-   
-  if(norm===rt)score=100;
-   
-  else if(rt.indexOf(norm)>=0||norm.indexOf(rt)>=0)score=80;
-   
-  else{
-   var nw=norm.split(/\s+/),rw=rt.split(/\s+/);
-   var common=nw.filter(function(w){return rw.indexOf(w)>=0;}).length;
-   if(common>0)score=(common/Math.max(nw.length,rw.length))*60;
-    
-   if(/\b(bet|yeah|yes|yep|ok|okay|sure)\b/.test(norm)&&/\b(bet)\b/.test(rt))score=70;
-   if(/\b(nah|no|nope|pass)\b/.test(norm)&&/\b(nah|nope)\b/.test(rt))score=70;
-  }
-  if(score>bestScore){bestScore=score;best=rp;}
- });
- return bestScore>=50?best:null;
 }
 
 
@@ -11948,29 +11917,6 @@ root.addEventListener("click",function(e){
  if(a==="fsdefault"){S._suppressNotif=true;S.fullscreenDefault=(b.dataset.v==="1");save();render();return;}
  if(a==="msg-back"){S.msgView=(S.msgView&&S.msgView.indexOf("__runner_")===0)?"phonebook":"list";save();render();ttMsgListToTop();return;}
  if(a==="msg-reply"){doSendReply(b.dataset.contact,b.dataset.reply);return;}
- if(a==="msg-send"){
-  var _input=document.querySelector('.msg-input[data-contact="'+b.dataset.contact+'"]');
-  var _text=_input?_input.value.trim():"";
-  if(!_text)return;
-  var _c=getContact(b.dataset.contact);
-  if(!_c)return;
-  var _reps=msgRepliesFor(_c);
-  var _match=fuzzyMatchReply(_text,_reps);
-  if(_match){
-    
-   if(_match.act==="order-accept"){doAcceptOrder(_c.name,_match.variant);}
-   if(_match.act==="order-accept-thru"){doAcceptThruOrder(_c.name,_match.variant);}
-   else if(_match.act==="order-dismiss"){doDismissOrder(_c.name,_match.variant);}
-   else{doSendReply(_c.name,_match.id);}
-  }else{
-   
-
-   var _lm2=_c.msgs&&_c.msgs[_c.msgs.length-1];
-   if(_lm2&&_lm2.from==="me"&&_lm2.text===_text){S.msg="Already sent that — give them a chance to reply.";save();render();}
-   else{_c.msgs.push({from:"me",text:_text,t:Date.now()});maybeReact(_c,_c.msgs[_c.msgs.length-1]);_c.unread=false;save();render();}
-  }
-  return;
- }
  if(a==="order-accept"){doAcceptOrder(b.dataset.contact,b.dataset.variant);return;}
  if(a==="order-accept-thru"){doAcceptThruOrder(b.dataset.contact,b.dataset.variant);return;}
  if(a==="task-deliver-here"){
@@ -13926,7 +13872,7 @@ function ttLogEnsureEls(){
   ttLogFeed('0.0s debug log \u2014 session start; previous session tail: ' + ttLogPrev.length + ' line(s) kept');
 })();
 window.__ttLogText = ttLogText;
-ttTrace('glue alive', 'v285 tracer on (Settings > Debug log)');
+ttTrace('glue alive', 'v286 tracer on (Settings > Debug log)');
 
 
 ttTrace('doc source', 'TTCity=' + (typeof TTCITY_DOC === 'string' ? 'string ' + TTCITY_DOC.length + 'B' : String(TTCity_DOC)));
