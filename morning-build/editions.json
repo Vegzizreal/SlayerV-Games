@@ -1,6 +1,92 @@
 {
  "editions": [
   {
+   "date": "2026-12-03",
+   "dateline": "Thursday, December 3, 2026",
+   "stories": [
+    {
+     "kicker": "QUEEN'S DOMAIN",
+     "headline": "Queen's Domain Lets Players Break Its Sequence — and Rewards Them for It",
+     "body": [
+      "Freshly Baked Games' Eric Berger and Bradley Boothe told PlayStation Blog on December 2 how the two-person team built Queen's Domain: uniquely built environments at PS2-level polygon counts instead of modular kits, and no map, objective markers or quest journal at all. Secrets are taught by skeletons — one pressed against a wall near the Endu shrine points at it, and pressing X there opens a secret chamber, a demo-era solution that spread across the whole Isle of Neasied.",
+      "The Holy Sword Endu's air dash reframes familiar ground, a starting-area well Berger added with no plan drops into the late-game Verdant Forest directly below, and the Cestus glove's air uppercut — a secondary attack on a player-requested weapon — accidentally works as a double jump. The team kept it: the whole game, Berger said, supports being sequence-broken as much as possible, and they patch only when a player gets stuck, never to remove the trick. Weapons hide secrets too: evolutions at double max level began as a demo Easter egg, and players loved it so much about five more evolving weapons were added."
+     ],
+     "takeaway": "Builder lesson: reward experimentation instead of policing the intended route. Keep the accidental double jump, let a decorative well become a shortcut to a late-game area, and accept that missable secrets gain their meaning from the risk of missing them.",
+     "source_name": "PlayStation Blog",
+     "source_url": "https://blog.playstation.com/2026/12/02/how-the-design-of-queens-domain-created-a-vast-secret-filled-world/",
+     "image_url": "https://i.ytimg.com/vi/oXzfvNq4LiU/hqdefault.jpg",
+     "image_credit": "Gameplay — Lady Lilia via YouTube",
+     "image_link": "https://www.youtube.com/watch?v=oXzfvNq4LiU"
+    },
+    {
+     "kicker": "ABYSS EXPEDITION",
+     "headline": "Abyss Expedition Makes a Good Weapon the Start of a Decision, Not the End of the Search",
+     "body": [
+      "Jaehoon Lee of SONGI STORE told GameLog News in a December 2 email interview that Abyss Expedition, his mobile roguelike, grew from the prize boards in Korean stationery shops: you pick a square yourself and reveal what is under it. He kept that act of choosing, so each loot board has a fixed number of squares and pays a reward for clearing them all — finding a good weapon early therefore starts a conflict instead of ending the search.",
+      "Keep opening tiles for the board-clear reward, or swap in a fresh board because the next fight says you need armor more than rarity? The gear also has to fit the bag and the rest of the build, and the next battle is the feedback that tells you whether the arrangement works. Lee's stated hardest problem is teaching: showing a player where to tap is not the same as teaching why finishing a board can be the right call, and he is still working on the opening minutes."
+     ],
+     "takeaway": "Builder lesson: keep the decision alive after success. Attach a visible completion reward to the search and let the next fight change what the player needs, so a good draw opens a trade-off — clear, swap, or rearrange — instead of closing the system down.",
+     "source_name": "GameLog News",
+     "source_url": "https://www.gamelognews.com/articles/abyss-expedition-interview-jaehoon-lee-on-making-loot-a-meaningful-choice"
+    },
+    {
+     "kicker": "CAVERN",
+     "headline": "Cavern's Balanced Floors Can Slip Again — and Overhunting Breaks Them at Once",
+     "body": [
+      "DewaldoDev's Cavern 0.17.0 devlog, posted December 2, ends permanent balance. A balanced floor can now drift into one new trouble — never more than one floor at a time, mild at first and weeks from collapse — and taking a species below half its numbers on a balanced floor tips it at once, with a warning as its numbers get low. Below depth 5, troubles mend only in proportion to the work done on them: do half of what a trouble asks and it mends at half speed, so visiting is no longer enough.",
+      "In exchange the deep floors start gentler — fewer troubles, the hard ones later, at least 15 to 20 days before a neglected floor loses a kind — and balance now pays through gift hollows and sellable materials. The notebook also stops conflating two signals: Stable, Strained or Collapsing says where a floor's numbers are heading, while a separate line says whether its troubles are mending, mending slowly, or not mending and getting worse, and the spirit warns once when a floor left alone for three days starts collapsing."
+     ],
+     "takeaway": "Builder lesson: a solved system that stays solved stops being played. Add slow decay plus one fast, player-caused break, pay the player for maintaining the state, and split the status display so population trend and repair progress are never read as the same number.",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1826044/cavern-0170-balanced-floors-reveal-secrets.amp"
+    },
+    {
+     "kicker": "DUNGEON COMPILER",
+     "headline": "Dungeon Compiler Lets Players Hack the Enemy's Program Instead of Dealing 8 Damage",
+     "body": [
+      "Thyssen Studio's December 2 devlog for Dungeon Compiler starts from a winning player's feedback: prioritize more interesting, complex, varied mechanics that are immediately accessible, even if things sometimes get degenerate and broken. Update 3 built that wish list. The new cards do not deal damage — they edit the enemy's program: SWAP its first two moves, FREEZE its second move, FLUSH its register to zero, SIPHON its charge, INJECT a permanent NOP, and FORWARD turns the junk NOPs an enemy spammed into your deck into cancelled enemy moves.",
+      "Players also get the programming tools the enemies had: ADD, PIPE, IF 10+ and MOV R read the lines above them, so STRIKE, HEAVY and ADD can hit for 6, then 13, then 19, and LOGIC BOMB plants a line inside the enemy's program that its own LOOP repeats. The brakes are built in rather than bans: VIRUS stacks like poison but loses a third of its stacks every turn, and elites and bosses arrive PATCHED against a repeated hack while revealing their run-specific EXPLOIT weak spot in return."
+     ],
+     "takeaway": "Builder lesson: let players attack the opponent's plan, not just its hit points. Broken combos can stay if they decay on their own and the enemy adapts — degenerate is fun, degenerate forever is a spreadsheet.",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1825180/update-3-degenerate-and-broken-on-purpose.amp"
+    },
+    {
+     "kicker": "ALEPH PROJECT",
+     "headline": "Aleph Project's Co-op Drops Your Keys When You Die, So Nobody Gets Stuck Without Them",
+     "body": [
+      "Geckones' December 2 devlog adds co-op for up to four players on the same network to the aleph project, alongside three new characters who look different but play identically. Everyone has their own screen and can go to any room, doors, keys and kills count for everyone, menus do not pause the game, the host's game saves the world, and a dropped connection tries to reconnect by itself.",
+      "The co-op thinking is sharpest around death. Your body stays where it fell with your name above it, and another player can revive you at half health — but keys and puzzle items drop beside the body, and they drop again if you simply leave the game, so a dead or departed player can never lock the group out of progression. If everyone dies the episode restarts for all, and solo death now restarts the episode too, replacing the old room-by-room safety."
+     ],
+     "takeaway": "Builder lesson: in co-op, progression items belong to the group, not the corpse. Drop keys on death and on disconnect by default, share door and kill credit, and a four-player session cannot be softlocked by one player's bad minute.",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1826161/devlog-adding-multiplayer.amp"
+    },
+    {
+     "kicker": "UNIT OF 4",
+     "headline": "Unit of 4's Postmortem: a Clever Sacrifice Loop Failed Because Players Couldn't Read It",
+     "body": [
+      "Pattern-blue's December 2 postmortem for the Tiny Loop Jam game Unit of 4 describes a strong core: you jumpstart a generator by sacrificing your robot's battery and life, then wake as the next unit in the same bunker — three more rooms powered and lit, doors left exactly as the previous unit left them, and an enemy that cannot open doors, so any path you open toward yourself is a path it can hunt you through. Four units, one 3x3 bunker, each life changing what the next life can do.",
+      "What went wrong was legibility, not imagination. The puzzles stayed a vague idea while the developer flip-flopped between Portal-style lever systems and Resident Evil one-off puzzles, most of the building happened in the last two days, and the teaching devices he knew it needed — lights on switches, a camera sequence showing doors respond when a generator fires, a forced early sacrifice to teach the revert — never shipped. His own verdict favours his simpler previous game MHz: nobody asked how to play it."
+     ],
+     "takeaway": "Builder lesson: budget cause-and-effect teaching as a core feature, not polish. Switch lights, a camera beat and one forced first use are what turn a clever loop into a readable one — a system players cannot read effectively does not exist.",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1825773/unit-of-4-postmortem.amp"
+    },
+    {
+     "kicker": "SQUIRREL IDLE TYCOON",
+     "headline": "Squirrel Idle Tycoon Makes Automation a Decision You Can Read, Not a Number That Changes Quietly",
+     "body": [
+      "Michael Lambert of Drunk Yeti Studio, in a first-person Fix Stories piece published December 2, explains Squirrel Idle Tycoon as three chores — gather ice, melt it into water, sell the water for acorns — arranged so the relationships between them keep changing. His first rule is ordering: give the player a job they can understand, make something and sell it, before asking them to think about an economy, then let them spend the earnings on changing how the next batch gets made.",
+      "Automation is where the lesson sits. If a hired worker quietly changes a number somewhere, Lambert says, the purchase feels like a fee; if the worker changes what you pay attention to — moving the bottleneck you can see — the purchase changes the game. Production, workforce and upgrade choices therefore sit together on one screen, and offline progress and prestige, resetting for Golden Acorns and permanent boosts, give that same readable loop two different time scales."
+     ],
+     "takeaway": "Builder lesson: every upgrade must earn its place by creating a decision the player can see. Keep the bottleneck, the workforce and the prices on one screen, and keep asking what the first action a player takes teaches — that lesson has to survive every system layered on top of it.",
+     "source_name": "Fix Gaming Channel",
+     "source_url": "https://www.fixgamingchannel.com/fix-stories-how-three-chores-became-squirrel-idle-tycoon/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "dateline": "Wednesday, December 2, 2026",
    "stories": [
@@ -3484,4 +3570,5 @@
   }
  ]
 }
-sig:MEYCIQC8qL21Ofxl9Ird6UXEVWFEuHEuzAykBUjwa9ZTwpHgbwIhAOMqPXss0xNNZkcg/WL/QZW8hgvTVGKEdoqvmkgOaNpU
+
+sig:MEQCIALdv+T6kIY6XHQgCrT+8U0KJVkhUc1QYBQpZ2RccvF1AiBI+RDloI4dRp1BUj4Idq0oT68bkllAC9q+oUP+X5nLww==
