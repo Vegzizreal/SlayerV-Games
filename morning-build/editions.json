@@ -1,6 +1,182 @@
 {
  "editions": [
   {
+   "date": "2026-12-05",
+   "dateline": "Saturday, December 5, 2026",
+   "stories": [
+    {
+     "kicker": "DIVINITY",
+     "headline": "Divinity Drops Binary Choices — Larian Makes Factions a Grey Spectrum Your Actions Push Around",
+     "body": [
+      "In Baldur's Gate 3, writing director Adam Smith said, you had the grove and the goblin camp and were asked which one to work with. In Divinity, Larian's new RPG detailed in a PC Gaming Show: Most Wanted 2026 documentary reported by WCCFTech on December 4, there is no such declaration: factions and ideologies clash, it is very grey, and as you act and move through the game, how you enable or crush those factions has long-standing impact — the entire world changes as a result of what the player does.",
+      "CEO Swen Vincke said you have an objective, but between you and it there are so many ways of doing it that min-max players will find a world change can make certain things impossible — and co-op is built on the same idea, with a friend across the map able to do something whose consequences hit you minutes later. Vincke called the step the same leap as from Divinity: Original Sin 2 to Baldur's Gate 3."
+     ],
+     "takeaway": "Builder lesson: a declared allegiance is a menu choice made once; accumulated action is a reputation the world scores continuously, so every small job becomes a political act. Track what ordinary play already did to each faction — and accept that QA cannot list a critical path when the world state is the path.",
+     "source_name": "WCCFTech",
+     "source_url": "https://wccftech.com/baldurs-gate-3-linear-game-divinitys-world-design-reshape/amp/",
+     "image_url": "https://i.ytimg.com/vi/BtEORIM4dQI/hqdefault.jpg",
+     "image_credit": "Dev documentary — PC Gamer via YouTube",
+     "image_link": "https://www.youtube.com/watch?v=BtEORIM4dQI"
+    },
+    {
+     "kicker": "CRUSADER KINGS 3",
+     "headline": "Crusader Kings 3's Director Approved His Own AI-Assisted Scenes — and That Is Exactly How They Skipped Review",
+     "body": [
+      "Paradox game director Alexander Oltner said on December 4, reported by Daily Inference, that he wrote a handful of Silk & Silver expansion events using AI for ideation and phrasing, that they were not good enough, and that the fault was his. Studio work normally gets a second pair of eyes — but his sign-off is final, so his own events were treated as already reviewed and skipped that step.",
+      "Oltner also admitted he judged the scenes on what they do mechanically rather than how they read, and that his own taste leans toward the snappy, witty, formulaic register AI produces, so he let through more fragments than he should have. Other designers will rewrite the events before Christmas, future content will be reviewed by multiple team members, and the studio rule stands: a human is responsible for every single piece of content."
+     ],
+     "takeaway": "Builder lesson: the most dangerous reviewer of AI-assisted work is the person who generated it, especially when their taste matches the tool's default voice. Never let the final approver be the author — and judge narrative content on the reading, not just the mechanics.",
+     "source_name": "Daily Inference",
+     "source_url": "https://dailyinference.news/articles/2026-12-04-crusader-kings-3-director-approved-ai-assisted-scenes-he-says-were-not/"
+    },
+    {
+     "kicker": "HIDDEN HORSES",
+     "headline": "Hidden Horses Has No CEO — the Laid-Off id Software Veterans Made the Studio 100% Employee-Owned Instead",
+     "body": [
+      "Hidden Horses, formed a few weeks ago by veterans laid off from id Software in Microsoft's shake-ups, is 100% employee-owned and operated, DualShockers reported on December 3 from a GamesIndustry.biz interview with CTO Dustin Land, executive producer Andrew Willis, and engineer Johnmichael Quinlan. There is no C-suite to answer to and no large slice of profit reserved for one CEO's salary or golden parachute.",
+      "Quinlan said the people who make the content on the shop floor are far more valuable than a CEO getting a massive bonus, and that the crew behind the last three Doom games saw success funnel upward instead. Willis called the executive layer's short-term focus a misalignment with the development floor; Land put the goal plainly: make games and make enough money to keep making games. The studio is deliberately avoiding AAA cost, focusing on efficient art and programming, crowdfunding its first game Danger Pay on Kickstarter, and making handcrafted games with no generative AI beyond small assistive measures in programming."
+     ],
+     "takeaway": "Builder lesson: ownership structure is a design decision — it decides whose taste the game must please and how long it may take. A sufficiency goal, enough to keep making games, is also a scope tool: it caps ambition at what the team can handcraft well.",
+     "source_name": "DualShockers",
+     "source_url": "https://www.dualshockers.com/hidden-horses-has-no-ceo-and-they-like-it-that-way/"
+    },
+    {
+     "kicker": "STAGE FRIGHT",
+     "headline": "Stage Fright Splits One Town Between Two Worlds — So Each Player Sees a Version the Other Cannot",
+     "body": [
+      "Ghost Town Games, the studio behind Overcooked, used the December 3 PC Gaming Show to show Stage Fright, a two-player escape-room-style adventure set in a recognizable town and a parallel supernatural world at once, Fan Fest News reported. The trailer follows Drew and Blake searching for their friend Charlie and shows a character passing through a doorway from one version of the world to the other. The game is designed for exactly two players, local or online, with a top-down camera.",
+      "PC Gamer reported the studio aims for accessible controls built on a small set of inputs. That matters for a co-op game built on split information: a room that looks straightforward to one player becomes a puzzle when the other sees its other side, so the skill shifts from fast execution to clear description — noticing a pattern from your position, saying it well, and acting on a partner's words."
+     ],
+     "takeaway": "Builder lesson: to teach teamwork naturally, give each player a different half of the truth about the same space, keep the buttons few so a newer player can still make the key observation, and let conversation be the mechanic that joins the halves.",
+     "source_name": "Fan Fest News",
+     "source_url": "https://fanfest.com/stage-fright-december-3-new-trailer-coop-puzzles/",
+     "image_url": "https://i.ytimg.com/vi/bw5wj-sHGAM/hqdefault.jpg",
+     "image_credit": "Developer interview — PC Gamer via YouTube",
+     "image_link": "https://www.youtube.com/watch?v=bw5wj-sHGAM"
+    },
+    {
+     "kicker": "FAREIDOLIA",
+     "headline": "FAREIDOLIA Builds Its Whole Game Around Coming Home — One Hall, No Homework, and Mates You Summon by Saying Their Names",
+     "body": [
+      "At AGF 2026, Executive Producer Kim Yong-ha, Producer Cha Min-seo, and Director Mipple explained that FAREIDOLIA anchors everything to one home base, Tasogare Hall, where players return after resolving anomalies in Anima City with their supernatural companions, the Mates, TheGamingPulse reported. Mipple said testing the same dungeon repeatedly and then being greeted with encouragement back at the lodge is the moment that became the game's identity; Kim wants logging in to feel like resting in a comfortable room, not completing homework, and satisfying even in a brief session.",
+      "Relationships grow through shopping, cooking, and conversation, and time in the hall gradually expands activities rather than feeding a traditional upgrade track. The signature technical bet is voice: you summon a Mate by speaking their name aloud, so the team fought latency for immediate replies, built recognition across dialects and accents, and crafted turning animations and facial expressions to protect immersion — while admitting many players feel a psychological barrier to speaking to a game. Combat is turn-based in choice, but enemies keep moving while you decide."
+     ],
+     "takeaway": "Builder lesson: a refuge works when returning is the reward, so progression attaches to accumulated shared time instead of checklists. And if a voice feature asks players to overcome embarrassment, its latency and the character's reaction animation are not polish — they are the feature.",
+     "source_name": "TheGamingPulse",
+     "source_url": "https://thegamingpulse.games/gaming/fareidolia-devs-explain-cohabitation-game-design-at-agf-2026/"
+    },
+    {
+     "kicker": "SPARROW WARFARE",
+     "headline": "Sparrow Warfare's Two Designers Built Opposite Sides of the Game — and Called the Fight 'Antagonistic Game Design'",
+     "body": [
+      "In a Vertical Slice LiteBytes interview updated December 4, Neon Aurelius founders Charlene Putney and Martin Pichlmair explained their method on Sparrow Warfare, a mahjong-rooted roguelite deckbuilder about freeing birds trapped in tiles: Putney designed the birds and bosses — attacks, health, personalities — while Pichlmair designed the player side, the wildtiles and buffs. Making the game was itself a game between them, each trying to surprise the other.",
+      "The same method produced the game's sharpest calls: the deckbuilder's usual energy limit on plays and the overland map between fights were removed and the game stayed recognizable; the boss, first a tile drawn late from the deck and unmenacing in miniature, was moved to stand at the right of the screen from the start of every level, making a deckbuilder-boss-rush hybrid; and a playtester's complaint about small text became a hard text limit on tiles and UI, forcing larger fonts and more precise writing. With no artist, the art became collage from public-domain bird illustrations of the 1700s-1900s, with each species' real call."
+     ],
+     "takeaway": "Builder lesson: split a two-person team by allegiance, not by discipline, and let each half design against the other — counters arrive as creative moves, not nerfs. And treat a readability complaint as a writing constraint, not a font setting: the text cap improved the words, not just their size.",
+     "source_name": "Vertical Slice",
+     "source_url": "https://www.verticalslice.news/litebytes-unraveling-the-antagonistic-game-design-behind-sparrow-warfare/?gift=GSvnmD-4HqArVXAGFAIS2-D55f0axhlC",
+     "image_url": "https://i.ytimg.com/vi/Hgtil4vyxSU/hqdefault.jpg",
+     "image_credit": "Trailer — Neon Aurelius via YouTube",
+     "image_link": "https://www.youtube.com/watch?v=Hgtil4vyxSU"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "dateline": "Friday, December 4, 2026",
+   "stories": [
+    {
+     "kicker": "ARC RAIDERS",
+     "headline": "ARC Raiders Gives Players a \"Don't Shoot\" Emote and Refuses to Force Either Choice",
+     "body": [
+      "Embark Studios production producer Caio Braga told a joint media interview at the PlayStation Partner Awards 2026 Japan Asia on December 3, reported by Game*Spark, that \"Choice and Agency\" was set as a design pillar at the very earliest stages and is used as a filter for every decision since. The \"Don't Shoot\" emote is the pillar in miniature: it gives players a means to handle an encounter, but the game forces neither attacking nor refraining — fight today, cooperate all night tomorrow, and the community decides its own norms.",
+      "Nexon team lead Kim Yeon-il described the emotional cycle that freedom produces: team up with a stranger, risk betrayal, feel the anger, then feel guilt after attacking someone who was kind to you. Braga also detailed the non-verbal communication system — pins and emotes that do a great deal without voice or text. Players in Asia avoid microphones far more, use the system heavily and invent their own uses for it, so Embark keeps refining it for inclusivity, while voice and proximity chat dominate in the US and Europe."
+     ],
+     "takeaway": "Builder lesson: give players the tools to cooperate or betray and let the community set its own norms — forced friendliness and forced hostility both kill the stories. And build a complete non-verbal channel: the players who will not use a microphone still need a full language.",
+     "source_name": "Game*Spark",
+     "source_url": "https://en.gamespark.jp/article/2026/12/03/2955.html",
+     "image_url": "https://i.ytimg.com/vi/H0xC8BWUSQ8/hqdefault.jpg",
+     "image_credit": "Gameplay — Zero Order Gaming via YouTube",
+     "image_link": "https://www.youtube.com/watch?v=H0xC8BWUSQ8"
+    },
+    {
+     "kicker": "GRAND THEFT AUTO 6",
+     "headline": "GTA 6's 33,000 NPCs Are All Built to Be the Main Character of Their Own Story",
+     "body": [
+      "Rockstar co-studio head Rob Nelson told The Washington Post, in an interview published December 3 and reported by TheGamer, that Leonida holds more than 33,000 unique non-playable characters — every one of them interactable, whether the player prefers to greet rather than taunt, and defuse instead of provoke — each with their own lives, routines and identities, alongside more than 1,000 enterable buildings.",
+      "Nelson's line for the philosophy: every one of those NPCs is the main character in their own story; there are no background characters, only foreground you are not looking at right now. The specificity is not procedural assembly — Rockstar developers have been taking research trips to Florida since 2015, studying the region and its people, and the reporting notes no repeated faces and no repeated conversations across tens of hours."
+     ],
+     "takeaway": "Builder lesson: a crowd reads as real when every member was authored as a foreground character with a routine and a place to be. That density came from years of field research into real communities, not from a bigger random-part generator — research is a production pipeline, not a mood board.",
+     "source_name": "TheGamer",
+     "source_url": "https://www.thegamer.com/how-many-unique-npcs-gta-6/",
+     "image_url": "https://i.ytimg.com/vi/0NCHELZPcHc/hqdefault.jpg",
+     "image_credit": "Gameplay — npcunion via YouTube",
+     "image_link": "https://www.youtube.com/watch?v=0NCHELZPcHc"
+    },
+    {
+     "kicker": "WALTZ AND JAM",
+     "headline": "Waltz and Jam Splits One Hero's Job Between a Ghost and His Dog — and Refuses to Put the Adventure on a Timer",
+     "body": [
+      "Flyway Games' Art Director and Game Director told Gamer Social Club on December 3 that Waltz and Jam had two protagonists from the start: the ghost Waltz and Jam, the companion who interacts with objects in the environment. A single protagonist, the director said, would feel too much like classic Zelda — the game's biggest influence — while splitting what one character would do between two puts a twist on familiar gimmicks and makes the design their own.",
+      "The second decision cuts the other way against the fiction: the story describes a pilgrimage that must be finished in a hurry, but the team deliberately never presses the player with time, because being chased by time forces efficient choices only. Instead they built places players want to go to. And with no genre veterans available in Korea, the team tested often with core fans and let that feedback carry their confidence at every doubtful step."
+     ],
+     "takeaway": "Builder lesson: split one hero's verbs across a pair and a borrowed genre becomes your own design. And when the fiction says hurry but the game wants wandering, protect the wandering — a timer taxes every other choice the player makes.",
+     "source_name": "Gamer Social Club",
+     "source_url": "https://gamersocialclub.ca/2026/12/03/waltz-and-jam-an-interview-with-flyway-games-inc/",
+     "image_url": "https://i.ytimg.com/vi/GLDXn6HzD1I/hqdefault.jpg",
+     "image_credit": "Gameplay — Waltz and Jam gameplay via YouTube",
+     "image_link": "https://www.youtube.com/watch?v=GLDXn6HzD1I"
+    },
+    {
+     "kicker": "CHRISTMASING AROUND",
+     "headline": "Christmasing Around Scales the Gift Quota With Crew Size — and Gives Chaos a Separate Mode to Rest In",
+     "body": [
+      "Vietnamese indie team Abubu Dance told Coloured Static Press that Christmasing Around, their first 3D multiplayer game, puts two to eight elves on Santa's delivery run — and the workload scales with the crew: the more players you have, the more gifts you need to deliver. Emergencies look random, but under the hood a system raises event difficulty and unlocks new events through time and delivery progress, with conditions that let players rest a little between chaos.",
+      "Communication is built for proximity voice chat, with a full text chat as the alternative for players without a microphone or who do not want to use one. The quiet activities are structured too: decorating the sleigh and making music happen between emergencies, and also in a separate Chill Mode with no chaos and no time rushing at all. A Steam playtest is planned for December 7 ahead of a December 15 launch target."
+     ],
+     "takeaway": "Builder lesson: more players should mean more work, not the same work divided thinner — scale the quota with the crew. And rest needs a structure: pacing breaks inside the chaos, plus a mode of its own where the quiet activities are the whole game.",
+     "source_name": "Coloured Static Press",
+     "source_url": "https://colouredstaticpress.com/christmasing-around-abubu-dance-behind-the-signal-interview/",
+     "image_url": "https://i.ytimg.com/vi/C_z_0Vp0nr4/hqdefault.jpg",
+     "image_credit": "Announcement trailer — Abubu Dance via YouTube",
+     "image_link": "https://www.youtube.com/watch?v=C_z_0Vp0nr4"
+    },
+    {
+     "kicker": "RED ONION",
+     "headline": "Red Onion's Postmortem: Firing Your Gun Spends Your Health, but the Mechs Never Visibly Peeled",
+     "body": [
+      "ORSTRK Studios lead developer Raul Aparicio's December 4 postmortem for Red Onion, built in roughly five days for Godot Wild Jam 99, starts from the jam's theme of layers and its shared battery wildcard. Giant mechs are dismantled layer by layer and their weapons seized and turned back on them — and because the battery is shared, every shot fired consumed health, forcing players to constantly scavenge and discard weapons to stay alive. It became a roguelike shooter built on one tense resource.",
+      "What went wrong was legibility. Player feedback said shooting did not seem to hurt the mechs or knock pieces off — the peeling, the game's whole idea, never visibly happened. The procedural system meant to generate mech variants was cut for lack of time, performance optimization happened too late, and playtesting was limited. Aparicio's stated biggest lesson: build a playable version as early as possible and reserve dedicated time for iteration, testing and optimization — make it very ugly, get it working, polish later."
+     ],
+     "takeaway": "Builder lesson: a damage system players cannot see is a damage system that does not exist. Feedback for the core verb outranks content and variants, and optimization scheduled for the end is optimization that never happens — reserve its time up front.",
+     "source_name": "itch.io",
+     "source_url": "https://orstrk-studios.itch.io/red-onion-gwjam99-edition/devlog/1827156/post-gamejam-art-dump"
+    },
+    {
+     "kicker": "DINNER DIPLOMACY",
+     "headline": "Dinner Diplomacy Was Submittable on Day One — Every Day After That Just Made It Better",
+     "body": [
+      "AlmostGameDev's December 4 devlog lays out Dinner Diplomacy's seven work days and 36.5 hours. Day one, in 3.5 hours, built only the smallest version that worked: guests with tastes, a menu of three dishes, happiness meters, a three-course dinner — rough, but already a game that could have been submitted to the Week Sauce jam. Every day after added to a working game: results screen, levels and saves on day two, a fairness check and full restyle on day three, juice and phone fit on day five, and all the hand-drawn art on day six, replacing the emoji placeholders last.",
+      "The developer contrasts this with the usual feature-list plan, where what is left to do always looks bigger than what is done and the game gets abandoned. Working the other way meant always having something to submit, the pressure gone, and days spent inventing additions — a dessert scene, awards — instead of deciding what to cut. The whole game is a single HTML file beside one art sheet: no compiling, no export settings, save and refresh to play."
+     ],
+     "takeaway": "Builder lesson: plan so the game is submittable at the end of day one and every later day is pure addition. Art and polish are only safe at the end when nothing underneath them is still missing — a working core turns a schedule from a countdown into a stack of improvements.",
+     "source_name": "itch.io",
+     "source_url": "https://almostgamedev.itch.io/dinner-diplomacy/devlog/1829923/devlog-5-seven-days-one-dinner-how-i-built-dinner-diplomacy"
+    },
+    {
+     "kicker": "EVOLUTION OF GAMING",
+     "headline": "Evolution of Gaming Taxes Repetition: Make the Same Game Three Times and the Newspaper Writes About It",
+     "body": [
+      "Xalorin Studios' December 3 devlog for Evolution of Gaming, a game-dev tycoon set in a 1970s garage, adds a repetition tax to its in-fiction industry. Make the same game twice in a row and the reviewers notice: the same genre and topic loses a few review points each time, and by the third one in a row the Circuit Courier, the game's newspaper, writes about it. Change it up and you are back in the clear.",
+      "The same update plainer-sizes the information around that system. Mechanic cards now say plainly what the mechanic is — Paddle rally, Dodging, Target shooting, Steering — with the old description underneath; job cards carry a short Cost and Deadline line with the Accept button staying on screen at any window size; and swiping the Work list scrolls it instead of opening a job by mistake."
+     ],
+     "takeaway": "Builder lesson: punish a degenerate repeat strategy inside the fiction — an escalating score tax first, then public embarrassment in the world's own newspaper. And say what every card does in plain words first, with the flavour text demoted underneath it.",
+     "source_name": "itch.io",
+     "source_url": "https://itch.io/devlog/1827073/a-busy-few-days-in-the-garage.amp"
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "dateline": "Thursday, December 3, 2026",
    "stories": [
@@ -3570,5 +3746,4 @@
   }
  ]
 }
-
-sig:MEQCIALdv+T6kIY6XHQgCrT+8U0KJVkhUc1QYBQpZ2RccvF1AiBI+RDloI4dRp1BUj4Idq0oT68bkllAC9q+oUP+X5nLww==
+sig:MEYCIQCFpQm21iIzbHDZtMOBdhZp+tuq5eIJ+QsHVkX2/JF2KgIhAO4wBOhMarECDPkv0CSWEgJwYsMCialigTrtlp+NAKIN
