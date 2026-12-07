@@ -1,5 +1,16 @@
 <!doctype html>
-<!-- Spoken-answers setup (tts.* keys) over Bluetooth LE. -->
+<!--
+  Spoken-answers setup for the Muse Metalball voice build, over Bluetooth LE
+  (Web Bluetooth). Uses the same setup service and key=value command channel
+  as the SDK's own phone setup page; it only writes the tts.* keys.
+
+  1. On the device: Settings > Bluetooth > turn on "Phone setup".
+  2. Serve this page over https or localhost and open it in Chrome
+     (desktop or Android). iOS Safari has no Web Bluetooth; use Bluefy there.
+  3. Connect, then type the code the device shows when your OS asks to pair.
+  4. Enter the voice box endpoint (and optionally a shared secret) and Save.
+     Both are stored on the device only; the secret is never read back.
+-->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -34,7 +45,10 @@
 <body>
 <main>
   <h1>Muse voice setup</h1>
-  <p class="dim">Turn on <b>Settings &rsaquo; Bluetooth &rsaquo; Phone setup</b> on the device, then connect.</p>
+  <p class="dim">Turn on <b>Settings &rsaquo; Bluetooth &rsaquo; Phone setup</b> on the device, then connect.
+     When asked to pair, type the code shown on the device's screen. This page sets up
+     <b>spoken answers</b> only — Wi-Fi and the device token live on the
+     <a href="../muse-setup/" style="color:var(--accent)">Muse Gadget Setup page</a>.</p>
 
   <section>
     <div class="row"><h2 style="margin:0">Device</h2><span id="conn" class="dim">Not connected</span></div>
@@ -46,13 +60,19 @@
   <fieldset id="controls" disabled>
     <section>
       <h2>Spoken answers</h2>
-      <label><input id="tts-on" type="checkbox"> Spoken answers on</label>
-      <label for="url">Voice box endpoint</label>
+      <label><input id="tts-on" type="checkbox"> Spoken answers on <span class="dim">(the endpoint is pre-set on the tunnel-test build; change it below only if your voice box lives somewhere else)</span></label>
+      <label for="url">Voice box endpoint <span class="dim">(the address of your own voice box service)</span></label>
       <input id="url" type="text" autocomplete="off" maxlength="255" placeholder="http://10.42.0.2:5005/tts">
-      <label for="key">Shared secret <span class="dim">(optional; leave empty to keep the current one)</span></label>
+      <label for="key">Shared secret <span class="dim">(optional; only if the voice box asks for one. Leave empty to keep the current one)</span></label>
       <input id="key" type="password" autocomplete="off" maxlength="256">
       <button id="save">Save</button>
       <button id="clear-key" class="secondary">Remove secret</button>
+      <p class="dim">The tunnel-test build comes with the voice box endpoint already set (the
+         tunnel address of your Muse VM) and spoken answers on. Use this page only to change
+         the endpoint, add a shared secret, or switch spoken answers off. Each reply's text is
+         sent to your voice box and the speech it returns is played on the device. The voice box
+         is your own service on your Muse VM - no outside company is involved. Nothing is sent
+         while spoken answers are off.</p>
     </section>
   </fieldset>
 

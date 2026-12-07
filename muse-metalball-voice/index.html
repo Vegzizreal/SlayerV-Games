@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse Metalball Voice - Installer</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #14161a; color: #e8eaf0; margin: 0; padding: 24px; }
+  main { max-width: 560px; margin: 0 auto; }
+  h1 { font-size: 22px; }
+  p, li { line-height: 1.5; }
+  .card { background: #1e2129; border-radius: 12px; padding: 20px; margin-top: 16px; }
+  esp-web-install-button { display: block; margin: 16px 0; }
+</style>
+<script type="module" src="esp-web-tools/install-button.js"></script>
+</head>
+<body>
+<main>
+  <h1>Muse Metalball — Voice (tunnel test)</h1>
+  <p>The Muse gadget SDK firmware for the ESP32-S3-Touch-AMOLED-1.75C, with the full-body animated Predator avatar and <strong>spoken answers</strong>: when Muse replies, the reply text goes to your own voice box service on your Muse VM and the speech it returns plays on the ball's speaker. Everything else is the stock firmware — the same pairing, chat and setup screens.</p>
+  <p><strong>This is the tunnel test build.</strong> It comes pre-set to reach the voice box at the session tunnel address, with spoken answers already on. The test is the whole setup: flash it, set the gadget up, then talk to the ball and listen. <strong>If the reply comes out of the speaker, the tunnel delivers and voice works. If no voice comes out</strong> (captions still show), <strong>that is the test result — tell V.</strong> Nothing on this build opens any new public connection either way.</p>
+  <div class="card">
+    <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+    <p>Tick <strong>Erase device</strong> — this is a full install, not an update.</p>
+  </div>
+  <p><strong>No token inside this build.</strong> After installing, set the gadget up on the <a href="../muse-setup/">Muse Gadget Setup page</a>: connect over Bluetooth and paste the Wi-Fi details and the device token there. The voice endpoint is already set; change it or add a shared secret only on the <a href="../muse-voice-setup/">Muse Voice Setup page</a>, and spoken answers can be switched off any time in the device's Settings under Sound.</p>
+  <p><strong>Warning:</strong> installing Muse Metalball Voice <strong>replaces the Metalball's current firmware completely</strong>. To go back, reinstall from the usual <a href="../c-home/">Metalball installer page</a>.</p>
+  <p>Files: muse-gadget.bin (2560000 bytes), bootloader.bin (22608 bytes), partition-table.bin (3072 bytes), ota_data_initial.bin (8192 bytes), frames.bin (5499693 bytes)<br>
+  muse-gadget.bin SHA-256: e886abd3d2e7bbe6ff9ef43bbbeef1d932853a0795dca6879cb2e07fc99d3a48</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse Metalball One-Touch - Installer</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #14161a; color: #e8eaf0; margin: 0; padding: 24px; }
+  main { max-width: 560px; margin: 0 auto; }
+  h1 { font-size: 22px; }
+  p, li { line-height: 1.5; }
+  .card { background: #1e2129; border-radius: 12px; padding: 20px; margin-top: 16px; }
+  esp-web-install-button { display: block; margin: 16px 0; }
+</style>
+<script type="module" src="esp-web-tools/install-button.js"></script>
+</head>
+<body>
+<main>
+  <h1>Muse Metalball — One-Touch</h1>
+  <p>The Muse gadget SDK firmware for the ESP32-S3-Touch-AMOLED-1.75C, with the full-body animated Predator avatar and <strong>spoken answers</strong>: when Muse replies, the reply text goes to your own voice box service on your Muse VM and the speech it returns plays on the ball's speaker. Everything else is the stock firmware — the same pairing, chat and setup screens.</p>
+  <p><strong>This build is pre-provisioned:</strong> the device token and the phone-hotspot Wi-Fi are already inside it. Flash it and the ball joins the hotspot and pairs on its own — <strong>no setup page, no pasting, nothing else to do.</strong> Give it a minute after flashing to reach READY. Spoken answers come pre-set to reach the voice box at the session tunnel address, already on — talk to the ball and listen: <strong>if the reply comes out of the speaker, the tunnel delivers and voice works; captions only is the test result — tell V.</strong></p>
+  <div class="card">
+    <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+    <p>Tick <strong>Erase device</strong> — this is a full install, not an update.</p>
+  </div>
+  <p>The voice endpoint can be changed or a shared secret added on the <a href="../muse-voice-setup/">Muse Voice Setup page</a>, and spoken answers can be switched off any time in the device's Settings under Sound.</p>
+  <p><strong>Warning:</strong> installing Muse Metalball One-Touch <strong>replaces the Metalball's current firmware completely</strong>. To go back, reinstall from the usual <a href="../c-home/">Metalball installer page</a>.</p>
+  <p>Files: muse-gadget.bin (2560000 bytes), bootloader.bin (22608 bytes), partition-table.bin (3072 bytes), ota_data_initial.bin (8192 bytes), frames.bin (5499693 bytes)<br>
+  muse-gadget.bin SHA-256: be8c2ff024e7772a8a8912987e23bf28c50fe0420081db7255602a6fee658de5</p>
+</main>
+</body>
+</html>
