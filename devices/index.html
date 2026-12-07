@@ -3,115 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Devices — Pages Hub</title>
+<title>My Devices</title>
 <style>
   body { font-family: system-ui, sans-serif; background: #14161a; color: #e8eaf0; margin: 0; padding: 24px; }
   main { max-width: 620px; margin: 0 auto; }
-  h1 { font-size: 22px; margin-bottom: 4px; }
-  .sub { color: #9aa3b2; margin-top: 0; line-height: 1.5; }
-  .card { background: #1e2129; border-radius: 12px; padding: 20px; margin-top: 16px; }
-  .card h2 { font-size: 18px; margin: 0 0 2px; }
-  .what { color: #9aa3b2; margin: 0 0 12px; line-height: 1.5; }
-  .step { display: block; background: #262b36; border-radius: 10px; padding: 12px 14px; margin-top: 10px; color: #e8eaf0; text-decoration: none; }
-  .step:hover { background: #2e3543; }
-  .step b { color: #fff; }
-  .step .n { display: inline-block; background: #e3352c; color: #fff; border-radius: 999px; min-width: 22px; text-align: center; font-weight: 700; margin-right: 8px; padding: 1px 0; }
-  .step .d { display: block; color: #9aa3b2; margin-top: 4px; line-height: 1.45; }
-  .tag { display: inline-block; font-size: 12px; border: 1px solid #454e61; border-radius: 999px; padding: 0 8px; margin-left: 8px; color: #c6cdd9; vertical-align: 2px; }
-  .tag.rescue { border-color: #8a6d1f; color: #e8c96a; }
-  footer { color: #6d7686; font-size: 13px; margin-top: 20px; line-height: 1.5; }
+  h1 { font-size: 22px; }
+  .step { display: block; background: #1e2129; border-radius: 12px; padding: 20px; margin-top: 16px; color: #e8eaf0; text-decoration: none; font-size: 18px; font-weight: 600; }
+  .step:hover { background: #262b36; }
 </style>
 </head>
 <body>
 <main>
   <h1>My Devices</h1>
-  <p class="sub">Every page for your Waveshare devices, grouped by device and listed in the order you would use them. Start here — pick the device, then the step.</p>
-  <div class="card" id="r-line">
-    <h2>Metalball — 1.75C (R line)</h2>
-    <p class="what">The from-scratch rebuild of the 1.75C home, same face and wheel. Versions are numbered R1.x. This is the live line.</p>
-    <a class="step" href="../c-home/update/"><span class="n">1</span><b>Update</b><span class="tag">every update</span><span class="d">Bluetooth updates, no cable. On the unit open UPDATE and arm the window, then Connect here. Live now: R1.51.</span></a>
-    <a class="step" href="../c-home/"><span class="n">2</span><b>Installer</b><span class="tag">first install / rescue</span><span class="d">Cable install page: one Connect button, tick Erase, Install. The always-there fallback — works even when Bluetooth cannot.</span></a>
-  </div>
-
-  <div class="card" id="w-line">
-    <h2>Watch — 2.06 (W line)</h2>
-    <p class="what">The watch. The same software ported to the 2.06 AMOLED watch, versions numbered W1.x. This is the live line.</p>
-    <a class="step" href="../w-home/update/"><span class="n">1</span><b>Update</b><span class="tag">every update</span><span class="d">Bluetooth updates, no cable. On the watch open UPDATE and arm the window, then Connect here. Live now: W1.28</span></a>
-    <a class="step" href="../w-home/"><span class="n">2</span><b>Installer</b><span class="tag">first install / rescue</span><span class="d">Cable install page: one Connect button, tick Erase, Install. The always-there fallback — works even when Bluetooth cannot.</span></a>
-  </div>
-
-
-  <div class="card">
-    <h2>Waveshare ESP32-S3-Touch-AMOLED-1.75-G</h2>
-    <p class="what">The board inside the Gengar ball. Firmware versions are numbered 5.x.</p>
-    <a class="step" href="../ball-home/"><span class="n">1</span><b>Updater</b><span class="tag">every update</span><span class="d">The everyday page. Connects to the ball over Bluetooth and installs updates. Live now: v5.18</span></a>
-    <a class="step" href="../ball-home-rollback53/"><span class="n">2</span><b>Rollback to 5.3</b><span class="tag rescue">rescue only</span><span class="d">Puts firmware 5.3 back on the ball. Only open this if an update went bad and you were told to roll back.</span></a>
-    <a class="step" href="../ball-home-rollback51/"><span class="n">3</span><b>Rollback to 5.1</b><span class="tag rescue">rescue only</span><span class="d">Same idea, older version: puts firmware 5.1 back on the ball.</span></a>
-  </div>
-
-  <div class="card">
-    <h2>Muse Metalball — stock Muse SDK (1.75C)</h2>
-    <p class="what">The official Muse gadget SDK firmware, stock, for the Metalball. Installing it replaces the R-line firmware completely — the way back is the Metalball installer above.</p>
-    <a class="step" href="../muse-metalball/"><span class="n">1</span><b>Installer</b><span class="tag">full install</span><span class="d">Cable install page: one Connect button, tick Erase, Install. Puts the stock Muse SDK on the Metalball.</span></a>
-  </div>
-
-  <div class="card">
-    <h2>Muse Metalball — Predator (1.75C)</h2>
-    <p class="what">The stock Muse gadget SDK firmware for the Metalball, with the custom Predator face and its animations in place of the stock avatar. Nothing else changed, and no token inside — after installing, set it up on the Muse Gadget Setup page below. Installing it replaces the current firmware completely — the way back is the Metalball installer above.</p>
-    <a class="step" href="../muse-metalball-predator/"><span class="n">1</span><b>Installer</b><span class="tag">full install</span><span class="d">Cable install page: one Connect button, tick Erase, Install. Puts the stock Muse SDK with the Predator face on the Metalball.</span></a>
-  </div>
-
-  <div class="card">
-    <h2>Muse Metalball — Predator Full (1.75C)</h2>
-    <p class="what">The stock Muse gadget SDK firmware for the Metalball, with the full-body animated Predator filling the whole screen — idle breathing and head scans, state animations, and laser, plasma, thermal-vision and first-person thermal events every so often. No token inside — after installing, set it up on the Muse Gadget Setup page below. Installing it replaces the current firmware completely — the way back is the Metalball installer above.</p>
-    <a class="step" href="../muse-metalball-predator-full/"><span class="n">1</span><b>Installer</b><span class="tag">full install</span><span class="d">Cable install page: one Connect button, tick Erase, Install. Puts the stock Muse SDK with the full-body animated Predator on the Metalball. Also writes the animation frames, so it takes longer than the plain Predator install.</span></a>
-  </div>
-
-  <div class="card">
-    <h2>Muse Metalball — Voice (1.75C)</h2>
-    <p class="what">The full-body Predator build plus spoken answers: Muse's replies are spoken aloud on the ball's speaker by your own voice box service on your Muse VM. This is the tunnel test build — it comes pre-set to reach the voice box over the session tunnel, with spoken answers on. No token inside — after installing, set it up on the Muse Gadget Setup page below. Installing it replaces the current firmware completely — the way back is the Metalball installer above.</p>
-    <a class="step" href="../muse-metalball-voice/"><span class="n">1</span><b>Installer</b><span class="tag">full install</span><span class="d">Cable install page: one Connect button, tick Erase, Install. Puts the voice build on the Metalball. Also writes the animation frames, so it takes longer than the plain Predator install.</span></a>
-    <a class="step" href="../muse-voice-setup/"><span class="n">2</span><b>Voice setup page</b><span class="tag">optional</span><span class="d">Only needed to change the voice box endpoint or add a shared secret — the test build already points at the voice box. Connects over Bluetooth, same as the gadget setup page.</span></a>
-  </div>
-
-  <div class="card">
-    <h2>Muse Gengar Ball — stock Muse SDK (1.75-G)</h2>
-    <p class="what">The official Muse gadget SDK firmware, stock, for the Gengar Ball. Installing it replaces the ball's current firmware completely — the way back is the Gengar Ball updater above.</p>
-    <a class="step" href="../muse-gengar-ball/"><span class="n">1</span><b>Installer</b><span class="tag">full install</span><span class="d">Cable install page: one Connect button, tick Erase, Install. Puts the stock Muse SDK on the Gengar Ball.</span></a>
-  </div>
-
-  <div class="card">
-    <h2>Muse Gadget Setup</h2>
-    <p class="what">The Muse gadget setup page, as shipped with the Muse SDK. Connects to a stock Muse gadget over Bluetooth and sets its Wi-Fi and device token — the token can be pasted here instead of typed on the device.</p>
-    <a class="step" href="../muse-setup/"><span class="n">1</span><b>Setup page</b><span class="tag">Wi-Fi + device token</span><span class="d">Open, connect to the gadget over Bluetooth, then enter the Wi-Fi details and the device token.</span></a>
-  </div>
-
-  <footer>Rule of thumb: normal days only ever need step 1 of each device. The rescue pages exist for bad days and can be ignored the rest of the time.</footer>
+  <a class="step" href="../muse-metalball/">Muse Metalball</a>
+  <a class="step" href="../muse-gengar-ball/">Muse Gengar Ball</a>
 </main>
-
-<script>
-  // Remember the step last used on this browser and bring it to you:
-  // highlighted, badged, and scrolled into view on the next visit.
-  try {
-    var KEY = 'hubLastStep';
-    var steps = document.querySelectorAll('a.step');
-    steps.forEach(function (a) {
-      a.addEventListener('click', function () { try { localStorage.setItem(KEY, a.getAttribute('href')); } catch (e) {} });
-    });
-    var last = localStorage.getItem(KEY);
-    if (last) {
-      steps.forEach(function (a) {
-        if (a.getAttribute('href') === last) {
-          a.style.outline = '2px solid #e3352c';
-          var badge = document.createElement('span');
-          badge.className = 'tag';
-          badge.textContent = 'last used';
-          a.querySelector('b').after(badge);
-          a.scrollIntoView({ block: 'center' });
-        }
-      });
-    }
-  } catch (e) {}
-</script>
 </body>
 </html>

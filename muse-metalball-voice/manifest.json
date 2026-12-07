@@ -1,1 +1,0 @@
-{"builds":[{"chipFamily":"ESP32-S3","parts":[{"offset":0,"path":"bootloader.bin"},{"offset":65536,"path":"partition-table.bin"},{"offset":118784,"path":"ota_data_initial.bin"},{"offset":131072,"path":"muse-gadget.bin"},{"offset":8523776,"path":"frames.bin"}]}],"name":"Muse Metalball Voice","new_install_prompt_erase":true,"version":"999.0.0"}
