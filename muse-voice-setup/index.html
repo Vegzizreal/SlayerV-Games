@@ -1,0 +1,169 @@
+<!doctype html>
+<!--
+  Spoken-answers setup for the Muse Metalball voice build, over Bluetooth LE
+  (Web Bluetooth). Uses the same setup service and key=value command channel
+  as the SDK's own phone setup page; it only writes the tts.* keys.
+
+  1. On the device: Settings > Bluetooth > turn on "Phone setup".
+  2. Serve this page over https or localhost and open it in Chrome
+     (desktop or Android). iOS Safari has no Web Bluetooth; use Bluefy there.
+  3. Connect, then type the code the device shows when your OS asks to pair.
+  4. Enter the voice box endpoint (and optionally a shared secret) and Save.
+     Both are stored on the device only; the secret is never read back.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse voice setup</title>
+<style>
+  :root { --bg:#0b0816; --card:#1a1530; --accent:#a77dff; --text:#f2efff; --dim:#8b84a8; --ok:#6ff0bf; --bad:#ff5c5c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.4 system-ui, sans-serif; }
+  main { max-width:520px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  h2 { font-size:15px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:0 0 12px; }
+  p.dim, .dim { color:var(--dim); font-size:14px; }
+  section { background:var(--card); border-radius:18px; padding:16px; margin:16px 0; }
+  label { display:block; font-size:14px; color:var(--dim); margin:10px 0 4px; }
+  input[type=text], input[type=password] {
+    width:100%; padding:10px 12px; border-radius:10px; border:1px solid #3a3358;
+    background:#120e22; color:var(--text); font-size:16px;
+  }
+  button {
+    background:var(--accent); color:#140f22; border:0; border-radius:12px; padding:10px 16px;
+    font-size:16px; font-weight:600; margin:12px 8px 0 0; cursor:pointer;
+  }
+  button.secondary { background:#2e2552; color:var(--text); }
+  button:disabled { opacity:.4; cursor:default; }
+  .row { display:flex; justify-content:space-between; gap:12px; }
+  #log { font:13px/1.5 ui-monospace, monospace; white-space:pre-wrap; color:var(--dim); max-height:180px; overflow:auto; }
+  .ok { color:var(--ok); } .bad { color:var(--bad); }
+  fieldset { border:0; padding:0; margin:0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Muse voice setup</h1>
+  <p class="dim">Turn on <b>Settings &rsaquo; Bluetooth &rsaquo; Phone setup</b> on the device, then connect.
+     When asked to pair, type the code shown on the device's screen. This page sets up
+     <b>spoken answers</b> only — Wi-Fi and the device token live on the
+     <a href="../muse-setup/" style="color:var(--accent)">Muse Gadget Setup page</a>.</p>
+
+  <section>
+    <div class="row"><h2 style="margin:0">Device</h2><span id="conn" class="dim">Not connected</span></div>
+    <button id="connect">Connect</button>
+    <button id="disconnect" class="secondary" disabled>Disconnect</button>
+    <div id="status" class="dim" style="margin-top:12px"></div>
+  </section>
+
+  <fieldset id="controls" disabled>
+    <section>
+      <h2>Spoken answers</h2>
+      <label><input id="tts-on" type="checkbox"> Spoken answers on <span class="dim">(the endpoint is pre-set on the tunnel-test build; change it below only if your voice box lives somewhere else)</span></label>
+      <label for="url">Voice box endpoint <span class="dim">(the address of your own voice box service)</span></label>
+      <input id="url" type="text" autocomplete="off" maxlength="255" placeholder="http://10.42.0.2:5005/tts">
+      <label for="key">Shared secret <span class="dim">(optional; only if the voice box asks for one. Leave empty to keep the current one)</span></label>
+      <input id="key" type="password" autocomplete="off" maxlength="256">
+      <button id="save">Save</button>
+      <button id="clear-key" class="secondary">Remove secret</button>
+      <p class="dim">The tunnel-test build comes with the voice box endpoint already set (the
+         tunnel address of your Muse VM) and spoken answers on. Use this page only to change
+         the endpoint, add a shared secret, or switch spoken answers off. Each reply's text is
+         sent to your voice box and the speech it returns is played on the device. The voice box
+         is your own service on your Muse VM - no outside company is involved. Nothing is sent
+         while spoken answers are off.</p>
+    </section>
+  </fieldset>
+
+  <section>
+    <h2>Log</h2>
+    <div id="log"></div>
+  </section>
+</main>
+
+<script>
+const SVC    = '4d757365-0001-4000-8000-6a6f6c6c7900';
+const CMD    = '4d757365-0002-4000-8000-6a6f6c6c7900';
+const STATUS = '4d757365-0003-4000-8000-6a6f6c6c7900';
+const KEY_CHUNK = 180;   // stays well under the 512-byte attribute limit
+
+const $ = id => document.getElementById(id);
+let device, cmdChar, statusChar, queue = Promise.resolve();
+
+function log(msg, cls) {
+  const line = document.createElement('div');
+  line.textContent = `${new Date().toLocaleTimeString()}  ${msg}`;
+  if (cls) line.className = cls;
+  $('log').prepend(line);
+}
+
+// Commands are serialized: each write waits for the previous one's response.
+function send(cmd, value = '') {
+  queue = queue.then(async () => {
+    await cmdChar.writeValueWithResponse(new TextEncoder().encode(`${cmd}=${value}`));
+  }).catch(e => log(`${cmd} failed: ${e.message}`, 'bad'));
+  return queue;
+}
+
+async function refresh() {
+  const s = JSON.parse(new TextDecoder().decode(await statusChar.readValue()));
+  $('conn').textContent = `${s.name} · fw ${s.fw}`;
+  const on = s.tts_on === true;
+  $('status').innerHTML =
+    `Spoken answers: <b>${on ? 'on' : 'off'}</b>` +
+    (s.battery >= 0 ? `<br>Battery ${s.battery}%` : '');
+  if (document.activeElement !== $('tts-on')) $('tts-on').checked = on;
+}
+
+async function connect() {
+  device = await navigator.bluetooth.requestDevice({ filters: [{ namePrefix: 'MuseGadget-' }, { namePrefix: 'HomeLink-' }, { namePrefix: 'Muse-' }], optionalServices: [SVC] });
+  device.addEventListener('gattserverdisconnected', () => {
+    log('Disconnected');
+    $('conn').textContent = 'Not connected';
+    $('controls').disabled = true;
+    $('connect').disabled = false;
+    $('disconnect').disabled = true;
+  });
+  log(`Connecting to ${device.name}…`);
+  const server = await device.gatt.connect();
+  const svc = await server.getPrimaryService(SVC);
+  cmdChar = await svc.getCharacteristic(CMD);
+  statusChar = await svc.getCharacteristic(STATUS);
+  log('Pairing: enter the code shown on the device if asked');
+  await refresh();
+  await statusChar.startNotifications();
+  statusChar.addEventListener('characteristicvaluechanged', e => {
+    const msg = new TextDecoder().decode(e.target.value);
+    log(msg, msg.includes('error') ? 'bad' : 'ok');
+    refresh().catch(() => {});
+  });
+  log('Connected', 'ok');
+  $('controls').disabled = false;
+  $('connect').disabled = true;
+  $('disconnect').disabled = false;
+}
+
+$('connect').onclick = () => {
+  if (!navigator.bluetooth) { log('This browser has no Web Bluetooth. Use Chrome (or Bluefy on iOS).', 'bad'); return; }
+  connect().catch(e => log(e.message, 'bad'));
+};
+$('disconnect').onclick = () => device?.gatt.disconnect();
+
+$('save').onclick = async () => {
+  send('tts.url', $('url').value.trim());
+  const key = $('key').value.trim();
+  for (let i = 0; i < key.length; i += KEY_CHUNK) {
+    send(i ? 'tts.key+' : 'tts.key', key.slice(i, i + KEY_CHUNK));
+  }
+  await send('tts.on', $('tts-on').checked ? '1' : '0');
+  $('key').value = '';
+  log('Saved', 'ok');
+};
+$('clear-key').onclick = async () => { await send('tts.key', ''); log('Secret removed', 'ok'); };
+$('tts-on').onchange = () => send('tts.on', $('tts-on').checked ? '1' : '0');
+
+setInterval(() => { if (device?.gatt.connected && !$('controls').disabled) refresh().catch(() => {}); }, 3000);
+</script>
+</body>
+</html>
