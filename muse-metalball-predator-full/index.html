@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse Metalball Predator Full - Installer</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #14161a; color: #e8eaf0; margin: 0; padding: 24px; }
+  main { max-width: 560px; margin: 0 auto; }
+  h1 { font-size: 22px; }
+  p, li { line-height: 1.5; }
+  .card { background: #1e2129; border-radius: 12px; padding: 20px; margin-top: 16px; }
+  esp-web-install-button { display: block; margin: 16px 0; }
+</style>
+<script type="module" src="esp-web-tools/install-button.js"></script>
+</head>
+<body>
+<main>
+  <h1>Muse Metalball — Predator Full</h1>
+  <p>The Muse gadget SDK firmware for the ESP32-S3-Touch-AMOLED-1.75C, with the full-body animated Predator in place of the stock avatar. He fills the whole screen and moves: breathing and scanning while idle, leaning in when listening, and every so often a laser sweep, a plasma caster shot, a thermal vision switch or a look through his own eyes. Status text, captions and the setup screens stay as overlays at the edges. Everything else is the stock firmware — the device becomes a Muse terminal with the same pairing, chat and setup screens.</p>
+  <div class="card">
+    <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+    <p>Tick <strong>Erase device</strong> — this is a full install, not an update. It also writes the animation frames (about 5.5 MB) to their own part of the flash, so the install takes longer than the plain Predator one.</p>
+  </div>
+  <p><strong>No token inside this build.</strong> After installing, set the gadget up on the <a href="../muse-setup/">Muse Gadget Setup page</a>: connect to it over Bluetooth and paste the Wi-Fi details and the device token there.</p>
+  <p><strong>Warning:</strong> installing Muse Metalball Predator Full <strong>replaces the Metalball's current firmware completely</strong>. The charm faces, wheel and pointer go away — nothing of the current firmware stays on the unit. To go back, reinstall from the usual <a href="../c-home/">Metalball installer page</a>.</p>
+  <p>Files: muse-gadget.bin (2,560,000 bytes), bootloader.bin (22,608 bytes), partition-table.bin (3,072 bytes), ota_data_initial.bin (8,192 bytes), frames.bin (5,499,693 bytes)<br>
+  muse-gadget.bin SHA-256: e60427c5e4edaf450d41cad9130279ec94ebc4f8eefd37d4e21771ebbbbeb66b<br>
+  frames.bin SHA-256: d3ca77b93ee2dc50d407c790456f62212cc14c84e45cc07fa4201c63bdd3cb8c</p>
+</main>
+</body>
+</html>
