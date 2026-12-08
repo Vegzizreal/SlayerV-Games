@@ -1,6 +1,131 @@
 {
   "editions": [
     {
+      "date": "2026-12-08",
+      "dateline": "Tuesday, December 8, 2026",
+      "stories": [
+        {
+          "kicker": "TWINLOCK",
+          "headline": "TwinLock Gives Each Player Only Half of Every Puzzle — and No Text at All, So the Answer Has to Be Spoken",
+          "body": [
+            "Two players, two screens, one walkie-talkie. In TwinLock, solo developer Fran Petković's first-person co-op puzzler, a haunted gothic castle splits the pair apart, and every puzzle hides half of its answer on the other side of the wall. Petković's first rule, told to Iron Bridge Games on December 7, is that each player gets only half of the information, so nobody can solve anything alone.",
+            "The second rule is the one that keeps it a partnership: it can't be boring. Information has to flow in both directions — never one player only describing while the other does all the work — and phases swap who acts and who explains. Puzzles are built on symbols, light and colour instead of text, so any language pair can play and players must describe in their own words rather than read a clue aloud. Each puzzle's first phase works as a tutorial. The November demo drew over 5,000 players with a 44-minute median playtime; a first-day server failure in China forced a quick save-system addition."
+          ],
+          "takeaway": "Split information is the oldest co-op trick; the discipline is the second rule. If one side only talks and the other only acts, you have built a lecture, not a partnership — swap the roles, and remove text so description becomes the player's own skill.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/twinlock-formal-bat-interview/"
+        },
+        {
+          "kicker": "FORSAKEN LANDS",
+          "headline": "Forsaken Lands Merges All Three Heroes' Turns Into One — So Co-op Players Plan Together Instead of Waiting",
+          "body": [
+            "Forsaken Lands, LuniSky Studio's co-op roguelite deckbuilder, gives each of its three heroes a separate deck — and then refuses to run them in turn order. After playing HELLCARD, the team combined all the heroes' turns into one, followed by all the enemies'. Mike of LuniSky told Iron Bridge Games on December 8 that in co-op this lets players discuss and plan the squad's whole turn together instead of waiting for their individual turn to come around.",
+            "The heroes changed too: early versions locked them rigidly to classes, so a squad without a tank died quickly and balance was hard. Heroes are now more universal but keep interlocking mechanics — Medina wants allies to attack after her, Viola likes to finish enemies off — so you build a team, not three strong decks. Mike also admitted the studio let publisher Spaghetti Cat handle all player communication and misread how much players wanted co-op in the story campaign."
+          ],
+          "takeaway": "Simultaneous turns turn waiting time into planning time, which is where co-op actually happens. Loosen rigid roles so a missing role is not a death sentence — and stay in the conversation with your players even when a publisher runs promotion.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/forsaken-lands-lunisky-studio-interview/",
+          "image_url": "https://i.ytimg.com/vi/hB9ejk-Ty9Q/hqdefault.jpg",
+          "image_credit": "Launch trailer — LuniSky Studio via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=hB9ejk-Ty9Q"
+        },
+        {
+          "kicker": "FALLOUT: NEW VEGAS",
+          "headline": "Fallout: New Vegas Planned Post-Ending Play — It Was Documented, Never Built, and Some Designers Quietly Built Against It",
+          "body": [
+            "Chris Avellone, New Vegas designer and DLC lead, said in an Eldorado interview that letting players explore the Mojave after the ending was \"always the intention.\" But during the game's famously rushed development, he said, some designers disagreed, \"put their foot down,\" and built their areas without accounting for post-ending play — and never communicated that they weren't doing that prep work.",
+            "Director Josh Sawyer, shown the comments and reported by ThatFeed on December 7, clarified that the feature was \"planned in the sense that it was discussed and documented,\" adding: \"It was cut from the schedule before much, if any, actual in-engine work was done on it. We just didn't have the time to implement it.\" Avellone doubts post-game play will be added to the confirmed remaster, though he would love to see it added."
+          ],
+          "takeaway": "Post-ending play is not a late addition — every area must be built for it from the start, which makes it a production-wide commitment. And a documented decision nobody verifies is not a decision: the silent non-compliance, not the cut, is what made the feature impossible to rescue.",
+          "source_name": "ThatFeed",
+          "source_url": "https://thatfeed.com/2026/12/07/2748/fallout-new-vegas-was-going-to-let-you-keep-playing-after-the-ending-but-obsidian-ran-out-of-time"
+        },
+        {
+          "kicker": "PROTOCHORA",
+          "headline": "Protochora's Launch Postmortem Counts 13 Downloads and Zero Ratings — and Refuses to Count the Developer's Own Downloads as Interest",
+          "body": [
+            "Protochora — Little Lesbian 0 is a pre-alpha danmaku slice: one boss, three attacks, one arena, one hit ends the run, and the heroine's only defense is a 0.4-second blush. Pixel Sappho's December 6 postmortem brackets its first ten days with three signed-in dashboard readings: 69 views, 13 downloads, 0 ratings, 0 comments — and notes the five launch-night downloads were the developer's own verification pulls, not players.",
+            "A full day of promotion — Mastodon posts, forum replies, a technical devlog, a pin — measured +8 views and +1 download, with the honest caveat that the pair cannot separate which surface did what and no Mastodon referrer appears. The named fixes are procedural: publish the description first, give posts a type with a shelf, use GIF covers, and take a dashboard reading before and after every push. The stated next move is not more posting but a playtest of five to ten people answering two questions: what killed you, and was the catch readable."
+          ],
+          "takeaway": "Honest small numbers beat inflated ones. Audit out your own downloads, bracket every push with before-and-after readings, and when placement produces visits but no players, the missing work is playtesting, not promotion.",
+          "source_name": "itch.io",
+          "source_url": "https://itch.io/devlog/1837470/protochoras-first-ten-days-a-launch-postmortem-with-the-numbers-i-have.amp"
+        },
+        {
+          "kicker": "HUNGRY HORRORS",
+          "headline": "Hungry Horrors Feeds Its Monsters Instead of Killing Them — Every Dish Is Real, and Its Japanese Translation Follows Cookbooks and Tolkien",
+          "body": [
+            "Clumsy Bear Studio's cooking deck-building roguelike began with a question the two-person team asked itself: \"Why do we have to kill every creature in sight in almost every game?\" In Hungry Horrors, a spoiled princess instead defeats legendary monsters from British and Irish folklore by cooking for them until they are full. Every card is a real dish still eaten across the British Isles, and every monster, artifact and event comes from real folklore.",
+            "That realism drives the localization. The Japanese base translation combined Wikipedia folklore research with machine translation and was shared with the Discord community; Japanese volunteers still improve it. Because every dish, utensil and legend is real, the team hews as closely as possible to existing translations — ranging from cookbooks to Japanese translations of Shakespeare, Terry Pratchett and J.R.R. Tolkien. The first post-release update added accessibility settings chosen with the community."
+          ],
+          "takeaway": "Replacing the kill verb with a feed verb changes the whole fantasy while keeping the deckbuilder skeleton intact — one verb swap is a design. And when your content is real-world material, localization is research: borrow the established translations your audience already trusts.",
+          "source_name": "Game*Spark",
+          "source_url": "https://en.gamespark.jp/article/2026/12/06/3036.html",
+          "image_url": "https://i.ytimg.com/vi/GNSwc7O7AFI/hqdefault.jpg",
+          "image_credit": "Full release trailer — Clumsy Bear Studio via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=GNSwc7O7AFI"
+        },
+        {
+          "kicker": "SLIME ADVENTURE",
+          "headline": "Slime Adventure Killed Its First Design on Paper — Counting Every Step the Player Could Take Was More Work Than a One-Week Jam Allows",
+          "body": [
+            "Lovelex's jam game began as a Reventure-like themed on \"The Last Pixel\": a slime melting down to a single pixel, leaving a trail that counts. The design broke on paper. Airborne, the slime leaves no trail — and forcing the trail to count mid-air meant knowing exactly where the player would go and measuring every single step perfectly, which the developer calculated would take longer than the one-week jam allowed.",
+            "The pivot kept the melting-to-1-pixel core and borrowed the race-to-a-place from Super Meat Boy and the block dashing of Celeste's second level. A key was added as a detour, so a player who finishes with 1 life left still has a 100% goal that spends all 3 lives. Planned at 10 levels, the game shipped 3 tutorials plus 1 test level and spent the saved time on polish. The developer also refused AI music: in an area where they can't give an informed opinion, they'd rather leave it empty."
+          ],
+          "takeaway": "Cost your core mechanic before you build it — if a design requires measuring every possible player step, that arithmetic is the verdict. Keep the one mechanic that carries the theme, borrow proven movement, and cut level count to buy polish.",
+          "source_name": "itch.io",
+          "source_url": "https://itch.io/devlog/1838487/how-slime-adventure-was-born.amp"
+        },
+        {
+          "kicker": "CONDOTTA",
+          "headline": "Condotta Builds Its Roguelike Events From Real History — Handing a Fugitive Family to the Huntsmen Pays Silver, and May Cost You a Fighter",
+          "body": [
+            "Condotta, solo developer Anton's fifteenth-century mercenary card roguelike, has no wizards and no dragons: every fighter card and enemy has a real historical model, and some descriptions carry a historical fact — the Genoese Crossbowman card recounts Crécy, 1346. Battles run on a 3x3 grid per side, with initiative deciding who enters from reserve; a Handgunner's first shot stuns, a Flemish Pikeman deals double damage to cavalry.",
+            "Half of the demo's 75 road events are built on history. In \"Fugitives from Liège,\" drawn from the 1468 revolt and the Six Hundred Franchimontois, a fleeing family offers a handgunner father: escort them and risk being informed on, point them toward Franchimont, or hand them over for silver and risk one of your own fighters leaving the company in disgust. After almost 400 demo players, feedback reordered Anton's plan — tutorial, ease of use and balance first, a full interface overhaul with a hired designer, and release moved from spring to summer 2027."
+          ],
+          "takeaway": "History is a content pipeline — real episodes arrive with motives, stakes and consequences already written. Make moral choices pay out in the systems the player manages, and let demo feedback reorder your roadmap, even the release date.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/condotta-old-canvas-games-interview/"
+        },
+        {
+          "kicker": "TOTO'S JOURNEY",
+          "headline": "Toto's Journey Puts the Camera at a Small Dog's Height — and That One Choice Hands the Game Its Scent Trails and Its Whole Search",
+          "body": [
+            "Toto's Journey retells The Wizard of Oz from the dog the cyclone separated from Dorothy, and Hanuman Games treats the viewpoint as a mechanic, not a framing: at a small dog's height familiar places look completely different, and Toto can pick up a scent trail, which becomes the game's way of searching. The studio motion-captured a real dog, then refined the animation and controls together so Toto moves naturally and responds quickly.",
+            "The discoverability sequence is equally deliberate: a premise understandable within seconds from a short trailer, a Steam page opened early so every showing had somewhere to send people, and a demo tested on first-time players before Steam Next Fest, so the team could watch exactly where newcomers stopped to think because something wasn't explained. The game passed 100,000 wishlists before its November 18 release and topped Steam's Popular Upcoming list."
+          ],
+          "takeaway": "Pick a viewpoint that generates mechanics — a dog's height and nose produce the search system for free. And build discoverability as a sequence: seconds-readable premise, page open early, demo debugged on strangers before the festival, not during it.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/totos-journey-hanuman-games-interview/",
+          "image_url": "https://i.ytimg.com/vi/wOk2bKD3E7o/hqdefault.jpg",
+          "image_credit": "Release trailer — Hanuman Games via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=wOk2bKD3E7o"
+        },
+        {
+          "kicker": "AQUARIUM 16 COMPLETE",
+          "headline": "Aquarium 16's Last Design Pass Was Subtraction — Softer Reflections, Dividers Removed, and Labels Kept Separate From the Artwork",
+          "body": [
+            "Aquarium 16 Complete is a set of five explorable aquarium rooms — reef gallery, tidepool wing, the quieter Moon Jelly Walk, the Abyss Observatory and a Specimen Archive — each shipped as an editable Tiled example buyers can take apart, rearrange and reuse. The interface carries the theme: a journal with scallop tabs and circular specimen windows, settings sliders built as water gauges with a pearl knob and liquid fill, and dialogue bubbles that rise near the edges of the glass so they leave the reading area clear.",
+            "The final pass, 9DAWN writes, was about restraint: diagonal reflections on focused buttons were softened, unnecessary dividers removed, and thin panel borders shown at native resolution in the static gallery so their corners and lower edges stay legible. Game-facing labels remain separate from the artwork, so users can use their own text and font."
+          ],
+          "takeaway": "A themed UI earns its theme in the controls, not the wallpaper — and the last pass on an interface should remove more than it adds. Keeping labels out of the artwork is what makes a kit, or a localizable game, actually reusable.",
+          "source_name": "itch.io",
+          "source_url": "https://itch.io/devlog/1838761/inside-aquarium-16-complete-designing-the-exhibits-and-the-ui.amp"
+        },
+        {
+          "kicker": "DATA CENTER SIMULATOR",
+          "headline": "Data Center Simulator Rebuilt Its Flat Grid as an Isometric Room — So Players See the Consequences of Decisions Instead of Reading Statistics",
+          "body": [
+            "After development focused on simulation mechanics, economics and infrastructure, Data Center Simulator v0.5.5 moves Pavel37's game from a flat grid of interface elements and statistics to an experimental isometric facility — three-dimensional-looking racks, ventilation, status indicators and numbered racks — while preserving the original dark blue and cyan identity. The stated aim is a facility that feels like an actual data center, and eventually a living one where players see the consequences of their management decisions rather than read about them in statistics.",
+            "The same update rebalances pacing: press events come less often, the minimum interval between interactive media events is longer, and recurring major scandals are rarer, so players spend more time managing and expanding. The devlog labels the new rendering experimental in plain words, warns that longer sessions, other devices and older saves may still surface issues, and asks for screenshots with reports."
+          ],
+          "takeaway": "In a management game, representation is a mechanic — the same systems read as a spreadsheet or as a place depending on whether consequences are visible in the world. Ship a big visual change labelled experimental, keep the old identity, and rebalance event pacing in the same pass.",
+          "source_name": "itch.io",
+          "source_url": "https://itch.io/devlog/1839007/v055-a-new-perspective-the-experimental-isometric-update.amp"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "dateline": "Monday, December 7, 2026",
       "stories": [
@@ -3937,4 +4062,4 @@
     }
   ]
 }
-sig:MEUCIQC99IJ7rQZqVVgSCLo6pUrNhhFm2FdwSzCEAuvHsnLXzgIgdpFVTIa71s5oUNhwpUSVAkaK0Tnx8Iar/hLu3jVXihg=
+sig:MEYCIQD+5yTtk9+F1ZDZiJIsLnvZ7vdUoG7JPUzUZrpl8fQd7QIhAJ/r0yFnaqI7vfXdDbwaltawiAvAHtsk1xq1UpOsaDcI
