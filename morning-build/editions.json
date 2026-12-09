@@ -1,6 +1,125 @@
 {
   "editions": [
     {
+      "date": "2026-12-09",
+      "dateline": "Wednesday, December 9, 2026",
+      "stories": [
+        {
+          "kicker": "HENDICHEN",
+          "headline": "Hendichen Gives Each Cook a Different Handicap — So the Only Missing Ingredient Is What the Others Know",
+          "body": [
+            "Most co-op cooking games make players shout because the kitchen is chaos. Hendichen, by family team Gear Up Entertainment, makes them shout because each cook is missing something the others have: the Chef alone can open the recipe book but has one working hand and the slowest knife, Wobbles reads every order as a different real dish and sounds sure when he is wrong, and Muffles hears everyone muffled and writes phone bookings down wrong. Nothing is locked — anyone can use any station. What you lack is information, and you have to get it by asking, repeating and checking.",
+            "The recipes enforce it: more than 60 real dishes are made complex on purpose, so players cannot memorise them and the Chef's role stays essential. The free demo, out December 4, taught its first lesson fast — half of the first level's dishes need a pot of water, and nothing showed a new player when a pot needs water or how to fill it. Now the recipe shows a tap, and a pot held under a running tap fills by itself. The full game is set for March 2027."
+          ],
+          "takeaway": "Lock information, not stations. Asymmetric knowledge forces asking, repeating and checking — the communication is the teamwork, and complex recipes are what stop memorisation from quietly deleting it.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/hendichen-gear-up-entertainment-interview/"
+        },
+        {
+          "kicker": "HACK FATE",
+          "headline": "Hack Fate's Double Jump Switches Time and Identity at Once — a Game-Jam Side Effect Polished for Two Years Into the Core Mechanic",
+          "body": [
+            "Hack Fate, ContinueGames' pixel hack-and-slash, grew from a game-jam theme — side effects — that creator Lennon never even entered. The side effect became the game: press the double jump and the character swaps identity and time period together, scenery and enemies changing with it. A swordsman and a Taoist priest share one-hit-kill combat but dash differently — the Taoist passes through terrain with talismans, the swordsman is built for steady kills.",
+            "Balancing one-hit combat took tiny, unfashionable decisions. A dash cooldown was added even though it was not elegant, because without it the difficulty collapsed. A slow-time ability lets newcomers read attacks, then becomes redundant as skill grows. And enemies must carry no randomness, because the demo's core players are speedrunners — the first chapter's speedrun mode already clears in about two minutes, faster than Lennon can do it."
+          ],
+          "takeaway": "A side effect can be the whole game if you polish it long enough. Balance lethal combat with readability tools and deterministic enemies, not softer stakes — and let a cooldown be inelegant if it saves the difficulty.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/hack-fate-continuegames-interview/"
+        },
+        {
+          "kicker": "BURDEN OF REVENGE",
+          "headline": "Burden of Revenge Builds Progression Into Its Gauntlet — New Powers Open the World Instead of Just Winning Fights",
+          "body": [
+            "In Burden of Revenge, Saltium Games' Unreal Engine 5 puzzle-platformer built in Tuzla, Bosnia and Herzegovina, Finn inherits his father's magical gauntlet. Velid Vrabac told Iron Bridge Games on December 9 that its Everseed powers gradually expand movement and interaction, and the platforming and puzzles are designed around those abilities — progression is not just becoming stronger in combat, but discovering new ways to reach places and understand the world.",
+            "The team chose a painterly style over hyper-realism for identity and longevity, arguing strong art direction outlasts fidelity. Alpha and trailer feedback taught the harder lesson: in a story-driven game, atmosphere and world-building can bury what makes the gameplay interesting, so the core experience has to be communicated quickly and clearly, with pacing and the introduction of mechanics fixed before release."
+          ],
+          "takeaway": "Tie progression to traversal and perception, not damage numbers — new powers should reopen old places. And test whether a stranger can say what your game plays like in the first minutes; a beautiful world cannot do that job for you.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/burden-of-revenge-saltium-games-interview/"
+        },
+        {
+          "kicker": "THE DARK WORLD",
+          "headline": "The Dark World Stopped Adding Content and Rebuilt Its Foundation — Because Players Feel Disconnected Systems Even When Each One Is Impressive",
+          "body": [
+            "The Dark World, Digital Gods' vampire-and-werewolf survival RPG, has been in Early Access since June 2021. Founder Siniša Mikolić told Iron Bridge Games on December 9 that earlier decisions created limitations that grew more obvious as the game did — so instead of adding content on top of them, the studio is rebuilding on a more scalable Unreal Engine foundation, covering multiplayer, persistence, world streaming, AI and performance, on a dedicated-server-first base.",
+            "The folklore is structural, not decorative: Istrian vampire figure Jure Grando is fitted into a larger fictional history built on documented events and the gaps between sources. The game shares one mythology with seven planned novels and the Orchestra of the Damned music project, but none of the three is required to enjoy the others. Mikolić's next showing rule is plain: demonstrate systems working together in actual gameplay, not cinematic footage."
+          ],
+          "takeaway": "When systems feel disconnected, the fix is the foundation, not more content on top of it. Rebuild early enough that the rebuild is still possible — and let folklore shape history and consequences, not just the monster list.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/the-dark-world-digital-gods-interview/"
+        },
+        {
+          "kicker": "CARTOON CRIME",
+          "headline": "Cartoon Crime Flips Its Camera Mid-Chase — Top-Down to Pick Your Turn, Behind the Car to Feel the Street",
+          "body": [
+            "The cameras are the whole pitch in Cartoon Crime, BuBa Games' $2.99 open-world sandbox from an Istanbul uncle-and-nephew team who wrote their own engine in C++ and OpenGL. One button drops the view from behind the car to straight above the intersection and back, mid-chase: looking down gives you a moment to pick your turn, dropping back puts you on the street again. Burhan Doygun traces it to the older GTA games the pair grew up on.",
+            "The world is built the same way — places get a purpose. A billiards hall with one playable table is a reason to stop on the way to a mission, recreating the happily-sidetracked feeling of finding an arcade machine in San Andreas. Co-op taught the concrete lesson: one vehicle once took damage twice online, fixed in Update 11. Getting one collision to have the right result for both players, Doygun says, tells you more about the work than a list of networking features."
+          ],
+          "takeaway": "Build detours with a playable purpose, not scenery. And judge co-op by single shared outcomes — one collision, one result, for every player — rather than by how many networking features you can list.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/cartoon-crime-buba-games-interview/"
+        },
+        {
+          "kicker": "DYNASTY BASKETBALL MANAGER",
+          "headline": "Dynasty Basketball Manager Makes Your Players Your Deck — and Loosens the Three-Peat to Three Titles in Five Seasons So a Run Can Breathe",
+          "body": [
+            "Dynasty Basketball Manager turns coaching into a card battle. Solo developer Hüseyin Yakan of Hyakan Interactive in Istanbul told Iron Bridge Games on December 8 that the game implements the real coach's-touch moments — time-outs, tactical changes, matchups — as deckbuilder cards played live, while player styles combine like Teamfight Tactics synergies to unlock tactics. Stats are written to read like card stats, deliberately unlike a hardcore sports manager's spreadsheet.",
+            "The run goal carries the title: a dynasty means a three-peat, three straight championships, but Yakan lightened the rule to three titles in five seasons. A full run takes about four hours across 16 franchises, drafting, trading and shopping between matches. Yakan is a real-life coach candidate, and his verdict on the in-match decisions is blunt: they do not add to the game — they are the game."
+          ],
+          "takeaway": "Translate a specialist job into the decisions its holder actually makes, in a vocabulary another genre already taught your players. And soften a famous benchmark just enough — three in five, not three straight — to make it a run goal instead of a wall.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/dynasty-basketball-manager-hyakan-interactive-interview/"
+        },
+        {
+          "kicker": "MEGA SQUAD SURVIVORS",
+          "headline": "Mega Squad Survivors Makes Its Hero the Doctor — When an Officer Falls, Her Story Combos Break Until Hua Tuo Reaches Her Tombstone",
+          "body": [
+            "In Plotrick's Mega Squad Survivors, you lead up to 50 Three Kingdoms officers — all reimagined as women, names, stories and relationships kept true — but you play none of them. You play Hua Tuo, the physician, who heals the army instead of leading the charge. Donghwan Lee told Iron Bridge Games on December 8 that the officers' bonds become the build system: 35 Tales are combo skills from shared episodes, so recruiting Liu Bei, Guan Yu and Zhang Fei together activates Oath of the Peach Garden.",
+            "One officer can belong to several Tales, so when she falls, her Tales break — and choosing who to revive, and when, matters as much as sweeping away enemies. Formations trade rows against each other: Fish Scale strengthens the middle at the cost of front and rear. After June's Next Fest the demo was updated every two weeks — controls guide, gamepad support, rebuilt Tale effects — and the December 2 update opened all of Chapter 1, with progress carrying into the February 2027 launch."
+          ],
+          "takeaway": "Make relationships the build system: a roster whose bonds are skills turns composition into storytelling, and revival into a strategic choice. Then let demo feedback arrive on a fixed rhythm and visibly change the build.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/mega-squad-survivors-plotrick-interview/",
+          "image_url": "https://i.ytimg.com/vi/rmLxjJH5rnk/hqdefault.jpg",
+          "image_credit": "Official trailer — Plotrick via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=rmLxjJH5rnk"
+        },
+        {
+          "kicker": "IRONWAKE",
+          "headline": "IRONWAKE's Safest Move Is Switching Yourself Off — Its One Enemy Hunts by Light and Sound, and Its Puzzles Are Solved Inside Dying Machines",
+          "body": [
+            "IRONWAKE began with a condition. Solo developer Dauren of Enunion Team in Kazakhstan told Iron Bridge Games on December 8 that two earlier team projects died unfinished because the ideas were too big — so this one started as one hero, one enemy, one enclosed space: a mind uploaded into a Soviet industrial robot in a sealed bunker, with one voice on the radio whose words grow less trustworthy each sector.",
+            "The one enemy, the Utilizer, cannot be beaten, only avoided: it hunts by light and sound, so the safest move is cutting the robot's power — which also makes you blind and helpless. Puzzles are solved from inside failing machines while the body stands exposed. The demo drew about 300 downloads in a few hours, and testing showed players needed objectives highlighted, even through walls, plus separate optimisation for weak graphics cards. A second demo lands December 15, ahead of the January 18, 2027 release."
+          ],
+          "takeaway": "Write your scope as a sentence before you start — one hero, one enemy, one space — and let it decide cuts for you. A stealth verb that costs you your senses turns hiding into a decision, not a pause.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/ironwake-enunion-team-interview/"
+        },
+        {
+          "kicker": "CASUALTIES: UNKNOWN",
+          "headline": "Casualties: Unknown Simulates a Body, Not a Health Bar — Heart Rate, Blood Pressure and Mental State All Push on Each Other",
+          "body": [
+            "In Casualties: Unknown, Orsoniks' hardcore cave-survival game, the puppy test subject EXP is tracked as a body, not a bar: limbs and body parts take individual injuries, and temperature, hunger, thirst, fatigue, hygiene, heart rate, blood pressure, blood volume and weight are all simulated — one metric going wrong drags others with it. Long stretches in dark, cramped caves damage mental state, toward self-harm. The game began as an experiment in exactly two things: procedural cave generation and a complex health system.",
+            "Orsoniks told GameTeahouse that the most time-consuming work was not implementing content but deciding exactly what each element should be before starting — and that player feedback guides balance, not his clearly held creative direction. The approach held commercially: the demo passed 500,000 players, and publisher Oro Interactive announced 125,000 copies sold in the first week after the November 9 launch."
+          ],
+          "takeaway": "Difficulty can come from a system the player must understand and triage, not from stronger enemies. Protect the core idea by letting feedback tune the numbers — and spend your time deciding what a feature is before building it.",
+          "source_name": "GameTeahouse",
+          "source_url": "https://youxichaguan.com/en/archives/225699"
+        },
+        {
+          "kicker": "AND THE DEVIL LIVED ON",
+          "headline": "And the Devil Lived On Locks Its Route at One Door — Six Endings Decided by a Single Read of the Kill Count, Not a Web of Flags",
+          "body": [
+            "Polska5e studios' December 7 postmortem for And the Devil Lived On credits one early decision with saving its six-ending route system: the route locks the moment the throne-room door opens. The game counts quietly the whole way through, then reads the totals once — nothing before the door is final, nothing after it can change. Fairness needed a definition of seen: only enemies that come on screen and within about 170 pixels count, and a genocide road requires killing 85% of at least 120 seen.",
+            "The first counter was simply wrong. When a sin died, its bound thralls died too and counted as player kills; Gluttony's meals counted; bosses counted — a careful pacifist could fail for reasons outside their control. The fix was an uncount step: any death not by the player's hand stops counting, and bosses never count. Ranged enemies were also cut entirely, because slow bullets turned the game's close-range combo combat into projectile dodging, and boss deaths now respawn at the arena edge with counts rolled back to the fight's start."
+          ],
+          "takeaway": "Define your counting terms before you build endings on them, and audit every indirect death — a route system is only as fair as its edge cases. Cut the enemy type that fights your combat's strength, even if it sounded good on paper.",
+          "source_name": "itch.io",
+          "source_url": "https://itch.io/devlog/1838789/devlog-the-routes-update-and-what-the-bell-taught-me.amp"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "dateline": "Tuesday, December 8, 2026",
       "stories": [
@@ -4062,4 +4181,4 @@
     }
   ]
 }
-sig:MEYCIQD+5yTtk9+F1ZDZiJIsLnvZ7vdUoG7JPUzUZrpl8fQd7QIhAJ/r0yFnaqI7vfXdDbwaltawiAvAHtsk1xq1UpOsaDcI
+sig:MEQCIHnl9/QJEgyRk+E4Z2ZDfmezuXDKVHK2gZJo7ECw0CJsAiAhTu4p5KRCpJ3PjRK+Aa1us+hDE6acZkBxtiDcG6VG0g==
