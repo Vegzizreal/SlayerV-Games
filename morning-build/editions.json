@@ -1,6 +1,134 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "dateline": "Thursday, December 10, 2026",
+      "stories": [
+        {
+          "kicker": "CASTLEVANIA: BELMONT'S CURSE",
+          "headline": "Castlevania: Belmont's Curse Puts Its Scenery Kilometres Apart — So 3D Reads as a Flat Painting and Parallax Needs No Scripting",
+          "body": [
+            "Evil Empire's 2D action game is built from real 3D. Lead Level Artist Thomas Goubier told 80 Level the team uses a very small field of view in Unity: elements are so compressed by the camera they appear completely flat, almost orthogonal, while the actual distances between them — sometimes several kilometres in the engine — create the parallax as the camera moves, with no scripting needed. Textures are hand-painted with a watercolour effect in Photoshop and organised manually as atlases, and props are modelled from the front only so 3D lighting catches their volumes.",
+            "The same care cost real work elsewhere. Rose Belmont's asymmetrical design and exposed cursed arm meant her model could not be mirrored when she changed direction, so animations were made for both directions. And the Vampire Killer whip, given its own rig and clips, once latched onto every surface in an early prototype. It was fun, the team says, but it made world-building extremely complex and movement unmanageable, so it was cut back to a readable rhythm: a wind-up to aim, a split-second freeze when it attaches, and a float at the end of the move."
+          ],
+          "takeaway": "Use camera compression and real distance for parallax instead of scripted layers — and give a traversal tool a readable rhythm by cutting the version that can go anywhere.",
+          "source_name": "80 Level",
+          "source_url": "https://80.lv/articles/interview-castlevania-belmont-s-curse-built-its-2d-look-with-layers-of-3d-depth",
+          "image_url": "https://i.ytimg.com/vi/7-iVUmrDPUc/hqdefault.jpg",
+          "image_credit": "Dev interview — Evil Empire / Konami via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=7-iVUmrDPUc"
+        },
+        {
+          "kicker": "GRAN TURISMO 7",
+          "headline": "Gran Turismo 7's Family Mode Removes Disqualification — So a Parent Can Teach a Child to Drive Instead of Watching Them Fail a Test",
+          "body": [
+            "Spec IV Part 2, out today, adds Family Mode to Polyphony Digital's sim. Multiple players can save separate data, and unlike the main game's License Tests, going off-track or colliding with other cars will not disqualify you. Producer Kazunori Yamauchi told PlayStation Blog the mode was designed so anyone can clear its challenges, while parents sit alongside their kids and offer advice — and experienced players who want faster times or higher scores still find depth to master.",
+            "Yamauchi frames it as car culture's survival: after nearly 30 years, the team sees parents and children playing together, and wanted to nurture the joy of driving in those shared moments. The main game, he admits, demands practice and discipline before its joy opens up, and that initial barrier is fairly high. Family Mode is the deliberate on-ramp built underneath it, not a replacement for it."
+          ],
+          "takeaway": "A hard sim can teach newcomers when failure is removed from the learning layer but mastery depth stays — design the teaching mode around a more experienced player coaching beside the learner.",
+          "source_name": "PlayStation Blog",
+          "source_url": "https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/",
+          "image_url": "https://i.ytimg.com/vi/PmTO4BWAUFA/hqdefault.jpg",
+          "image_credit": "Update trailer — PlayStation via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=PmTO4BWAUFA"
+        },
+        {
+          "kicker": "DEAD COPIES",
+          "headline": "DEAD COPIES Leaves Your Dead Body in the Room — the Next Printed Worker Uses It as a Weight, a Barrier or a Bridge",
+          "body": [
+            "In Jeremiah Costello's physics puzzler, a dead employee is replaced by a freshly printed copy and the body stays where it fell. The successor inherits no abilities or traits; the player keeps only what they learned. Costello told SavePoint a body must have a clear relationship to the problem — weight, holding something down, obstructing machinery — and the player should understand why an approach worked or failed. He also refuses to make every room demand a casualty: some are about movement, timing or understanding a machine.",
+            "Scoring keeps experimentation alive. Each room records a best headcount, which feeds a floor performance review — Meets expectations through to Under review — while a separate hard quota resets a room when exhausted. His method for finding rooms that work is volume and culling: on Rough Justice: '84 he designed 100 mini-games, prototyped 60 and shipped 22. The free demo, with 13 operations, is planned for December 17; the full game lands March 9, 2027."
+          ],
+          "takeaway": "Make failure persist as a readable resource, and score efficiency separately from completion — a best-headcount target invites optimisation without punishing the experiments that found the solution.",
+          "source_name": "SavePoint",
+          "source_url": "https://savepointmag.com/2026/12/09/interview-jeremiah-costello-dead-copies-en/",
+          "image_url": "https://i.ytimg.com/vi/vVQ6BcUSSKs/hqdefault.jpg",
+          "image_credit": "Trailer — DustyEffsky via YouTube",
+          "image_link": "https://youtu.be/vVQ6BcUSSKs"
+        },
+        {
+          "kicker": "NOWHERE",
+          "headline": "Nowhere's Clues Can Tell the Truth and Still Mislead You — a Memory Shows a Real Event, From One Place, at One Moment",
+          "body": [
+            "Luke, the solo developer behind Midnight Forge, is building a detective horror game where evidence is honest but partial. A supernatural memory seen under the red sky may show something that genuinely occurred, but only from one position or during one moment; a written account may be sincere while reflecting its author's loyalties, fears or incomplete knowledge. Players can miss evidence, commit to an interpretation, and revise conclusions later — and Luke wants wrong theories to have enough evidence behind them that you can see how you got there.",
+            "Getting there took a structural change. Early versions leaned on players noticing details and remembering connections that Luke, who already knew the answer, could follow. Demo players wanted a better sense of which case they were working and why a discovery mattered, so the journal became central: it links evidence to specific questions and shows which parts of a theory still have gaps. The investigation itself, not a key item, is what draws the player back toward danger."
+          ],
+          "takeaway": "Detective games get stronger when evidence is true but incomplete, and the journal tracks questions and gaps in the player's theory rather than acting as a collection log.",
+          "source_name": "NAG",
+          "source_url": "https://www.nag.co.za/2026/12/10/interview-nowhere-makes-going-back-into-the-woods-feel-like-a-good-idea/",
+          "image_url": "https://i.ytimg.com/vi/5nEqLAaVPiM/hqdefault.jpg",
+          "image_credit": "Trailer — Midnight Forge via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=5nEqLAaVPiM"
+        },
+        {
+          "kicker": "ARKHERON",
+          "headline": "Bonfire Studios Closes 11 Days After Arkheron's Launch — 'We're Clearly Much Better at Making Games Than We Are at Marketing Them'",
+          "body": [
+            "Bonfire Studios, founded by former Blizzard chief creative officer Rob Pardo, announced on December 8 that it is closing and shutting down its debut game Arkheron. Development began in 2018; the team-based PvP game launched into Early Access on November 27. In its closure post the studio said it stretched its remaining funding as far as it could, and ultimately had to launch before the game was where it wanted it to be, with far fewer people knowing about it than it had hoped.",
+            "Eleven days later, revenue was not enough to keep the studio afloat, despite Very Positive user reviews on Steam. Bonfire is refunding purchases, will wind Arkheron's servers down on December 31, and released one final update on December 9 finishing a small part of its planned first-year content. Pardo's credits include StarCraft, Warcraft III and World of Warcraft — pedigree, experience and a liked game were all present. The missing piece was an audience that existed before launch day."
+          ],
+          "takeaway": "Audience-building is a production task with its own deadline. An online game that launches unknown has no time left to be discovered, however good its reviews are.",
+          "source_name": "Game Developer",
+          "source_url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch"
+        },
+        {
+          "kicker": "CARDBOARD CONQUEST",
+          "headline": "Cardboard Conquest's New Event Swaps Every Path You Took for the One You Didn't — a Player Suggested It",
+          "body": [
+            "Paths Not Chosen, in build 0.7.74, came from player Oarlie on the game's Discord. If your packs hold at least three Path choices between them, a fork event can switch every Path to the other one for the rest of the run — you watch your evolved cards change pack by pack — or offer a pick of cards from packs you never drafted. It is single-player only for now. The same build fixed the Heirs' Inheritance, which said the next unit you summon would inherit, when only one unit of the next summon card ever did.",
+            "The balance and speed work is measured, not vibes. The 19 lord fights players found too easy since 0.7.64 got 10% to 25% more attack, health and statuses, scaled by how easily each was won. Pointing at an enemy commander no longer loads most of the Compendium to show his card — a roughly two-second hold, now a small file of its own — and on phone-speed hardware the middle frame during a spell volley fell from 366 ms to 32 ms once simultaneous effects were capped at low settings."
+          ],
+          "takeaway": "Let players revisit a build-defining choice mid-run and make it content, and tune difficulty per fight from win rates — a flat global bump would have punished the hard fights for the easy ones' sins.",
+          "source_name": "PB& Games",
+          "source_url": "https://www.pbandgames.com/devlog/0-7-74-a-new-opening-film-paths-not-chosen-and-inheritance-fixed/"
+        },
+        {
+          "kicker": "IMPIOUS",
+          "headline": "Impious Scrapped Its One Long Tutorial for 18 Separate Lessons — After Watching Players at a Live Event",
+          "body": [
+            "Flaman Studio's old tutorial was a scripted sequence covering pretty much every mechanic in one go. The problem: combat, the most important and fun part, was a tiny section of it, and players came out overloaded without really getting combat's fundamentals. Watching people play at the Odisea Indie event confirmed a combat-first version taught faster, step by step, with more freedom to figure things out — so the demo now goes all in on that approach.",
+            "The new tutorial is a library, not a sequence: 10 combat lessons covering impulses, Refocus, Effort and Consumables in different situations, plus 8 world lessons, each available on its own, one click away — a structure forced by the game's random content, which makes an on-the-fly tutorial almost impossible. Clarity work rides along: a skull now warns when a character will die next turn, because the game computes next turn's outcome ahead of time, and buffs visibly fly to their bar so their destination is never a mystery."
+          ],
+          "takeaway": "When content is random, teach in a standalone lesson library ordered by importance — and show next turn's lethal outcome in advance instead of letting players learn it by dying.",
+          "source_name": "Steam News",
+          "source_url": "https://store.steampowered.com/news/app/3119710/view/737064457493020707"
+        },
+        {
+          "kicker": "HUMAN IN PIECES",
+          "headline": "Human In Pieces' Hardest Mode Removes the Target Anatomy Entirely — the Model Only Appears as You Place Pieces Correctly",
+          "body": [
+            "Project N²'s anatomy puzzler builds difficulty by taking information away in steps. Discover gives you coloured pieces to match against a neutral model. Practice removes the visual previews, so you work from names. Advanced takes away the unplaced target anatomy itself: you still have coloured pieces and their names in the tray, correct placements appear in position and stay visible, and fixed context such as bones remains — so the model grows purely out of what you know.",
+            "Advanced began in four qualified puzzles. One playtest later it was extended and technically verified across all fourteen existing puzzles, with automated checks covering all 200 placements, and it unlocks per puzzle after that puzzle's Practice completion, including on compatible older saves. A Study Journal keeps records per puzzle and mode — completed runs, accuracy, time, personal bests — without putting a countdown on learning, and completion badges pair bronze, silver and gold with readable labels so nobody has to identify an achievement by metal alone."
+          ],
+          "takeaway": "Difficulty can be the removal of scaffolding, not the addition of pressure: preview, then names, then nothing — each step tests a deeper layer of the same knowledge.",
+          "source_name": "itch.io",
+          "source_url": "https://project-n2.itch.io/human-in-pieces/devlog/1844340/13-the-anatomy-has-disappeared-this-is-intentional"
+        },
+        {
+          "kicker": "PROJECT ARTHURIAN",
+          "headline": "Project Arthurian Cut the Reading Before Its First Fight by a Quarter — and Locked Its Systems Until That Fight Is Over",
+          "body": [
+            "Build 0.2.2 answers the feedback Vellenyth kept hearing: the opening asks you to read too much, the next step is not always clear, and one event felt unfair. The first fight now starts right after the hangar, with no trip through the menus, and the reading before it is down by about a quarter. SCAN and JUMP stay locked until you clear your first contact, so you cannot spend Intel before you know what it is for. Locked buttons now look locked during the tutorial.",
+            "The inventory shrank the same way. The cargo hold used to contain every module in the game; now a run starts with two basic modules and earns the rest, and fitting is physical — a module fitted to one ship leaves the hold, so it cannot be on three ships at once. The unfair event, the Dolorous Remedy, now warns that someone won't make it back, and if a load goes wrong the crew gets careful: the next attempts are guaranteed to succeed. The build also adds progress data as a checkbox, unticked by default, sending only a random player ID and milestones."
+          ],
+          "takeaway": "Sequence first, systems later: lock a currency until the player has earned the context to spend it, and let a punishing random event learn from its own failure instead of rolling the same dice again.",
+          "source_name": "itch.io",
+          "source_url": "https://itch.io/devlog/1844272/build-022-release.amp"
+        },
+        {
+          "kicker": "FROSTLINE LODGE",
+          "headline": "Frostline Lodge Scored 35 Concepts Out of 30 Before Picking One — and Keeps Its Skier Arcs Out of the Physics Engine on Purpose",
+          "body": [
+            "Nethdev's two-person team scored all 35 of its concepts out of 30 on six questions: does the whole game come down to one action, can two people build it in two to four weeks, does it read at a small pixel resolution, can the concept art be reused, will it run well in a browser, and do existing sound packs cover it? Big Top Bounce won with 29, remixing the catch-and-bounce rescue of Game & Watch Fire with Kaboom!'s move-and-catch panic — then the same hero was tried in five worlds, from a night circus to a neon space station, before the winter ski lodge won.",
+            "Movement is scripted, deliberately. Each skier hop is just a start, an end, a height and a time, which makes every round easy to tune and every arc predictable enough to read and react to. The first test produced the kind of lesson physics would have hidden: the trampoline is not under Bumble's feet, it sits on his cart 17 pixels in front of him, so skiers now aim for the trampoline. The canvas also doubled, from 320x180 to 640x360, to give characters room for faces and expressions while staying pixel-perfect."
+          ],
+          "takeaway": "Pick the game with a scored rubric before building it — one verb, a buildable scope, readability — and prefer deterministic arcs over simulation when the player has to read the motion to react to it.",
+          "source_name": "itch.io",
+          "source_url": "https://itch.io/devlog/1845448/part-2.amp"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "dateline": "Wednesday, December 9, 2026",
       "stories": [
@@ -4144,41 +4272,7 @@
           "takeaway": "Balance the world, not the player: a more dangerous kitchen keeps players feeling capable while the challenge scales."
         }
       ]
-    },
-    {
-      "date": "2026-10-11",
-      "dateline": "Sunday, October 11, 2026",
-      "stories": [
-        {
-          "body": [
-            "Season 2 (launching Oct 15) attacks snowballing directly: Lonestar, the faction with the lowest Season 1 win rate, gets exclusive cash and XP bonuses plus spawn and uniform changes; falling teams receive vendor discounts; late-match team switching is restricted.",
-            "The Experimental Wager Vendor — stake cash on your own performance — ships with an explicit public kill-switch if it proves exploitable. Even the new rain weather is systemic: server-synced thunder that masks footsteps."
-          ],
-          "headline": "Wardogs Season 2 Ships Comeback Mechanics — and an Experiment It Promises to Kill",
-          "kicker": "Wardogs",
-          "source_name": "Output Lag",
-          "source_url": "https://outputlag.com/news/wardogs-season-2-launches-october-15-with-new-weapons-vehicles-and-rain-weather/",
-          "image_url": "https://i.ytimg.com/vi/J2VxjMnMDw4/hqdefault.jpg",
-          "image_credit": "Dev diary — Bulkhead via YouTube",
-          "image_link": "https://www.youtube.com/watch?v=J2VxjMnMDw4",
-          "takeaway": "Comeback mechanics keep losing teams in the match, and a pre-announced kill-switch lets you ship risky systems honestly."
-        },
-        {
-          "body": [
-            "Executive producer Aleksander Grøndal says Embark is testing a PvE matchmaking toggle rather than splitting ARC Raiders into separate games: “We don't necessarily want to create a game that has two games in one.”",
-            "Aggression-based matchmaking had already self-sorted many players into friendly “dad gamer” lobbies. The toggle test measures what actually breaks — tension, economy — before the studio commits to anything."
-          ],
-          "headline": "ARC Raiders Won't Split Its Game in Two — It's Testing a Toggle First",
-          "kicker": "ARC Raiders",
-          "source_name": "Dot Esports",
-          "source_url": "https://dotesports.com/news/news/arc-raiders-pve-interview",
-          "image_url": "https://i.ytimg.com/vi/8cXkJo7ecVs/hqdefault.jpg",
-          "image_credit": "Gameplay — ARC Raiders PvE guide via YouTube",
-          "image_link": "https://www.youtube.com/watch?v=8cXkJo7ecVs",
-          "takeaway": "Test the cheap version of a big design fork first, and let measured breakage — not forum volume — make the call."
-        }
-      ]
     }
   ]
 }
-sig:MEQCIHnl9/QJEgyRk+E4Z2ZDfmezuXDKVHK2gZJo7ECw0CJsAiAhTu4p5KRCpJ3PjRK+Aa1us+hDE6acZkBxtiDcG6VG0g==
+sig:MEUCIQCHZ4t2lQH8MTY2YskpdTeUU9tk0rPvg8aLJIWvJPDMuQIgYbnANSJQrIVUKjCuI1ftniVbqqCZnSAOhcWh5NnJrgc=
