@@ -1,6 +1,137 @@
 {
   "editions": [
     {
+      "date": "2026-12-11",
+      "dateline": "Friday, December 11, 2026",
+      "stories": [
+        {
+          "kicker": "BESIEGE TOGETHER",
+          "headline": "Besiege Together Makes Four-Player Co-op the Whole Game — and Skips Early Access to Launch at 1.0",
+          "body": [
+            "Spiderling Studios' new castle-sieging game is built on a bespoke branch of Unity carried over from a decade of Besiege. Commercial Director Stefan Metaxas and Producer Toby Hawkins told DayOne the launch focus is four-player co-op against the computer — no PvP castle race at launch — even though the team has tested more than four players working, because performance and optimisation are still early and the team does not want to overscope.",
+            "The release plan makes the same point. Besiege Together plans to go straight to 1.0 on PC, late 2027, Steam first, rather than Early Access. Hawkins said players now read Early Access as half a game, so the studio wants something that feels complete at launch and then keeps updating — the long life it gave the original Besiege, which it developed for over 10 years."
+          ],
+          "takeaway": "Scope co-op to one clear mode first and protect it from overscope — and let a complete 1.0 launch carry the long update life you actually plan.",
+          "source_name": "DayOne",
+          "source_url": "https://playday.one/2026/12/11/interview-building-besiege-together/",
+          "image_url": "https://i.ytimg.com/vi/jxJPfiAYMtE/hqdefault.jpg",
+          "image_credit": "Reveal trailer — Spiderling Studios via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=jxJPfiAYMtE"
+        },
+        {
+          "kicker": "TWO & TWO: AGENTS",
+          "headline": "Two & Two: Agents Gives One Player the Controls and the Other the Hints — So Talking Is the Puzzle",
+          "body": [
+            "In Teka Teki Studios' two-player online co-op escape room, one agent finds a strange device and the other finds the instructions that explain it. Co-founder Marshall Kurniawan told Iron Bridge Games the split is basic and deliberate: one player has the controls to solve the puzzle, while the other player holds the hints, which naturally forces constant communication. Voice chat is essential, not an optional extra.",
+            "Puzzles lean on symbols, codes and blueprints rather than text, which also made localisation across 10 languages smoother. Playtesting cut some puzzles to keep the experience tight and added extra hints where testers got stuck. At full release in 2027 only one player needs to own the game — the partner joins through a Friend's Pass."
+          ],
+          "takeaway": "Split capability, not just information: controls on one side and knowledge on the other forces communication, while symbol-based puzzles localise without breaking.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/two-and-two-agents-teka-teki-studios-interview/",
+          "image_url": "https://i.ytimg.com/vi/mK9qLkkGqrg/hqdefault.jpg",
+          "image_credit": "Demo trailer — Teka Teki Studios via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=mK9qLkkGqrg"
+        },
+        {
+          "kicker": "CROSSFIRE",
+          "headline": "Crossfire's Adaptive Cover Calculates a Safety Volume Instead of Snapping You to a Waist-High Wall",
+          "body": [
+            "That's No Moon's Crossfire replaces binary snap-to-cover. Its Adaptive Cover system weighs the enemy's line of sight against anything blocking it, calculates a safety volume, and fills it with the right stance in real time — so you can be in cover even several feet from a rock, in large organic environments with no rectilinear crates or obvious combat arenas. Chief Creative Officer Taylor Kurosaki told Wccftech the goal was an entirely new third-person cover paradigm.",
+            "Kurosaki and game director Jacob Minkoff came from Naughty Dog; after 20 years of the Gears of War pattern, he said, players can telegraph combat on sight. The new system is built on Unreal Engine 5's Nanite and Lumen with a photogrammetry pipeline. The game around it is stealth-forward because it is highly lethal, and its Xeno enemies use squad tactics — flanking, suppressive fire and pinning — rather than running at the player."
+          ],
+          "takeaway": "If players can telegraph a combat space on sight, the cover system itself is the problem. Rebuild the paradigm — cover as a calculated volume, not a snapped-to prop.",
+          "source_name": "Wccftech",
+          "source_url": "https://wccftech.com/thats-no-moon-crossfire-new-trailer-2027-interview/",
+          "image_url": "https://i.ytimg.com/vi/RH9muAMiyoE/hqdefault.jpg",
+          "image_credit": "Trailer — Wccftech via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=RH9muAMiyoE"
+        },
+        {
+          "kicker": "SPYRO: A REALM BEYOND",
+          "headline": "Spyro: A Realm Beyond Didn't Set Out to Be Open World — It Followed One Question: What Does Flight Mean?",
+          "body": [
+            "Toys for Bob's first original Spyro game since 2008 became an open-world game by consequence. Studio head Paul Yan told Polygon: 'We didn't set out to make an open-world game. That wasn't the goal. The goal was following our nose, to say, What does flight mean?' Flight demanded verticality and a wider space, so the first area, Painted Plains, is larger than the entire map of the first Spyro game.",
+            "Flight is the soul of the project: a stamina-based system where players maintain momentum with fire-breath updrafts and speed-boosting rings. Art director Josh Nadelberg called it one of the more difficult games you could make — an open world where you are a really tiny thing that can fly anywhere and land on anything at high speeds. The game launches April 2, 2027."
+          ],
+          "takeaway": "Extend the core move honestly and let world size be its consequence, instead of choosing 'open world' as a label first and then inventing reasons to fill it.",
+          "source_name": "Polygon",
+          "source_url": "https://www.polygon.com/spyro-a-realm-beyond-release-date-interview/"
+        },
+        {
+          "kicker": "GODREAPER",
+          "headline": "Godreaper's Thrown Sword Keeps Fighting on Its Own — Your Weapon Is a Partner, Not a Projectile",
+          "body": [
+            "In Next Genium's Godreaper, bogatyr Zaremir throws his soul-bound sword Vspolokh and it keeps fighting on its own. While it distracts an opponent, the player can flank, follow up its attack, or finish the enemy off, the studio told Iron Bridge Games. Three levitating weapons are planned — sword, scythe and hammer — each with its own soul, character and backstory, alongside combat built on breaking enemy armour layer by layer.",
+            "The feedback loop is concrete. After nine internal playtests, the first Steam playtest showed where players went, stuck and missed things. For the second playtest the team added status indicators for Vspolokh, made the perfect block clearer, redid the location lighting, fixed the main crash causes, and reworked encounters and enemy placement."
+          ],
+          "takeaway": "A weapon that acts independently turns a throw into a two-character combo — and a partner needs readable status indicators or players cannot plan around it.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/godreaper-next-genium-interview/",
+          "image_url": "https://i.ytimg.com/vi/-ZcTrGr2OfY/hqdefault.jpg",
+          "image_credit": "Announcement trailer — Next Genium via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=-ZcTrGr2OfY"
+        },
+        {
+          "kicker": "AGE OF CROWNS",
+          "headline": "Age of Crowns Shows You the Decision, Not the Battle — the Card Before a Fight Uses the Same Numbers the Rules Will",
+          "body": [
+            "Hesuna Studios' text-first strategy RPG puts a card before every fight: the ground, the weight of both lines, and exactly what each order puts at risk — coin, bread, morale, your name, your men. Founder Ünal Dobracan told Iron Bridge Games the numbers on the card come from the same tables the rules use, so the card can't promise something the fight won't pay. You give the order, then read what your company did with it.",
+            "Text is also the production strategy for a four-person family studio: four kingdoms, 18 cities, 40 villages, 162 written encounters and 361 choices, without an animation for every event. Before a build goes out, an automated check plays the game for a thousand in-game turns with seven different player profiles. The climb runs seven rungs, from sellsword to king."
+          ],
+          "takeaway": "Honest pre-decision information is a mechanic: show the real odds from the real tables, then let the player own the order they gave.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/age-of-crowns-hesuna-studios-interview/"
+        },
+        {
+          "kicker": "TOXTLI & THE MOON JAR",
+          "headline": "Toxtli & The Moon Jar Explodes If You Get Greedy — Vacuum One More Enemy, or Fire the Shot You Have?",
+          "body": [
+            "Patolli's single-screen arcade platformer makes its central move a gamble. Fern of Patolli told Iron Bridge Games: you can fire one vacuumed enemy back right away, or keep pulling enemies into the moon jar for a bigger projectile that stays on screen longer and hits more targets — hold out too long and the jar explodes. 'I love that moment when you know you should fire and you're still thinking, I can get one more.'",
+            "The teaching structure matches. Each level teaches a different skill, a puzzle room lets you work out a mechanic for yourself, and later a boss fight — Tonatiuh among them — offers a chance to recognise and reuse that same trick. Watching demo players showed the two-person studio where it had assumed players knew something it had never actually shown them."
+          ],
+          "takeaway": "A charge mechanic with a real explosion point creates a greed decision every few seconds — and teach a trick in a quiet room before a boss asks for it under pressure.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/toxtli-moon-jar-patolli-interview/",
+          "image_url": "https://i.ytimg.com/vi/8Ev9QTgrUMY/hqdefault.jpg",
+          "image_credit": "Demo trailer — Patolli via YouTube",
+          "image_link": "https://www.youtube.com/watch?v=8Ev9QTgrUMY"
+        },
+        {
+          "kicker": "SHELL FIGHTER!",
+          "headline": "Shell Fighter Started With Three People and Rebuilt Its Core Combat Four to Five Times — Reading Why Players Felt Something, Not Their Feature List",
+          "body": [
+            "Xingqiu Games' vertical bullet-hell shooter plus roguelike began with a team of three, grew to fewer than 20, and reached global launch in under two years, producer Ren Zi told GameTeahouse. It drew over a million users in its first week. The core gameplay went through four to five major rounds of adjustment, driven partly by feedback and partly by the team's own read of pacing, progression and the market.",
+            "The method matters more than the count. The team does not treat player feedback as a list of features; it analyses why players feel a certain way, then decides whether the issue should be addressed through mechanics, rules, presentation or guidance. Its skill pool mixes elemental and weapon strategies and is designed to avoid a single correct solution, with usage, synergy and combat performance monitored after launch. It is also the studio's first game developed and published entirely in-house."
+          ],
+          "takeaway": "Diagnose the feeling behind feedback before choosing which system to change — the same complaint can be a mechanics problem or a teaching problem.",
+          "source_name": "GameTeahouse",
+          "source_url": "https://youxichaguan.com/en/archives/226168"
+        },
+        {
+          "kicker": "UNPOSSIBLE",
+          "headline": "Unpossible Runs Three Boards at Once — Every Move Has Consequences for the Next, and No Ads Interrupt the Thinking",
+          "body": [
+            "Viennese studio brainnuts combines rummy and poker probability with Sudoku's clear logical structure, then limits play to three parallel boards. That limit creates the dynamic, the team said in its launch interview: every move has consequences for the next, so you have to think ahead constantly. The spy-satire setting is functional — each villain brings their own nasty mechanics, such as numbers turning invisible or safes locking themselves again.",
+            "With over 1,300 levels at launch, fairness was tested, not assumed: over 1,000 hours of testing, 420 by the lead tester alone, because every level must be solvable without frustration. The game is free, works offline and carries no ads, on the stated ground that a 30-second advert in the middle of a tricky puzzle breaks the concentration the game is built on."
+          ],
+          "takeaway": "Constrain a familiar logic game with parallel boards to force forward thinking — and protect the player's core mental state even in monetisation choices.",
+          "source_name": "brainnuts / presstige",
+          "source_url": "https://preview23.presstige.at/news-interview-with-the-creators-of-unpossible?id=253851&menueid=35050&l=english"
+        },
+        {
+          "kicker": "KEEP EVADING",
+          "headline": "Keep Evading Removes the Throttle and the Brake — One Hit Ends the Run, So Steering and Route-Reading Are the Whole Game",
+          "body": [
+            "Solo Brazilian developer Gustavo of Piglas launched Keep Evading on Steam today: a top-down arcade chase where the car accelerates on its own, the police never stop coming, and a single hit ends the run. He told Iron Bridge Games he wanted something simple he could realistically finish alone, and auto-acceleration kept controls simple so players focus on dodging police and deciding where to go next.",
+            "Fairness in a one-hit game is a tuning problem. Pressure builds the longer you survive, so you get time to feel out your car before things get tougher; each car handles differently, changing the approach; and Fast Mode makes police twice as fast while doubling points and cash. The December 3 demo already showed players returning to chase the Steam Top 10 and beat their own records."
+          ],
+          "takeaway": "Removing controls can sharpen a game — but a one-hit rule stays fair only if difficulty ramps after the player has learned the handling, and risk modes pay proportionally.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/keep-evading-piglas-interview/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "dateline": "Thursday, December 10, 2026",
       "stories": [
@@ -4238,41 +4369,7 @@
           "takeaway": "Equal agency is a chaos engine: give everyone full control and the group itself becomes the difficulty setting."
         }
       ]
-    },
-    {
-      "date": "2026-10-12",
-      "dateline": "Monday, October 12, 2026",
-      "stories": [
-        {
-          "body": [
-            "Executive producer Aleksander Grøndal says the ARC Raiders team was “super tired” on the monthly update treadmill. Embark dropped it in May 2026 in favor of biannual major releases, including Frozen Trail on Oct 8.",
-            "Grøndal speaks from experience: he previously burned out so hard on EA's Battlefield that he took five months of sick leave. The cadence change is a production decision, not a content decision."
-          ],
-          "headline": "ARC Raiders Ditched Monthly Updates After Burnout Forced Embark to Ask 'Why Are We Doing This?'",
-          "kicker": "ARC Raiders",
-          "source_name": "Game Developer",
-          "source_url": "https://gamedeveloper.com/production/-we-were-constantly-overshooting-our-capacity-arc-raiders-exec-explains-success-resulted-in-burnout",
-          "image_url": "https://i.ytimg.com/vi/KjiJDylLdZA/hqdefault.jpg",
-          "image_credit": "Gameplay — ARC Raiders via YouTube",
-          "image_link": "https://www.youtube.com/watch?v=KjiJDylLdZA",
-          "takeaway": "A release cadence the team can't survive will eventually ship worse content — schedule is a design decision too."
-        },
-        {
-          "body": [
-            "Novice Flow team lead Phongsatorn Chotephongchana explains the balancing rule behind Sous Raccoon: when co-op got too easy or too hard, the team changed the restaurant — never the players' capability.",
-            "The roguelite structure itself was born from an advisor's deadline constraint, and the team's chaos benchmark is simple: customers should never overflow. The result is readable chaos instead of nerfed players."
-          ],
-          "headline": "Sous Raccoon Balanced Co-op by Making the Kitchen More Dangerous, Not the Players Weaker",
-          "kicker": "Sous Raccoon",
-          "source_name": "Dev & Play Media",
-          "source_url": "https://devplaymedia.com/2026/10/02/interview-how-sous-raccoon-turned-a-university-project-into-a-chaotic-roguelite/",
-          "image_url": "https://i.ytimg.com/vi/MCUnrVWc0R8/hqdefault.jpg",
-          "image_credit": "Gameplay — GameLens via YouTube",
-          "image_link": "https://www.youtube.com/watch?v=MCUnrVWc0R8",
-          "takeaway": "Balance the world, not the player: a more dangerous kitchen keeps players feeling capable while the challenge scales."
-        }
-      ]
     }
   ]
 }
-sig:MEUCIQCHZ4t2lQH8MTY2YskpdTeUU9tk0rPvg8aLJIWvJPDMuQIgYbnANSJQrIVUKjCuI1ftniVbqqCZnSAOhcWh5NnJrgc=
+sig:MEUCIQCSIRIt+7a/RKBtFteFCq/6f1xFsPwtHIffegV2tNdQUgIgYTqSsaH3CcbqaUdqhp+1x/H3WSuUGSm7/MLIm6aSTxQ=
