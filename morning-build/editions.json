@@ -1,6 +1,125 @@
 {
   "editions": [
     {
+      "date": "2026-12-27",
+      "dateline": "Sunday, December 27, 2026",
+      "stories": [
+        {
+          "kicker": "WARDOGS",
+          "headline": "WARDOGS Brings Back the 180ms Ping Cap — and Keeps Community Servers as the Way to Play With Friends Abroad",
+          "body": [
+            "Bulkhead's December 26 emergency patch caps official servers at 180ms and kicks players above it, while community servers stay exempt for cross-region groups. The studio calls 'leave no friend behind' a pillar, but says cheaters connecting outside their home region spiked over Christmas, and it names the cap a stopgap while anti-cheat and home-region work continues. The number has swung before: 175ms in October, then 250ms in Season 3.",
+            "Ping is a blunt proxy — it cannot tell a cheater from an honest friend on another continent. That is why the exemption matters as much as the cap: official matchmaking gets protected, and the teamwork promise survives through a sanctioned side door instead of a promise the gate itself breaks."
+          ],
+          "takeaway": "Pair a harsh gate with a sanctioned side door, and say plainly that the gate is temporary — players accept a stopgap they can route around better than a wall.",
+          "source_name": "Anzen",
+          "source_url": "https://anzendigitalmedia.com/articles/wardogs-ping-limits-return-cross-region-cheaters"
+        },
+        {
+          "kicker": "007 FIRST LIGHT",
+          "headline": "007 First Light Rebuilt Its Talking Scenes Late — Every Social Stretch Now Needs Two or Three Real Challenges",
+          "body": [
+            "IO Interactive gameplay director Andreas Krogh told Polygon that out-of-house mock-review testing found the social areas lackluster and not interesting gameplay-wise. Before the rework, Bond's interactions lacked decision-making and puzzle-solving, and risked being an elaborate way to activate a hint or waypoint.",
+            "The fix was a countable floor: every series of waypoints or hints in a social setting should contain at least two to three actual gameplay challenges. They can be simple — what matters is the stop-and-think pause, the little friction that makes talking feel played rather than delivered."
+          ],
+          "takeaway": "If a section only delivers information, give it a minimum number of decisions. A crude, countable rule beats a vague 'make it interesting' late in production.",
+          "source_name": "Polygon",
+          "source_url": "https://www.polygon.com/007-first-light-development-overhaul/"
+        },
+        {
+          "kicker": "VEERA",
+          "headline": "Veera Turns Its Bosses Into Toys You Rotate — Visai Scrapped 3D So Switching Kids Rotates the Whole Scene",
+          "body": [
+            "Visai Games' three kids killed their village god and must outsmart bandits they cannot beat in a fight — creative director Abhi calls it a wholesome Hitman. Switching between kids rotates the entire 2D scene to a new perspective. The game was first designed in 3D and scrapped; Abhi's comp is Captain Toad, a toy you turn to find new things, applied to a boss like an action figure with secrets.",
+            "The weakness is the mechanic: because the kids cannot win straight fights, looking from another angle becomes the verb. The same harmony runs through the setting — five biomes from Sangam poetry's five landscapes, researched at excavation sites with archaeologists."
+          ],
+          "takeaway": "Let the premise's constraint generate the system. 'Too weak to fight' is not a limitation to patch; it is the puzzle.",
+          "source_name": "Polygon",
+          "source_url": "https://www.polygon.com/veera-visai-games-interview/"
+        },
+        {
+          "kicker": "NAMAKORIUM",
+          "headline": "NAMAKORIUM Lets You Lend Your Crew to a Friend's Leader — Then the Whole Group Becomes the Bridge",
+          "body": [
+            "Polyscape's December 25 update adds a leader sea cucumber that merges with others and braces across a gap as a living bridge. Players can lend their crew to another player's leader, then split the group again — each member returns to its owner and original type. The most common type in the merge sets the leader's form, across five types, and a large leader can also brace in a one-way current to stop the flow while others gather.",
+            "Helping is literal here: your workers are the structure your teammates walk over. Lending stays reversible, so the cost of helping is commitment for a crossing, not ownership — and each of the six new stages ships separate solo and multiplayer layouts instead of one map stretched to fit both."
+          ],
+          "takeaway": "Make help physical and reversible. A shared body teaches teamwork faster than a buff, and lending beats giving when players fear losing their stuff.",
+          "source_name": "Gamesfinity",
+          "source_url": "https://www.gamesfinity.com/news/namakorium-living-bridges-update/"
+        },
+        {
+          "kicker": "GRAND THEFT AUTO VI",
+          "headline": "Sixteen Devs Read GTA 6 the Same Way: Teams Built Over Years, Not Agents on a Deadline",
+          "body": [
+            "In GamesRadar+'s December 26 survey, Sam Barlow called GTA 6 the ultimate disavowal of AI and automation pitches — the biggest game of all time, made without generative tools. Dave Oshry put it bluntly: a game like this can only be made by humans. Katarina Hunt urged studios to invest in people rather than expect two devs and a bunch of agents to match it in two weeks, and Nate Purkeypile warned great teams are built up over time; you cannot just throw money at the problem.",
+            "The copyable parts are smaller: Del Walker's intelligent optimization that protects immersion, Steven Coates on letting heists go sour so choices carry weight, and an opening area that teaches inside the active map instead of a tutorial box. Scale does not transfer; those decisions do."
+          ],
+          "takeaway": "Steal the decisions, not the budget: let plans fail, teach in the real map, and keep the team that holds the craft together.",
+          "source_name": "Hit Crit",
+          "source_url": "https://www.hitcrit.com/game-news/developers-call-gta-6-the-strongest-case-yet-against-ai-made-games-328200",
+          "image_url": "https://i.ytimg.com/vi/9Rx35GkHbjo/hqdefault.jpg",
+          "image_credit": "Gameplay — 3agle via Twitch",
+          "image_link": "https://www.youtube.com/watch?v=9Rx35GkHbjo"
+        },
+        {
+          "kicker": "GOLDENEYE 007",
+          "headline": "GoldenEye Started as a Virtua Cop Clone — the Design Docs Show Rare Solving Bond in First Person",
+          "body": [
+            "Newly surfaced early design documents, authenticated by the Video Game History Foundation with Martin Hollis and David Doak, show Rare's reference point was Virtua Cop — so close the team feared legal retaliation from Sega. The Ultra 64 controller was still unknown; one sketch put movement on the D-pad and Bond's judo chop on the joystick.",
+            "Going first-person risked wasting Pierce Brosnan's likeness, so Rare invented thresholds to show him: each level opens on a panorama of Bond, and each death replays his fall. Doak calls that replay emotive precisely because it is your fault. The constraints did not just limit the game; they wrote its signature structure."
+          ],
+          "takeaway": "When the camera hides your character, show them at the thresholds — arrival and death — where the player feels it most.",
+          "source_name": "Kotaku",
+          "source_url": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703"
+        },
+        {
+          "kicker": "ESPORTS CAREER SIMULATOR 2027",
+          "headline": "Esports Career Simulator 2027 Makes You Wash Dishes Before the Contract — So the Contract Means Something",
+          "body": [
+            "Solo developer Kirill built three standalone disciplines inside one career — a 5v5 tactical shooter, an 18-hero three-lane MOBA, and a battle royale — because the player should take part, not watch stats grow. You play the decisive matches yourself and simulate the everyday ones. The MOBA was hardest: the most interconnected mechanics to balance.",
+            "Between matches, side jobs, practice, streaming, food and sleep split a few free hours, so the first professional contract lands as earned. Seasonal in-game patch notes shift each discipline's meta, keeping a multi-year career from going monotonous — a simulated live service as content."
+          ],
+          "takeaway": "Depth choice is accessibility: let players play the moments that matter and simulate the rest, and make the grind before success playable, not skipped.",
+          "source_name": "Iron Bridge Games",
+          "source_url": "https://ironbridge.games/esports-career-simulator-2027-tfg-interview/"
+        },
+        {
+          "kicker": "CODEXIUM",
+          "headline": "CODEXIUM's Solo Dev Is Replacing the AI Soundtrack With Human Artists — the AI Tracks Become Placeholders",
+          "body": [
+            "Solo developer EUNO's gameplay trailer passed 183,000 views by December 26, and the AI-generated music drew unease and disappointment in the comments. Working alone, EUNO had seen AI music as the only realistic option; the December 25 decision flips it — the full release's music will be made with talented artists, and the existing AI tracks become temporary development material. The Steam disclosure still lists AI item images, models and music; this covers the soundtrack only.",
+            "The line being drawn is placeholder versus shipped. Players read music as a sign somebody cared, and that trust cost showed up in comments before launch, while changing course was still cheap. Naming what is temporary, early, is what makes the promise believable."
+          ],
+          "takeaway": "Label placeholders as placeholders before players do it for you — and budget first for the craft your audience reads as care.",
+          "source_name": "IndieFolder",
+          "source_url": "https://indiefolder.com/en/news/codexium-drops-generative-ai-music/"
+        },
+        {
+          "kicker": "DUNGEONBOUND",
+          "headline": "Dungeonbound's Cleric Sends Half Her Healing to Whoever Hurts Most — and the Party Gets Its Own Save",
+          "body": [
+            "Developer louidev's co-op Incremental Mode runs two to four players, each with their own character, skill tree and gear; a dungeon one player opens is open for the party, items can be given in the dungeon and the Hub, and a missing player can be replaced by Jerry, a bot who levels up and wears the loot he wins. The party has its own save, held by the host, so solo progress stays untouched.",
+            "The Cleric's co-op healing automatically sends half to the teammate hurt most, with Block on top — empathy targeting without a menu. And the balance note shows counted tuning: almost half of floor-8 fights ended within two attacks in testing; max HP growing per floor from floor 5 brought that to about one in eight."
+          ],
+          "takeaway": "Protect solo progress from co-op, aim help at whoever needs it most automatically, and tune from a counted failure rate, not a feeling.",
+          "source_name": "Steam News",
+          "source_url": "https://store.steampowered.com/news/app/5200620/view/562550611789220469"
+        },
+        {
+          "kicker": "DATACLYSM",
+          "headline": "Dataclysm's Best Play Is Sometimes the Empty Slot — Its PvP Test Is Built to Prove It",
+          "body": [
+            "Pet The Dog director Giovanni Russo's board makes position the decision: frontline troops attack and are attacked first, backline troops act later but stay protected, and each troop only attacks its own column. A per-turn play limit means empty slots are normal — and in internal testing, holding a troop back often beat exposing your hand to removal.",
+            "The December 26 to January 7 PvP playtest exists because the AI cannot answer the real question: is appearing vulnerable and counterattacking as viable as playing everything? Russo is explicit that only human testing can tell. The test is designed around one named unknown, not general feedback."
+          ],
+          "takeaway": "Design each playtest around the one question your AI cannot answer — and make restraint a real move, not a missed turn.",
+          "source_name": "TricknFix",
+          "source_url": "https://tricknfix.com/articles/dataclysm-interview-giovanni-russo-pvp-positioning-empty-slots/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "dateline": "Friday, December 11, 2026",
       "stories": [
@@ -4335,41 +4454,7 @@
           "takeaway": "One shared, physical resource makes teamwork literal: the crew that stays together breathes; the crew that scatters doesn't."
         }
       ]
-    },
-    {
-      "date": "2026-10-13",
-      "dateline": "Tuesday, October 13, 2026",
-      "stories": [
-        {
-          "body": [
-            "At Freeplay Parallels 2026, developer Oscar Brittain described setting the constraints first: Slayblade would cost $5 and ship in five months. The test for every feature became “would someone buy this?”",
-            "Uncertain and ambitious ideas were cut; only proven strengths survived the filter. The constraints weren't limits on the design — they were the design tool."
-          ],
-          "headline": "Slayblade Was Built to Cost $5 and Ship in Five Months — Then Everything Uncertain Was Cut",
-          "kicker": "Slayblade",
-          "source_name": "ScreenHub",
-          "source_url": "https://screenhub.com.au/news/features/freeplay-parallels-2026-developer-talk-roundup-2709370/",
-          "image_url": "https://i.ytimg.com/vi/VlxsdPO-Dac/hqdefault.jpg",
-          "image_credit": "Gameplay — IGN via YouTube",
-          "image_link": "https://www.youtube.com/watch?v=VlxsdPO-Dac",
-          "takeaway": "Fix the price and the deadline first, then let them make your scope decisions for you."
-        },
-        {
-          "body": [
-            "Wolf Haus Games CEO and creative director Joe Dietsch says all four co-op players in JOIN US get the same menus, tools, and build options — nobody is the designated button-pusher. The group has to agree on its teachings, which function like a shared deck.",
-            "Because every player can do everything, groups diverge and emergent chaos follows — and the studio leans into it, with human-only voice acting and a hand-drawn UI."
-          ],
-          "headline": "JOIN US Gives Every Co-op Player Full Control — and Lets the Chaos Happen",
-          "kicker": "JOIN US",
-          "source_name": "Insider Gaming",
-          "source_url": "https://insider-gaming.com/join-us-interview-the-wild-sandbox-game-with-cannibalism-and-bear-riding/",
-          "image_url": "https://i.ytimg.com/vi/9HKVOVRF2A8/hqdefault.jpg",
-          "image_credit": "Gameplay — Future Games Show via YouTube",
-          "image_link": "https://www.youtube.com/watch?v=9HKVOVRF2A8",
-          "takeaway": "Equal agency is a chaos engine: give everyone full control and the group itself becomes the difficulty setting."
-        }
-      ]
     }
   ]
 }
-sig:MEUCIQCSIRIt+7a/RKBtFteFCq/6f1xFsPwtHIffegV2tNdQUgIgYTqSsaH3CcbqaUdqhp+1x/H3WSuUGSm7/MLIm6aSTxQ=
+sig:MEUCIDzL1bo59nC2NtFOhY8fYIjFhLzUtzwLdcH2Y13kC47qAiEAg03H0JfUFhx6QdsbeT8ZsnVc49CgNzrhr2LEiqE4c/Y=
