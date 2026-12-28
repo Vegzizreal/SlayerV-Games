@@ -1,6 +1,125 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "dateline": "Monday, December 28, 2026",
+      "stories": [
+        {
+          "kicker": "WARDOGS",
+          "headline": "WARDOGS Makes a First Griefing Offence Cost Three Days and Every Dollar — While Bulkhead Builds the Tracking to Prove It",
+          "body": [
+            "Joe Brammer said on 27 December that Bulkhead's current griefing handling is not good enough, and that the studio is building rules and tracking to corroborate player reports instead of acting on reports alone. In the interim, a first offence is a three-day ban plus a cash reset to $0 — and Brammer says one confirmed account was reduced from $8 million to $0.",
+            "The penalty is aimed at the economy, not just the account. WARDOGS cash persists between matches and buys every life's loadout, so wiping it removes the accumulated advantage a griefer was protecting, while the three days remove the player. Bulkhead published no full offence ladder, detection threshold or launch date for the new system, so this is interim policy, not the finished design."
+          ],
+          "takeaway": "Punish the resource the bad behaviour protects, and say plainly when your detection is not built yet — an interim penalty with corroboration coming beats silent bans nobody trusts.",
+          "source_name": "wardogsgame.net",
+          "source_url": "https://www.wardogsgame.net/updates/"
+        },
+        {
+          "kicker": "ARKNIGHTS: ENDFIELD",
+          "headline": "Endfield 2.0 Drops Belts and Power Wiring in Gypsosia — Hypergryph Found the Abstract System Was the Wall",
+          "body": [
+            "Hypergryph CEO Yifeng Huang told IGN on 27 December that the team expected conveyor belts to be hard to learn and shipped blueprints and tutorials for them — but the surprise was power wiring, which new players also struggled with because it is, in his words, a fairly abstract mechanic. Lead designer Ryan Fan listed the friction points: connecting power and laying belts at the start, reworking your factory after every AIC update, and the factory getting in the way of gear progression.",
+            "So Gypsosia, the 2.0 region, has no power lines or belts at all. You manage a tribe's needs and population instead, with residents working machines directly. Fan's reasoning came from the Yuanyuan Manor inn: new management gameplay brought more enjoyment than more factory tech, because intuitive systems get players to the fun faster, while each factory upgrade could force a rebuild."
+          ],
+          "takeaway": "When players bounce off a system, check whether it is abstract rather than hard — and consider replacing layout complexity with people whose needs are readable at a glance.",
+          "source_name": "Endfield Hub",
+          "source_url": "https://endfield.pages.dev/blog/endfield-2-0-developer-interview-why-gypsosia-has-no-belts",
+          "image_url": "https://i.ytimg.com/vi/8HdpUSH0G6g/hqdefault.jpg",
+          "image_credit": "Dev interview — Hypergryph via IGN on YouTube",
+          "image_link": "https://www.youtube.com/watch?v=8HdpUSH0G6g"
+        },
+        {
+          "kicker": "BEAST OF REINCARNATION",
+          "headline": "Beast of Reincarnation's Director Calls Its Slow Opening an Unnecessary Burden — the Bond Worked, the On-Ramp Didn't",
+          "body": [
+            "Game Freak director Kota Furushima told GamesRadar+ that the plan was to expand Emma's available actions gradually as her relationship with Koo deepens — but the introduction and opening hours withheld enjoyment until the key elements fell into place, placing an unnecessary burden on players. The shortcomings were addressed in an early post-launch patch, and he wishes the early experience had been more intuitive.",
+            "What he counts as the success is the opposite choice: the bond was not confined to scripted scenes but pushed through combat coordination, proximity while exploring, and small gestures during rest, so players saw Koo as an irreplaceable partner rather than a combat aid. His carried-forward standard is blunt — however strong the concept, if controls and ease of play are not refined from the first interaction, the whole experience suffers."
+          ],
+          "takeaway": "Gate story beats behind a deepening relationship if you like, but never gate basic enjoyment behind it — teach the bond through play from minute one, not through withheld verbs.",
+          "source_name": "Hit Crit",
+          "source_url": "https://www.hitcrit.com/game-news/beast-of-reincarnation-director-calls-the-game-s-early-pacing-an-unnecessary-burden-on-players-331351"
+        },
+        {
+          "kicker": "OUTLIER",
+          "headline": "OUTLIER's Symptoms Came First and the Game Changed Around Them — Mafia Became Hide-and-Seek on One Suggestion",
+          "body": [
+            "Solo developer PEPPERTUNA told Games in Print that OUTLIER began as a Mafia-style game about working out other people's symptoms — the uncontrollable urges, like a fart you cannot hold or a breakdance, were the very first idea. His older brother suggested trying it as hide-and-seek instead, and that one change turned deduction into performance: do the symptom behind the Overseer's back or your body does it in front of everyone, and the Overseer has a gun.",
+            "The other hard problem was the crowd: up to 160 NPCs in identical hazmat suits that must be easy to imitate yet hard to tell from real players, all simulated on the host's PC because the host acts as server. That took months of testing. The game sold over 100,000 copies in under three weeks, and the map count went from three at launch to nine by Christmas Eve."
+          ],
+          "takeaway": "If your core mechanic is a behaviour, build the game that forces players to perform it under observation — and budget months for the NPCs who set the standard players must match.",
+          "source_name": "Games in Print",
+          "source_url": "https://gamesinprint.com/outlier-peppertuna-interview/"
+        },
+        {
+          "kicker": "SIGNAL LOST",
+          "headline": "SIGNAL LOST Never Lets You Walk — Ironflow Kept the Pod Still and Split the Game Front and Back",
+          "body": [
+            "Ironflow director Dimitris Kalyvas told Crit & Cutscene that the limit was there from the start: in the first months you did not even move the mouse, it was purely typing commands into a terminal. The 3D pod and mouse-look came later, and players confirmed the split works — the terminal at the front, the management console at the back, repairs by hand on panels between typed commands.",
+            "The pressure was tuned the same way. Harder versions existed close to release, and one of the last changes, weeks before launch, made the game a little slower. Kalyvas credits the combination — claustrophobic atmosphere, constant alarms, and the Captain checking in at intervals so you feel progress — rather than raw timer speed. The Captain also does double duty as tutorial and reward signal, telling you what you did was right."
+          ],
+          "takeaway": "A hard movement limit can be the design, not a missing feature — and stress reads better from atmosphere plus a voice marking progress than from a faster clock.",
+          "source_name": "Crit & Cutscene",
+          "source_url": "https://critandcutscene.com/signal-lost-interview-ironflow/"
+        },
+        {
+          "kicker": "HERMIT AND PIG",
+          "headline": "Hermit and Pig Turned Menu-Digging Into Combat — a Timer and Button Sequence Born From Mother 3's Item Lists",
+          "body": [
+            "Heavy Lunch Studios' Mason Dickerson told Polygon that Hermit and Pig's stressful combat — each turn on a timer, attacks requiring a series of button presses in order — came from an unexpected place: the fun of frantically digging through Mother 3's small menus to find the healing items on the dog while someone was actively dying. That UI-and-hand-eye scramble felt satisfying, so he made it the mechanic.",
+            "The game keeps the Mother surface too — creatures in a line, menu attacks, timed button presses for extra damage, even dialogue exchanges where a wrong pick costs HP. The lesson is in where the twist came from: not the source game's headline systems, but a moment of friction inside its interface that most players remember in their hands."
+          ],
+          "takeaway": "When borrowing from a classic, mine the moments players' hands remember — menu friction, inventory scrambles — not just its famous systems.",
+          "source_name": "Polygon",
+          "source_url": "https://www.polygon.com/earthbound-mother-like-rpg-hermit-pig/"
+        },
+        {
+          "kicker": "IRON CURTAIN CALL",
+          "headline": "Iron Curtain Call's Solo Dev Put His AI Agents on a Ticket Queue — After One Starved the Others and Six Jobs Launched at Once",
+          "body": [
+            "Ekin Arca, solo developer of Iron Curtain Call, told AIGamer his AI agents share one Mac Studio and crashed it twice in a week. A one-render-at-a-time rule failed socially: one agent submitted jobs in bursts and starved the rest, another waited 65 minutes, got a priority pass, and six jobs launched the moment it ended. What worked was a first-come, first-served queue where every heavy job reserves its memory before starting, and no render begins while Arca is playing.",
+            "Two other rules carry the design. One agent's only job is checking what the others report, because they sound just as sure when they are wrong. And comedy is rate-limited like a system: one line every six seconds in fights, a laugh every 20 to 30 seconds in quiet stretches, no joke for 10 seconds after a serious moment. Arca keeps final say on whether anything looks good or is fun, and spends most days on level design."
+          ],
+          "takeaway": "Agents sharing one machine need the same fairness rules as players sharing one server — a queue, reservations up front, and a checker whose only job is distrust.",
+          "source_name": "AIGamer",
+          "source_url": "https://www.aigamer.gg/news/iron-curtain-call-ekin-arca-interview"
+        },
+        {
+          "kicker": "NECROMANCER: UNDEAD LEGION RPG",
+          "headline": "Necromancer Gives Every Corpse Three Uses and a Rival — the Boss Brands Bodies to Heal From Them",
+          "body": [
+            "AncoachStudio's Necromancer makes each fallen body a three-way choice: raise it as a soldier, detonate it to clear a crowd and lose the soldier, or absorb it to charge Reaper Form. Every new use changes the value of the others, so a kill is never just a kill — it is a resource decision with a split second to make it.",
+            "The floor-20 boss, the Grave Ritualist, turns that decision urgent by giving someone else a claim: it brands bodies, then harvests them to heal and call reinforcements, so raising, detonating or absorbing a marked corpse first denies the boss its fuel. The controls match the pressure — tap for the nearest corpse, hold and drag while time slows to aim, drag back to cancel — and testing moved teleport after a player's thumb kept covering it."
+          ],
+          "takeaway": "One resource with competing uses creates decisions; giving the enemy a claim on that same resource creates urgency without a timer.",
+          "source_name": "Spawn Dispatch",
+          "source_url": "https://www.spawndispatch.co.uk/interviews/necromancer-undead-legion-ancoachstudio/"
+        },
+        {
+          "kicker": "BUNNY EUREKA",
+          "headline": "Bunny Eureka Lets a New Island Inherit the Best Stock From Every Save — Restarting Without the Regret",
+          "body": [
+            "Li Min's 28 December update attacks the management-game restart problem directly: when you create a new game you can bring supplies along, and for each resource the game takes the largest quantity found across your existing saves. Two saves with 100 wood/20 food and 40 wood/80 food give the new island 100 wood and 80 food — the best of each, not the sum, so it eases a fresh start without merging villages or duplicating wealth.",
+            "The same update removes progression restrictions on building in sandbox mode, so arranging the island is available from day one instead of gated behind milestones, and adds roads the rabbits actually follow — which gives layout a reason beyond saving space, since travel between workshops, homes and rest spots now shapes where things belong."
+          ],
+          "takeaway": "Let players restart with the best of what they earned, per resource, not the total — it removes restart regret without inflating the new run.",
+          "source_name": "TricknFix",
+          "source_url": "https://tricknfix.com/articles/bunny-eureka-reconstruisez-votre-ile-sans-perdre-vos-ressources/"
+        },
+        {
+          "kicker": "NOBODY TOLD THE GNOMES",
+          "headline": "Nobody Told The Gnomes Simulates the Horde as Physics — Thousands of Bodies That Jam, Pile and Climb Over the Fallen",
+          "body": [
+            "Lost Rabbit Digital's tower defence, launching 28 December, treats the enemy not as a queue of units on a path but as a crowd of thousands of gnomes simulated as individual bodies on the GPU. They shove, stumble and pile up against each other at choke points, explosions scatter them, and survivors climb over the fallen — so the crowd's own physics becomes part of the defence problem.",
+            "Around that core sit twelve campaign levels, a seeded roguelike route map with more than 150 upgrades, and a level editor whose maps are shared as PNG images other players load. The design bet is clear: one expensive simulation, made the whole identity, with progression and sharing built cheaply around it."
+          ],
+          "takeaway": "If one simulation is your identity, spend the budget there and make everything around it — progression, sharing, levels — as cheap as PNG files.",
+          "source_name": "Radar Gaming Daily",
+          "source_url": "https://radargamingdaily.com/en/story/nobody-told-the-gnomes-steam-28-aralik-kule-savunma"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "dateline": "Sunday, December 27, 2026",
       "stories": [
@@ -4420,41 +4539,7 @@
           "takeaway": "Build the verifier first and content becomes cheap: every generated level arrives with a proof it can be beaten."
         }
       ]
-    },
-    {
-      "date": "2026-10-14",
-      "dateline": "Wednesday, October 14, 2026",
-      "stories": [
-        {
-          "body": [
-            "S-GAME director Qiwei “Soulframe” Liang says the hardest mode doesn't inflate boss stats. Instead, boss behavior trees react to the player's distance, aggression, and defensive habits — with feints and cancelled combos — and the studio claims no input reading.",
-            "The 66-Day Mode layers the same AI under a 66-death cap tied to the protagonist's remaining 66 days. Enemies stay dead when you rest, respecs refund in full, and the easier Wayfarer mode mainly lowers AI aggressiveness."
-          ],
-          "headline": "Phantom Blade Zero Makes Hard Mode Harder With Behavior, Not Bigger Numbers",
-          "kicker": "Phantom Blade Zero",
-          "source_name": "Game8",
-          "source_url": "https://game8.co/articles/featured/phantom-blade-zero-interview-devs-havent-done-deathless-run",
-          "image_url": "https://i.ytimg.com/vi/kwVgxmwgkfI/hqdefault.jpg",
-          "image_credit": "Gameplay — S-GAME via YouTube",
-          "image_link": "https://www.youtube.com/watch?v=kwVgxmwgkfI",
-          "takeaway": "Difficulty from behavior, not numbers: a boss that adapts feels smarter than a boss with a bigger health bar."
-        },
-        {
-          "body": [
-            "iterco's zero-g co-op game (1–4 players) gives the whole crew a single shared oxygen tank — and the tank has to be physically hauled around. Each player's personal O2 buffer drains on its own and only refills near the tank.",
-            "Mistakes tighten a timer the whole team shares, so one player's error costs everyone. A demo runs during Steam Next Fest (Oct 19–26), with launch on Oct 29 at $6.70."
-          ],
-          "headline": "O2GETHER Gives a Whole Crew One Oxygen Tank — and Makes Them Haul It",
-          "kicker": "O2GETHER",
-          "source_name": "Back2Gaming",
-          "source_url": "https://www.back2gaming.com/games/o2gether-shared-oxygen-co-op-launches-october-29-on-steam/",
-          "image_url": "https://i.ytimg.com/vi/bhokSGQbo1U/hqdefault.jpg",
-          "image_credit": "Gameplay — iterco via YouTube",
-          "image_link": "https://www.youtube.com/watch?v=bhokSGQbo1U",
-          "takeaway": "One shared, physical resource makes teamwork literal: the crew that stays together breathes; the crew that scatters doesn't."
-        }
-      ]
     }
   ]
 }
-sig:MEUCIDzL1bo59nC2NtFOhY8fYIjFhLzUtzwLdcH2Y13kC47qAiEAg03H0JfUFhx6QdsbeT8ZsnVc49CgNzrhr2LEiqE4c/Y=
+sig:MEUCIQDZA1jd9O8lh68S+cmbrDOkR7Fk+cziL0g6ijIjMC437QIgRFpQ7q8/Zl/XZf5o88gyAQyLLjhj+LK8IGfzTE8ozD0=
