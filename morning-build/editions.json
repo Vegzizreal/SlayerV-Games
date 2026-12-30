@@ -1,6 +1,122 @@
 {
  "editions": [
   {
+   "date": "2026-12-30",
+   "dateline": "Wednesday, December 30, 2026",
+   "stories": [
+    {
+     "kicker": "HENDICHEN",
+     "headline": "Hendichen Gives Every Cook a Handicap — So the Only Way Through Is Asking Each Other",
+     "body": [
+      "Gear Up Entertainment's co-op kitchen splits knowledge, not stations: the Chef alone can open the recipe book but has one working hand and the slowest knife, Wobbles reads every order as a different dish, and Muffles hears everyone muffled and writes phone bookings down wrong. Nothing is locked and anyone can use any station — what each player lacks is information, so the team has to ask, repeat and check. The family team built it for three specific people first, and made the 60-plus real recipes complex on purpose so nobody can memorise their way around the Chef.",
+      "That is forced teamwork without a lock icon. Overcooked creates shouting through chaos; Hendichen creates it through asymmetric information, which means communication is the mechanic, not a side effect. Demo feedback already fixed the first readability gap — half the first level's dishes need a pot of water, so now the recipe shows a tap and a pot fills under it by itself."
+     ],
+     "takeaway": "Split what players know, not what they are allowed to touch. If the missing piece is information, talking becomes gameplay; if it is a locked station, talking is just scheduling.",
+     "source_name": "Iron Bridge Games",
+     "source_url": "https://ironbridge.games/hendichen-gear-up-entertainment-interview/"
+    },
+    {
+     "kicker": "CARRY CREW",
+     "headline": "Carry Crew's Teamwork Starts at the Packing Screen — and Its Jump Allows 0.2 Seconds of Disagreement",
+     "body": [
+      "Bulldozer Games' two-player delivery game asks pairs to load at least 100 kg onto one board and drop nothing. In a Dec 29 interview the studio walked through a 50/10/40 kg load where standing the 40 kg crate upright is the only way to fit everything without stacking — at the cost of that tall piece being the first thing to slide when the board tilts. The warning sign is physical: a shrinking gap between crate and the board's lower edge means cargo is already moving, and the fix sequence is grip positions first, heavy pieces toward the centre second.",
+      "The snowboard jump shows the same thinking in timing. Both players must jump before the edge, but the game accepts inputs about 0.2 seconds apart, so a countdown disagreement does not automatically dump the cargo. The next ramp flips the question from 'when do we jump' to 'can we both get onto it' — coordination of an instant, then coordination of a path."
+     ],
+     "takeaway": "Build tolerance into synchronised actions and make failure readable before it is final. A shrinking gap and a 0.2-second window teach pairs to recover together instead of blaming each other.",
+     "source_name": "TricknFix",
+     "source_url": "https://tricknfix.com/articles/carry-crew-interview-bulldozer-games-coop-cargo-snowboard/"
+    },
+    {
+     "kicker": "GUNS OF ESCHATON",
+     "headline": "Guns of Eschaton Couldn't Tutorial Away Headshots — So Its First Enemy Has a Bucket for a Head",
+     "body": [
+      "Eschatology Entertainment wanted Soulslike weak-point sequences in an FPS: vulnerable spots hit in a specific order, forcing players to watch an enemy turn, leave cover or stop moving before firing. Playtesters kept aiming for the head anyway, and weeks of tutorial work could not undo years of shooter muscle memory. The fix was anatomical — make the first enemy headless, with a bucket where the head should be, so the old habit has nothing to lock onto.",
+      "Creative director Fuad Kuliev frames the rest of the design the same way: nineteenth-century firearms slow everyone down through scarce ammo and long reloads, a revolver's cylinder rotates on the mouse wheel so you choose which bullet comes next, and a fast-reloading gun ejects unfired rounds as its price. Every advantage carries a mechanism-shaped cost, and the enemy's design is its manual."
+     ],
+     "takeaway": "When players' imported habits beat your tutorial, change the target, not the text. Remove the thing the old habit aims at and the new behaviour teaches itself.",
+     "source_name": "80 Level",
+     "source_url": "https://80.lv/articles/how-guns-of-eschaton-turns-a-wild-west-fps-into-a-soulslike-shooter"
+    },
+    {
+     "kicker": "LOST WALLET",
+     "headline": "Lost Wallet Changed Its Win Condition From Drives Extracted to Money Earned — Volume Was the Wrong Lesson",
+     "body": [
+      "Solo developer Thibaud Lescroart's Dec 29 factory-duel update pits two teams over one pile of hard drives with three ways to win. His favourite mode originally counted drives pulled from the pile; after his first real matches he replaced it with money earned, because extraction volume rewarded only the front of the production chain while earnings reward the whole factory — and casino winnings are excluded so a lucky spin cannot decide a match. The other modes are deliberate flavours of luck: five legendary drives reward the biggest farm, one legendary wallet rewards whoever finds it.",
+      "In 2v2 the shared budget is the teamwork forcing function. One player runs contracts while the other plans the factory and calls builds, and because the money is common, spending without agreeing leaves both players waiting. Lescroart is blunt about it: if nobody makes the calls and keeps the other informed, it does not work."
+     ],
+     "takeaway": "Audit what your score actually measures. If the win condition counts volume, players optimise volume; count the end of the chain and the whole system becomes the game.",
+     "source_name": "TricknFix",
+     "source_url": "https://tricknfix.com/articles/lost-wallet-interview-thibaud-lescroart-factory-duels/"
+    },
+    {
+     "kicker": "AGAINST THE HORDE",
+     "headline": "Against the Horde's Co-op Lets You Keep Helping After You Win — Card Passing Connects Two Separate Boards",
+     "body": [
+      "The Dec 29 update adds two-player online Co-op Skirmish: each player brings their own deck and fights on a separate board along a shared route. The connective tissue is card passing — before ending a turn you may send one card to your ally if they have room in hand, free to send but still costing the recipient its normal energy to play. Winning your own battle does not end your usefulness; you keep sending cards from your remaining hand on each ally turn.",
+      "Rescue is a difficulty dial, not a fixed rule. On Normal, either player falling ends the run; on Easy, winning your fight revives a fallen ally at 1 lifeforce with a 1,000-point score penalty per rescue. The host picks seed and difficulty and makes final route calls, while the Corruption tier is capped at what both players have unlocked — shared progression gating instead of one player dragging the other into content they have not earned."
+     ],
+     "takeaway": "Parallel play becomes co-op when a finished player can still spend resources on the unfinished one. Give the winner a support verb, and make rescue a priced choice.",
+     "source_name": "PatchLookout",
+     "source_url": "https://patchlookout.com/news/against-the-horde-two-player-online-co-op-skirmish/"
+    },
+    {
+     "kicker": "HAPPY LANE: THE THRESHOLD",
+     "headline": "Happy Lane: The Threshold Wants Players to Breeze to the Doors — Then Argue About Which One to Open",
+     "body": [
+      "Rover Studio turned its paused solo horror Happy Lane 403 into a one-to-four-player co-op built on one verb: picking the right door in a facility whose rooms, corridors and exits regenerate each run. Developer Jiaxing names the core tension plainly — a solo player needs a way to clear a level while a team of four needs a real reason to work together. The answer is split scouting: everyone spreads out for clues, then regroups to piece findings together, with the risk that the scout leads a monster straight back to the group.",
+      "Demo feedback redesigned nearly everything except that door. Parkour was smoothed, jumping and throwing improved, and a between-runs shop added preparation — all to remove friction before the decision so the argument at the door carries the game. Monsters that cannot be fought must be survived by learning their rules, which makes shared knowledge the team's real equipment."
+     ],
+     "takeaway": "Spend your polish budget removing friction before the decision you want players to debate. The argument is the content; everything else should deliver players to it fresh.",
+     "source_name": "Iron Bridge Games",
+     "source_url": "https://ironbridge.games/happy-lane-the-threshold-rover-studio-interview/"
+    },
+    {
+     "kicker": "NOSTALTICA",
+     "headline": "Nostaltica Adds a Seventh Guest So You Never Have to Bench a Favourite — and Defeat Keeps Your Map",
+     "body": [
+      "kuro Game Studio's dungeon RPG lets another player's character join as a Visiting Traveler, a seventh guest for a single expedition, precisely because developer kuro was reluctant to remove a favourite from his own six-person party just to try someone new. The guest adds an offensive or support role without dismantling the formation — asynchronous sharing that borrows the social feeling of co-op without real-time multiplayer. Non-combat professions carry the same philosophy: a Cartographer reveals roughly where the stairs are, changing the press-on-or-turn-back decision in ways combat stats cannot measure.",
+      "Defeat is priced to teach rather than erase. A wiped party drops some loot where it fell, but the explored map, records and clues stay intact, and defeated strong enemies take time to reappear — so the retry is informed and slightly easier. If the level gap is too wide, switching dungeons is designed as a legitimate move, not a failure state."
+     ],
+     "takeaway": "Protect the player's attachment to their party and their knowledge. Let novelty visit instead of replacing, and let defeat cost loot, not information.",
+     "source_name": "TricknFix",
+     "source_url": "https://tricknfix.com/articles/nostaltica-interview-kuro-game-studio-six-travelers-cartographer-seventh-guest/"
+    },
+    {
+     "kicker": "VALOR MORTIS",
+     "headline": "One More Level Had to Learn to Slow Down — Valor Mortis Keeps the Ghostrunner Camera and Rebuilds Everything Around It",
+     "body": [
+      "One More Level carried exactly one thing from Ghostrunner into its first-person Soulslike Valor Mortis: knowledge of the first-person camera, which the studio calls part of its DNA. Everything else inverted. Soulslike combat is meticulous and longer, so enemy distance and perspective had to be reworked, bosses had to stay fully inside the player's field of view, and because first person hides the battlefield, sound and visual cues had to be added to warn about enemies around corners and on ledges.",
+      "The Napoleonic setting was fixed in pre-production, before the Soulslike decision itself, and the frame made later choices easier: research had a target, and alt-history body horror could replace the obvious mechs. Even the gun bends to the frame — the William gun became a Western-style Colt rather than a black-powder pistol reloaded after every shot, because the setting serves the combat pace, not the reverse."
+     ],
+     "takeaway": "When you change genre, name the one skill that transfers and rebuild the rest honestly. A fixed setting chosen early is a decision filter for everything after.",
+     "source_name": "AIPT",
+     "source_url": "https://aiptcomics.com/2026/12/29/one-more-valor-mortis-interview/"
+    },
+    {
+     "kicker": "SKID CITIES",
+     "headline": "Skid Cities Now Completes a Sale Only When Goods Arrive — Demand Without a Journey Pays Nothing",
+     "body": [
+      "Vittorio Banfi's Dec 30 update rewires his city builder's economy around journeys. Production depends on occupancy, workers reaching their jobs and access to supplies, and a factory's sale completes only on successful delivery — an order still travelling is not revenue. Long trips span several economic cycles, full freight facilities make shipments wait, removing a road mid-delivery sends goods back to source, and eight cycles without a completed sale starts draining a factory's occupants.",
+      "The diagnostic panel is what makes the system playable: production, storage, shipments in transit and actual sales side by side, so high production with low sales points at transport, not machinery. Neighbouring cities built by other players become trade destinations by extending a road off the map edge, without touching their saves — other people's cities as scenery-grade partners in your economy."
+     ],
+     "takeaway": "If your simulation has a flow, settle accounts at arrival, not at dispatch — and ship the panel that separates production from delivery, or players cannot diagnose anything.",
+     "source_name": "TricknFix",
+     "source_url": "https://tricknfix.com/articles/skid-cities-une-economie-repensee-ou-la-livraison-compte-autant-que-la-production/"
+    },
+    {
+     "kicker": "VACUUM EVERYTHING!",
+     "headline": "Vacuum Everything! Made Its Demo a Complete Little Game — and the Save Carries Into the Full Release",
+     "body": [
+      "Jonathan Hunter of MoonCrust Games released a three-room browser taster first just to learn whether the robot-vacuum cleaning loop landed, then a six-room Steam demo with a minigame per room, more upgrades and the full demo story. Each room carries a keepsake, a room-fitted minigame — Pong on the living-room TV, a pipe puzzle in the bathroom — and a story beat, so cleaning never becomes passive waiting: you are always steering, and the upgrade tree always offers something that makes the job easier.",
+      "The demo save, including story progress, coins, upgrades and keepsakes, carries into the full game on the same computer, so demo time is never thrown away. Hunter says the most useful feedback was watching players miss things he meant them to notice, then fixing those moments — the demo as a readability test with real players, not just a marketing slice."
+     ],
+     "takeaway": "Stage your demos: a fast taster to test the loop, a fuller demo that respects the player's time by carrying the save forward. Missed content in playtests is a readability bug report.",
+     "source_name": "TricknFix",
+     "source_url": "https://tricknfix.com/articles/vacuum-everything-interview-mooncrust-games-demo-minigames-save-transfer/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "dateline": "Tuesday, December 29, 2026",
    "stories": [
@@ -4593,38 +4709,7 @@
      "image_link": "https://www.youtube.com/watch?v=fFyl6UHbKXs"
     }
    ]
-  },
-  {
-   "date": "2026-10-16",
-   "dateline": "Friday, October 16, 2026",
-   "stories": [
-    {
-     "body": [
-      "Bulkhead CEO Joe Brammer says loadouts are being deliberately withheld — from players and from the dev team itself — so everyone is forced to test the full weapon kit instead of settling into one favorite build. That produces cleaner balance data than letting players (and devs) self-select.",
-      "An earlier pre-alpha rebuy system was demoted after it trapped players in failing kits. Loadouts are planned to return later as meta unlocks bought with in-game cash."
-     ],
-     "headline": "Wardogs Is Withholding Loadouts on Purpose — to Force Players to Test Everything",
-     "kicker": "Wardogs",
-     "source_name": "Gaming Hybrid",
-     "source_url": "https://gaminghybrid.com/news/wardogs-loadouts-ceo-confirms-devs-urge-weapon-variety/",
-     "image_url": "https://i.ytimg.com/vi/pkUtPV5wPxM/hqdefault.jpg",
-     "image_credit": "Gameplay — Wardogs community stream via YouTube",
-     "image_link": "https://www.youtube.com/watch?v=pkUtPV5wPxM",
-     "takeaway": "Restricting player choice on purpose can be a testing tool: force breadth first, and the balance data you collect is worth more."
-    },
-    {
-     "body": [
-      "Dr Luke Dicken, formerly Take-Two's AI head, and Godot executive director Emilio Coppola agree on where AI lands in game development: generating code and ideas is getting cheap, but that was rarely the real roadblock.",
-      "The differentiator, both argue, is operating the game — running it, supporting it, and finding the fun in it. Cloning a game is easy now; knowing why it's fun is not."
-     ],
-     "headline": "Two Industry Leads Agree: AI Can Clone a Game, It Cannot Find the Fun",
-     "kicker": "Game Dev",
-     "source_name": "Kotaku",
-     "source_url": "https://kotaku.com/ai-vibe-coding-just-hit-the-video-game-industry-like-an-avalanche-2000746366",
-     "takeaway": "Tools can clone the artifact; the scarce skill is the judgment that finds and protects the fun."
-    }
-   ]
   }
  ]
 }
-sig:MEYCIQCbSN/5FGuO0Lot8G4vq4TbJPrGvDZr9JABEBqgDl41KQIhAI8IiPg6BbFY8RAYdM9/KPnoPqsNXkc24CBsNJsWT3j7
+sig:MEUCIDwLeTPimnjBvsesHtSxZznbnTF11HK2QF94EUiOJzWyAiEAyaztD8nEauCFSkMpr5RomNTf/1uUYhWc1vb5ouXAqkA=
